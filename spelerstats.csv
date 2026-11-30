@@ -2,9 +2,9 @@ speler,club,positie,wedstrijden,minuten_90s,goals_per90,xg_per90,assists_per90,x
 Jari De Busser,AZ,,13,13.0,0.0,0.0,0.0,0.0,0.0,0.0
 Mateo Chávez,AZ,,13,11.0444,0.0,0.0,0.4527,0.4527,0.0,0.0
 Lewis Schouten,AZ,,11,10.9444,0.0,0.0,0.0,0.0,0.0,0.0
-Wouter Goes,AZ,,12,10.8778,0.0,0.0,0.0,0.0,0.0,0.0
+Wouter Goes,AZ,,12,10.8778,0.0,0.0,0.0,0.0,3.0,0.0
 Elijah Dijkstra,AZ,,13,11.8667,0.0,0.0,0.0,0.0,0.0,0.0
-Peer Koopmeiners,AZ,,13,12.9444,0.0,0.0,0.0,0.0,2.0,0.0
+Peer Koopmeiners,AZ,,13,12.9444,0.0,0.0,0.0,0.0,0.0,0.0
 Dave Kwakman,AZ,,13,10.3667,0.0,0.0,0.0,0.0,0.0,0.0
 Ro-Zangelo Daal,AZ,,13,11.7444,0.5109,0.5109,0.2554,0.2554,3.0,0.0
 Kees Smit,AZ,,10,4.1333,0.0,0.0,0.0,0.0,0.0,0.0
@@ -21,7 +21,7 @@ Matteo Waem,ADO Den Haag,,13,9.3,0.0,0.0,0.0,0.0,3.0,1.0
 Pascal Mulder,ADO Den Haag,,13,12.0333,0.0,0.0,0.0,0.0,3.0,0.0
 Milan Hokke,ADO Den Haag,,12,11.0667,0.0,0.0,0.0,0.0,0.0,1.0
 Jalen Hawkins,ADO Den Haag,,12,6.2778,0.0,0.0,0.0,0.0,0.0,0.0
-Juho Kilo,ADO Den Haag,,13,13.0,0.0,0.0,0.0,0.0,2.0,0.0
+Juho Kilo,ADO Den Haag,,13,13.0,0.0,0.0,0.2308,0.2308,0.0,0.0
 Finn de Bruin,ADO Den Haag,,9,1.9556,0.0,0.0,0.0,0.0,0.0,0.0
 Daryl van Mieghem,ADO Den Haag,,13,6.8444,0.0,0.0,0.0,0.0,0.0,0.0
 Yannick Eduardo,ADO Den Haag,,12,9.6889,0.0,0.0,0.0,0.0,0.0,0.0
@@ -36,11 +36,11 @@ Etienne Vaessen,FC Groningen,,12,11.9778,0.0,0.0,0.0,0.0,0.0,0.0
 Wouter Prins,FC Groningen,,13,7.0,0.0,0.0,0.0,0.0,0.0,0.0
 Marco Rente,FC Groningen,,11,6.6667,0.0,0.0,0.0,0.0,0.0,0.0
 Thijmen Blokzijl,FC Groningen,,13,13.0,0.0,0.0,0.0,0.0,0.0,0.0
-Jorg Schreuders,FC Groningen,,13,12.3111,0.0,0.0,0.1625,0.1625,0.0,0.0
+Jorg Schreuders,FC Groningen,,13,12.3111,0.0,0.0,0.0,0.0,0.0,0.0
 Tygo Land,FC Groningen,,13,6.8111,0.0,0.0,0.0,0.0,0.0,0.0
 Tika de Jonge,FC Groningen,,13,12.6,0.0,0.0,0.0,0.0,0.0,0.0
 Pelle Clement,FC Groningen,,13,12.3111,0.0,0.0,0.2437,0.2437,0.0,0.0
-Thom van Bergen,FC Groningen,,13,12.7778,0.7043,0.7043,0.2348,0.2348,0.0,0.0
+Thom van Bergen,FC Groningen,,13,12.7778,0.7826,0.7826,0.2348,0.2348,0.0,0.0
 David van der Werff,FC Groningen,,11,9.8444,0.0,0.0,0.3047,0.3047,3.0,0.0
 Brynjólfur Willumsson,FC Groningen,,13,11.2667,0.7988,0.7988,0.0,0.0,0.0,0.0
 Lovro Stubljar,FC Groningen,,11,1.1222,0.0,0.0,0.0,0.0,0.0,0.0
@@ -52,21 +52,21 @@ Mike Eerdhuijzen,FC Utrecht,,2,1.5111,0.0,0.0,0.0,0.0,0.0,0.0
 Siebe Horemans,FC Utrecht,,12,10.3556,0.0,0.0,0.0,0.0,0.0,0.0
 Niklas Vesterlund,FC Utrecht,,11,9.9667,0.0,0.0,0.0,0.0,0.0,0.0
 Ferdinand Pohl,FC Utrecht,,6,1.3778,0.0,0.0,0.0,0.0,0.0,0.0
-Joris van Overeem,FC Utrecht,,10,7.7556,0.0,0.0,0.0,0.0,0.0,0.0
-Dani de Wit,FC Utrecht,,13,12.6111,0.2379,0.2379,0.0,0.0,4.0,0.0
-Yoann Cathline,FC Utrecht,,13,10.0556,0.3978,0.3978,0.0,0.0,0.0,0.0
+Joris van Overeem,FC Utrecht,,10,7.7556,0.0,0.0,0.3868,0.3868,0.0,0.0
+Dani de Wit,FC Utrecht,,13,12.6111,0.0,0.0,0.0,0.0,5.0,0.0
+Yoann Cathline,FC Utrecht,,13,10.0556,0.4972,0.4972,0.2983,0.2983,0.0,0.0
 Ángel Alarcón,FC Utrecht,,12,8.6111,0.4645,0.4645,0.0,0.0,0.0,0.0
 Guus Offerhaus,FC Utrecht,,9,3.0444,0.0,0.0,0.0,0.0,0.0,0.0
 Davy van den Berg,FC Utrecht,,12,5.8222,0.0,0.0,0.0,0.0,3.0,0.0
 Adrian Blake,FC Utrecht,,13,4.2667,0.0,0.0,0.0,0.0,0.0,0.0
 Kjetil Haug,Go Ahead Eagles,,10,10.0,0.0,0.0,0.0,0.0,0.0,0.0
 Dean James,Go Ahead Eagles,,11,9.0,0.0,0.0,0.0,0.0,0.0,0.0
-Joris Kramer,Go Ahead Eagles,,13,12.9111,0.0,0.0,0.0,0.0,2.0,0.0
+Joris Kramer,Go Ahead Eagles,,13,12.9111,0.0,0.0,0.0,0.0,0.0,0.0
 Julius Dirksen,Go Ahead Eagles,,13,9.0778,0.0,0.0,0.0,0.0,3.0,0.0
 Alfons Sampsted,Go Ahead Eagles,,13,11.2778,0.0,0.0,0.0,0.0,0.0,0.0
 Melle Meulensteen,Go Ahead Eagles,,12,11.5222,0.0,0.0,0.0,0.0,0.0,0.0
 Evert Linthorst,Go Ahead Eagles,,11,9.3667,0.0,0.0,0.0,0.0,0.0,0.0
-Mathis Suray,Go Ahead Eagles,,13,12.0444,0.2491,0.2491,0.3321,0.3321,0.0,0.0
+Mathis Suray,Go Ahead Eagles,,13,12.0444,0.0,0.0,0.3321,0.3321,0.0,0.0
 Victor Edvardsen,Go Ahead Eagles,,13,11.6556,0.0,0.0,0.0,0.0,0.0,0.0
 Stefán Ingi Sigurdarson,Go Ahead Eagles,,13,8.3111,0.4813,0.4813,0.0,0.0,0.0,0.0
 Sren Tengstedt,Go Ahead Eagles,,13,12.2,0.0,0.0,0.0,0.0,0.0,0.0
@@ -86,7 +86,7 @@ Jaden Slory,Willem II,,11,9.0667,0.0,0.0,0.0,0.0,0.0,0.0
 Kasper Boogaard,Willem II,,12,5.5333,0.0,0.0,0.0,0.0,0.0,0.0
 Alessandro Ciranni,Willem II,,10,2.7444,0.0,0.0,0.0,0.0,0.0,0.0
 Eser Gürbüz,Willem II,,10,4.1444,0.0,0.0,0.0,0.0,0.0,0.0
-Uriël van Aalst,Willem II,,13,12.3667,0.0,0.0,0.1617,0.1617,0.0,0.0
+Uriël van Aalst,Willem II,,13,12.3667,0.0,0.0,0.0,0.0,0.0,0.0
 Devin Haen,Willem II,,13,12.8444,0.3114,0.3114,0.0,0.0,0.0,0.0
 Karst de Leeuw,Willem II,,9,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 Mats Lemmens,Willem II,,13,4.4778,0.0,0.0,0.0,0.0,0.0,0.0
@@ -97,7 +97,7 @@ Darko Nejasmic,NEC,,12,10.0111,0.0,0.0,0.0,0.0,0.0,0.0
 Brayann Pereira,NEC,,3,2.1111,0.0,0.0,0.0,0.0,0.0,0.0
 Clement Bischoff,NEC,,13,7.5778,0.0,0.0,0.0,0.0,0.0,0.0
 Jamiro Monteiro,NEC,,12,6.7889,0.0,0.0,0.0,0.0,0.0,0.0
-Noé Lebreton,NEC,,13,10.7778,0.0,0.0,0.0,0.0,0.0,0.0
+Noé Lebreton,NEC,,13,10.7778,0.0,0.0,0.0,0.0,3.0,0.0
 Tjaronn Chery,NEC,,13,10.3778,0.3854,0.3854,0.0,0.0,0.0,0.0
 Dusan Tadic,NEC,,11,8.8667,0.0,0.0,0.0,0.0,0.0,0.0
 Isak Hansen Aaren,NEC,,9,1.7,0.0,0.0,0.0,0.0,0.0,0.0
@@ -107,9 +107,9 @@ Willum Thor Willumsson,NEC,,13,2.0889,0.0,0.0,0.0,0.0,0.0,0.0
 Emre Mor,NEC,,7,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 Kaj Sierhuis,NEC,,12,3.6444,0.0,0.0,0.0,0.0,0.0,0.0
 Adam Tahaui,NEC,,12,4.4667,0.0,0.0,0.0,0.0,0.0,0.0
-Bryan Linssen,NEC,,12,10.0778,0.0,0.0,0.0,0.0,3.0,0.0
+Bryan Linssen,NEC,,12,10.0778,0.0,0.0,0.0,0.0,4.0,0.0
 Kevin Kers,NEC,,13,6.0111,0.0,0.0,0.0,0.0,0.0,0.0
-Ronald Koeman Jr.,Telstar,,13,13.0,0.0,0.0,0.0,0.0,2.0,0.0
+Ronald Koeman Jr.,Telstar,,13,13.0,0.0,0.0,0.0,0.0,0.0,0.0
 Jeff Hardeveld,Telstar,,12,6.5333,0.0,0.0,0.0,0.0,0.0,0.0
 Marvin Peersman,Telstar,,13,12.1778,0.0,0.0,0.0,0.0,0.0,0.0
 Abdelnour Soualhia,Telstar,,13,13.0,0.2308,0.2308,0.0,0.0,3.0,0.0
@@ -152,12 +152,12 @@ Youri Regeer,Ajax,,3,1.6778,0.0,0.0,0.0,0.0,0.0,0.0
 Davy Klaassen,Ajax,,13,8.6,0.5814,0.5814,0.0,0.0,0.0,0.0
 Abdellah Ouazane,Ajax,,12,4.9,0.0,0.0,0.0,0.0,4.0,0.0
 Oscar Gloukh,Ajax,,13,9.1222,0.0,0.0,0.7674,0.7674,0.0,0.0
-Steven Berghuis,Ajax,,11,4.9111,0.0,0.0,0.6109,0.6109,0.0,0.0
-Kasper Dolberg,Ajax,,9,3.6556,0.0,0.0,0.8207,0.8207,0.0,0.0
+Steven Berghuis,Ajax,,11,4.9111,0.0,0.0,0.8145,0.8145,0.0,0.0
+Kasper Dolberg,Ajax,,9,3.6556,0.0,0.0,0.0,0.0,0.0,0.0
 Maarten Paes,Ajax,,10,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 Anton Gaaei,Ajax,,10,4.3111,0.0,0.0,0.0,0.0,0.0,0.0
 Owen Wijndal,Ajax,,13,6.5,0.0,0.0,0.0,0.0,0.0,0.0
-Julian Brandt,Ajax,,12,8.3444,0.719,0.719,0.0,0.0,0.0,0.0
+Julian Brandt,Ajax,,12,8.3444,0.8389,0.8389,0.0,0.0,0.0,0.0
 Jorthy Mokio,Ajax,,13,10.3111,0.3879,0.3879,0.0,0.0,0.0,0.0
 Oliver Edvardsen,Ajax,,9,1.5,0.0,0.0,0.0,0.0,0.0,0.0
 Marcos Leonardo,Ajax,,12,2.8111,0.0,0.0,0.0,0.0,0.0,0.0
@@ -170,8 +170,8 @@ Ryan Flamingo,PSV,,11,5.8444,0.0,0.0,0.0,0.0,0.0,0.0
 Ivan Perisic,PSV,,12,8.0667,0.0,0.0,0.0,0.0,0.0,0.0
 Noah Fernandez,PSV,,11,4.7333,0.0,0.0,0.0,0.0,0.0,0.0
 Paul Wanner,PSV,,9,4.4556,0.0,0.0,0.0,0.0,0.0,0.0
-Ruben van Bommel,PSV,,12,9.0,0.5556,0.5556,0.3333,0.3333,3.0,0.0
-Sven Mijnans,PSV,,12,8.1556,1.1035,1.1035,0.3678,0.3678,0.0,0.0
+Ruben van Bommel,PSV,,12,9.0,0.7778,0.7778,0.3333,0.3333,3.0,0.0
+Sven Mijnans,PSV,,12,8.1556,1.1035,1.1035,0.4905,0.4905,0.0,0.0
 Guus Til,PSV,,13,11.2667,0.6213,0.6213,0.0,0.0,0.0,0.0
 Ricardo Pepi,PSV,,10,5.6333,0.7101,0.7101,0.0,0.0,0.0,0.0
 Yarek Gasiorowski,PSV,,10,1.0889,0.0,0.0,0.0,0.0,0.0,0.0
@@ -181,7 +181,7 @@ Amir Bouhamdi,PSV,,9,2.1889,0.0,0.0,0.0,0.0,0.0,0.0
 Joey Veerman,PSV,,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 Mattijs Branderhorst,Fortuna Sittard,,12,12.0,0.0,0.0,0.0,0.0,0.0,0.0
 Jasper Dahlhaus,Fortuna Sittard,,13,9.1111,0.0,0.0,0.0,0.0,0.0,0.0
-Justin Hubner,Fortuna Sittard,,13,13.0,0.0,0.0,0.0,0.0,2.0,0.0
+Justin Hubner,Fortuna Sittard,,13,13.0,0.0,0.0,0.0,0.0,0.0,0.0
 Syb van Ottele,Fortuna Sittard,,13,9.0778,0.0,0.0,0.0,0.0,0.0,0.0
 Ivo Pinto,Fortuna Sittard,,13,11.7667,0.0,0.0,0.0,0.0,0.0,0.0
 Siebe Wylin,Fortuna Sittard,,12,3.1778,0.0,0.0,0.0,0.0,0.0,0.0
@@ -202,18 +202,18 @@ Rik Mulders,SC Cambuur,,11,2.1222,0.0,0.0,0.0,0.0,0.0,0.0
 Lucas Jetten,SC Cambuur,,10,3.8889,0.0,0.0,0.0,0.0,0.0,0.0
 Nicky Souren,SC Cambuur,,13,12.8667,0.0,0.0,0.0,0.0,3.0,0.0
 Iwan Henstra,SC Cambuur,,13,4.8778,0.0,0.0,0.0,0.0,0.0,0.0
-Rafik El Arguioui,SC Cambuur,,13,12.5556,0.4779,0.4779,0.3982,0.3982,0.0,0.0
-Ilyes Hamache,SC Cambuur,,13,11.1333,0.5389,0.5389,0.2695,0.2695,0.0,0.0
+Rafik El Arguioui,SC Cambuur,,13,12.5556,0.5575,0.5575,0.3982,0.3982,0.0,0.0
+Ilyes Hamache,SC Cambuur,,13,11.1333,0.6287,0.6287,0.3593,0.3593,0.0,0.0
 S Vink,SC Cambuur,,12,2.4222,0.0,0.0,0.0,0.0,0.0,0.0
 Jorn Berkhout,SC Cambuur,,10,1.2889,0.0,0.0,0.0,0.0,0.0,0.0
-Morgan Costarelli,SC Cambuur,,13,10.2444,0.0,0.0,0.0,0.0,0.0,0.0
+Morgan Costarelli,SC Cambuur,,13,10.2444,0.0,0.0,0.2928,0.2928,0.0,0.0
 Ethan Apkakou,SC Cambuur,,11,1.7,0.0,0.0,0.0,0.0,0.0,0.0
 Sami Bouhoudane,SC Cambuur,,12,5.2889,0.0,0.0,0.5672,0.5672,0.0,0.0
 Nicolas Binder,SC Cambuur,,13,7.1333,0.8411,0.8411,0.0,0.0,0.0,0.0
 F Kvam,SC Cambuur,,10,2.8889,0.0,0.0,0.0,0.0,0.0,0.0
 Stijn van Gassel,Excelsior,,13,13.0,0.0,0.0,0.0,0.0,0.0,0.0
 Simon Janssen,Excelsior,,12,7.5,0.0,0.0,0.4,0.4,0.0,0.0
-Jan Plug,Excelsior,,13,13.0,0.0,0.0,0.0,0.0,2.0,0.0
+Jan Plug,Excelsior,,13,13.0,0.0,0.0,0.0,0.0,0.0,0.0
 Rick Meissen,Excelsior,,13,13.0,0.0,0.0,0.0,0.0,0.0,0.0
 Nolan Martens,Excelsior,,2,1.3222,0.0,0.0,0.0,0.0,0.0,0.0
 Daniel van Vianen,Excelsior,,11,4.6,0.0,0.0,0.0,0.0,0.0,0.0
@@ -223,7 +223,7 @@ Irakli Yegoian,Excelsior,,13,12.5333,0.3191,0.3191,0.3989,0.3989,0.0,0.0
 David Garden,Excelsior,,12,7.8222,0.0,0.0,0.0,0.0,0.0,0.0
 Casper Widell,Excelsior,,13,12.1667,0.0,0.0,0.0,0.0,0.0,0.0
 Valentin Sulzbacher,Excelsior,,11,1.3,0.0,0.0,0.0,0.0,0.0,0.0
-Aymen Sliti,Excelsior,,13,8.7222,0.0,0.0,0.0,0.0,0.0,0.0
+Aymen Sliti,Excelsior,,13,8.7222,0.4586,0.4586,0.0,0.0,0.0,0.0
 Ilano Silva Timas,Excelsior,,10,2.6111,0.0,0.0,0.0,0.0,0.0,0.0
 Nesto Groen,Excelsior,,11,1.8222,0.0,0.0,0.0,0.0,0.0,1.0
 Bernt Klaverboer,sc Heerenveen,,13,13.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -248,10 +248,10 @@ Robin Pröpper,FC Twente,,13,11.5222,0.0,0.0,0.0,0.0,0.0,0.0
 Max Bruns,FC Twente,,8,5.0556,0.0,0.0,0.0,0.0,0.0,0.0
 Bart van Rooij,FC Twente,,13,12.0222,0.0,0.0,0.0,0.0,0.0,0.0
 Thomas van den Belt,FC Twente,,12,3.5444,0.0,0.0,0.0,0.0,0.0,0.0
-Ramiz Zerrouki,FC Twente,,13,12.8556,0.0,0.0,0.0,0.0,2.0,0.0
+Ramiz Zerrouki,FC Twente,,13,12.8556,0.0,0.0,0.0,0.0,0.0,0.0
 Daan Rots,FC Twente,,13,9.0,0.0,0.0,0.0,0.0,0.0,0.0
 Marko Pjaca,FC Twente,,13,5.9667,0.0,0.0,0.0,0.0,0.0,0.0
-Wout Weghorst,FC Twente,,13,12.2333,0.7357,0.7357,0.1635,0.1635,0.0,0.0
+Wout Weghorst,FC Twente,,13,12.2333,0.7357,0.7357,0.2452,0.2452,3.0,0.0
 Sondre Rjaster,FC Twente,,12,9.9667,0.0,0.0,0.0,0.0,0.0,0.0
 Joel Drommel,FC Twente,,13,7.0,0.0,0.0,0.0,0.0,0.0,0.0
 Ruud Nijstad,FC Twente,,13,11.5,0.0,0.0,0.0,0.0,0.0,0.0
@@ -272,17 +272,17 @@ Lushendry Edward Martes,Sparta Rotterdam,,13,12.8,0.0,0.0,0.0,0.0,0.0,0.0
 Teo Quintero,Sparta Rotterdam,,12,2.8556,0.0,0.0,0.0,0.0,0.0,0.0
 Robin van Cruijsen,Sparta Rotterdam,,11,5.4444,0.0,0.0,0.0,0.0,0.0,0.0
 Mitchell van Bergen,Sparta Rotterdam,,11,6.7889,0.0,0.0,0.0,0.0,0.0,0.0
-Milan Zonneveld,Sparta Rotterdam,,13,10.1667,0.6885,0.6885,0.2951,0.2951,0.0,0.0
+Milan Zonneveld,Sparta Rotterdam,,13,10.1667,0.7869,0.7869,0.2951,0.2951,0.0,0.0
 Joel Ideho,Sparta Rotterdam,,10,1.1667,0.0,0.0,0.0,0.0,0.0,0.0
 Tjark Ernst,Feyenoord,,13,13.0,0.0,0.0,0.0,0.0,0.0,0.0
-Mika Mármol,Feyenoord,,13,12.6778,0.0,0.0,0.1578,0.1578,0.0,0.0
+Mika Mármol,Feyenoord,,13,12.6778,0.0,0.0,0.0,0.0,0.0,0.0
 Thijs Kraaijeveld,Feyenoord,,12,3.2889,0.0,0.0,0.0,0.0,0.0,0.0
 Jeremiah St. Juste,Feyenoord,,9,7.3778,0.0,0.0,0.0,0.0,0.0,0.0
 Givairo Read,Feyenoord,,13,12.3444,0.0,0.0,0.405,0.405,0.0,0.0
 Charles Vanhoutte,Feyenoord,,13,10.4222,0.0,0.0,0.0,0.0,3.0,0.0
 Gjivai Zechiël,Feyenoord,,13,12.4444,0.4018,0.4018,0.3214,0.3214,0.0,0.0
 Gaoussou Diarra,Feyenoord,,10,4.7556,0.0,0.0,0.0,0.0,0.0,0.0
-Luciano Valente,Feyenoord,,13,11.5444,0.4331,0.4331,0.0,0.0,0.0,0.0
+Luciano Valente,Feyenoord,,13,11.5444,0.5197,0.5197,0.0,0.0,0.0,0.0
 Anis Hadj Moussa,Feyenoord,,11,10.8444,0.6455,0.6455,0.0,0.0,0.0,0.0
 Ayase Ueda,Feyenoord,,9,3.4222,0.0,0.0,0.0,0.0,0.0,0.0
 Sem Steijn,Feyenoord,,11,2.8667,0.0,0.0,0.0,0.0,0.0,0.0
@@ -303,7 +303,7 @@ Filip Kostić,PSV,,11,4.6333,0.0,0.0,0.0,0.0,3.0,0.0
 Daouda Weidmann,FC Twente,,11,9.8667,0.0,0.0,0.0,0.0,0.0,0.0
 Filip Thorvaldsen,FC Twente,,7,1.9667,0.0,0.0,0.0,0.0,0.0,0.0
 Vasilios Barkas,FC Utrecht,,9,9.0,0.0,0.0,0.0,0.0,0.0,0.0
-Artem Stepanov,FC Utrecht,,12,7.0111,0.8558,0.8558,0.0,0.0,0.0,0.0
+Artem Stepanov,FC Utrecht,,12,7.0111,1.141,1.141,0.0,0.0,3.0,0.0
 Matisse Didden,FC Utrecht,,11,10.2556,0.0,0.0,0.0,0.0,0.0,0.0
 Neville Ogidi Nwankwo,FC Utrecht,,8,1.9111,0.0,0.0,0.0,0.0,0.0,0.0
 Matej Sin,ADO Den Haag,,10,4.0667,0.0,0.0,0.0,0.0,0.0,0.0
@@ -324,7 +324,7 @@ Javi Lopez,Feyenoord,,11,5.7444,0.0,0.0,0.0,0.0,0.0,0.0
 Andrej Kostić,Sparta Rotterdam,,11,1.5444,0.0,0.0,0.0,0.0,0.0,0.0
 Per Kloosterboer,FC Utrecht,,11,2.7556,0.0,0.0,0.0,0.0,0.0,0.0
 Jonas Jensen-Abbew,ADO Den Haag,,12,6.1444,0.0,0.0,0.0,0.0,0.0,0.0
-Ágúst Orri Thorsteinsson,Excelsior,,10,7.6111,0.0,0.0,0.0,0.0,0.0,0.0
+Ágúst Orri Thorsteinsson,Excelsior,,10,7.6111,0.0,0.0,0.3942,0.3942,0.0,0.0
 Eric Da Silva Moreira,Excelsior,,9,5.6111,0.0,0.0,0.0,0.0,0.0,0.0
 Kasey Bos,Excelsior,,10,5.6,0.0,0.0,0.0,0.0,0.0,0.0
 P Schuurs,NEC,,8,2.6778,0.0,0.0,0.0,0.0,0.0,0.0
@@ -342,7 +342,7 @@ Anass Zarrouk,Willem II,,8,3.1111,0.0,0.0,0.0,0.0,0.0,0.0
 Ar Jany Martha,Telstar,,10,5.0778,0.0,0.0,0.0,0.0,0.0,0.0
 Ayodele Thomas,NEC,,7,2.1778,0.0,0.0,0.0,0.0,0.0,0.0
 Dennis Geiger,NEC,,7,2.9778,0.0,0.0,0.0,0.0,0.0,0.0
-Nikolas Panagiotou,FC Utrecht,,9,8.6444,0.0,0.0,0.0,0.0,0.0,0.0
+Nikolas Panagiotou,FC Utrecht,,9,8.6444,0.0,0.0,0.0,0.0,3.0,0.0
 Nordin Amrabat,FC Utrecht,,9,1.1333,0.0,0.0,0.0,0.0,0.0,0.0
 Marius Broholm,FC Utrecht,,7,4.1444,0.0,0.0,0.0,0.0,0.0,0.0
 Jerayno Schaken,Feyenoord,,7,1.3333,0.0,0.0,0.0,0.0,0.0,0.0

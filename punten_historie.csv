@@ -3993,3 +3993,458 @@ ronde,speler_id,speler,club,behaald
 14,marcus-linday,Marcus Linday,sc Heerenveen,16.0
 14,nolhan-courtens,Nolhan Courtens,sc Heerenveen,36.0
 14,ringo-meerveld,Ringo Meerveld,sc Heerenveen,70.0
+15,illaijh-de-ruijter,Illaijh de Ruijter,ADO Den Haag,4.0
+15,jonas-jensen-abbew,Jonas Jensen-Abbew,ADO Den Haag,8.0
+15,lasse-wilhelm,Lasse Wilhelm,ADO Den Haag,6.0
+15,matteo-waem,Matteo Waem,ADO Den Haag,-8.0
+15,milan-hokke,Milan Hokke,ADO Den Haag,-1.0
+15,othniel-raterink,Othniël Raterink,ADO Den Haag,3.0
+15,pascal-mulder,Pascal Mulder,ADO Den Haag,0.0
+15,sekou-sylla,Sekou Sylla,ADO Den Haag,13.0
+15,cameron-peupion,Cameron Peupion,ADO Den Haag,7.0
+15,dani-van-loenen,Dani van Loenen,ADO Den Haag,0.0
+15,daryl-van-mieghem,Daryl van Mieghem,ADO Den Haag,15.0
+15,donat-barany,Donát Bárány,ADO Den Haag,8.0
+15,evan-rottier,Evan Rottier,ADO Den Haag,31.0
+15,jalen-hawkins,Jalen Hawkins,ADO Den Haag,8.0
+15,jesse-bal,Jesse Bal,ADO Den Haag,14.0
+15,luka-reischl,Luka Reischl,ADO Den Haag,0.0
+15,yannick-eduardo,Yannick Eduardo,ADO Den Haag,34.0
+15,caleb-kramer,Caleb Kramer,ADO Den Haag,0.0
+15,kilian-nikiema,Kilian Nikièma,ADO Den Haag,9.0
+15,niclas-thiede,Niclas Thiede,ADO Den Haag,0.0
+15,sem-eekhout,Sem Eekhout,ADO Den Haag,0.0
+15,finn-de-bruin,Finn de Bruin,ADO Den Haag,0.0
+15,jan-zamburek,Jan Zamburek,ADO Den Haag,8.0
+15,juho-kilo,Juho Kilo,ADO Den Haag,28.0
+15,matej-sin,Matej Sin,ADO Den Haag,13.0
+15,mylian-jimenez,Mylian Jiménez,ADO Den Haag,1.0
+15,andrea-natali,Andrea Natali,AZ,0.0
+15,denso-kasius,Denso Kasius,AZ,4.0
+15,elijah-dijkstra,Elijah Dijkstra,AZ,33.0
+15,mateo-chavez,Mateo Chávez,AZ,83.0
+15,mees-de-wit,Mees de Wit,AZ,11.0
+15,rion-ichihara,Rion Ichihara,AZ,3.0
+15,seiya-maikuma,Seiya Maikuma,AZ,34.0
+15,wesley-hoedt,Wesley Hoedt,AZ,7.0
+15,wouter-goes,Wouter Goes,AZ,31.0
+15,ayoub-oufkir,Ayoub Oufkir,AZ,33.0
+15,bendeguz-kovacs,Bendegúz Kovács,AZ,8.0
+15,jizz-hornkamp,Jizz Hornkamp,AZ,19.0
+15,mexx-meerdink,Mexx Meerdink,AZ,63.0
+15,ro-zangelo-daal,Ro-Zangelo Daal,AZ,60.0
+15,wassim-bouziane,Wassim Bouziane,AZ,5.0
+15,weslley-patati,Weslley Patati,AZ,19.0
+15,hobie-verhulst,Hobie Verhulst,AZ,0.0
+15,jari-de-busser,Jari De Busser,AZ,42.0
+15,rome-jayden-owusu-oduro,Rome-Jayden Owusu-Oduro,AZ,0.0
+15,calvin-stengs,Calvin Stengs,AZ,49.0
+15,dave-kwakman,Dave Kwakman,AZ,46.0
+15,hessel-de-wit,Hessel de Wit,AZ,3.0
+15,jordy-clasie,Jordy Clasie,AZ,34.0
+15,kees-smit,Kees Smit,AZ,24.0
+15,lewis-schouten,Lewis Schouten,AZ,33.0
+15,peer-koopmeiners,Peer Koopmeiners,AZ,32.0
+15,valdemar-byskov,Valdemar Byskov,AZ,21.0
+15,aaron-bouwman,Aaron Bouwman,Ajax,35.0
+15,anton-gaaei,Anton Gaaei,Ajax,10.0
+15,caio-henrique,Caio Henrique,Ajax,21.0
+15,daley-blind,Daley Blind,Ajax,7.0
+15,dies-janse,Dies Janse,Ajax,14.0
+15,jofre-torrents,Jofre Torrents,Ajax,6.0
+15,lucas-rosa,Lucas Rosa,Ajax,27.0
+15,owen-wijndal,Owen Wijndal,Ajax,26.0
+15,youri-baas,Youri Baas,Ajax,42.0
+15,kasper-dolberg,Kasper Dolberg,Ajax,29.0
+15,marcos-leonardo,Marcos Leonardo,Ajax,25.0
+15,oliver-edvardsen,Oliver Edvardsen,Ajax,12.0
+15,tolu-arokodare,Tolu Arokodare,Ajax,67.0
+15,joeri-heerkens,Joeri Heerkens,Ajax,0.0
+15,maarten-paes,Maarten Paes,Ajax,12.0
+15,marc-ter-stegen,Marc-André ter Stegen,Ajax,37.0
+15,abdellah-ouazane,Abdellah Ouazane,Ajax,32.0
+15,davy-klaassen,Davy Klaassen,Ajax,67.0
+15,jorthy-mokio,Jorthy Mokio,Ajax,57.0
+15,julian-brandt,Julian Brandt,Ajax,87.0
+15,oscar-gloukh,Oscar Gloukh,Ajax,52.0
+15,rayane-bounida,Rayane Bounida,Ajax,16.0
+15,sofyan-amrabat,Sofyan Amrabat,Ajax,19.0
+15,steven-berghuis,Steven Berghuis,Ajax,34.0
+15,casper-widell,Casper Widell,Excelsior,46.0
+15,eric-da-silva-moreira,Eric da Silva Moreira,Excelsior,17.0
+15,giulliano-cairo,Guilliano Cairo,Excelsior,6.0
+15,jan-plug,Jan Plug,Excelsior,20.0
+15,kasey-bos,Kasey Bos,Excelsior,11.0
+15,osman-turay,Osman Turay,Excelsior,6.0
+15,rick-meissen,Rick Meissen,Excelsior,33.0
+15,simon-janssen,Simon Janssen,Excelsior,26.0
+15,alireza-jahanbakhsh,Alireza Jahanbakhsh,Excelsior,8.0
+15,aymen-sliti,Aymen Sliti,Excelsior,45.0
+15,david-garden,David Garden,Excelsior,32.0
+15,mario-dominguez,Mario Domínguez,Excelsior,10.0
+15,nesto-groen,Nesto Groen,Excelsior,8.0
+15,agust-orri-thorsteinsson,Ágúst Orri Thorsteinsson,Excelsior,14.0
+15,celton-biai,Celton Biai,Excelsior,0.0
+15,stijn-van-gassel,Stijn van Gassel,Excelsior,37.0
+15,tijmen-holla,Tijmen Holla,Excelsior,0.0
+15,daniel-van-vianen,Daniel van Vianen,Excelsior,6.0
+15,ilano-silva-timas,Ilano Silva Timas,Excelsior,17.0
+15,irakli-yegoian,Irakli Yegoian,Excelsior,50.0
+15,lennard-hartjes,Lennard Hartjes,Excelsior,19.0
+15,noah-naujoks,Noah Naujoks,Excelsior,25.0
+15,valentin-sulzbacher,Valentin Sulzbacher,Excelsior,3.0
+15,y-finey,Yacqub Finey,Excelsior,0.0
+15,elvis-van-der-laan,Elvis van der Laan,FC Groningen,7.0
+15,jesper-mosselaar,Jesper Mosselaar,FC Groningen,0.0
+15,marco-rente,Marco Rente,FC Groningen,35.0
+15,mark-csinger,Márk Csinger,FC Groningen,10.0
+15,nikolas-brandis,Nikolas Brandis,FC Groningen,4.0
+15,thijmen-blokzijl,Thijmen Blokzijl,FC Groningen,23.0
+15,tyrique-mercera,Tyrique Mercera,FC Groningen,3.0
+15,wouter-prins,Wouter Prins,FC Groningen,10.0
+15,brynjolfur-willumsson,Brynjólfur Willumsson,FC Groningen,69.0
+15,jacob-ondrejka,Jacob Ondrejka,FC Groningen,23.0
+15,nils-eggens,Nils Eggens,FC Groningen,17.0
+15,oskar-zawada,Oskar Zawada,FC Groningen,6.0
+15,ryan-metu,Ryan Metu,FC Groningen,6.0
+15,thom-van-bergen,Thom van Bergen,FC Groningen,75.0
+15,etienne-vaessen,Etienne Vaessen,FC Groningen,17.0
+15,lovro-stubljar,Lovro Stubljar,FC Groningen,0.0
+15,rijk-janse,Rijk Janse,FC Groningen,0.0
+15,alvin-nordin,Alvin Nordin,FC Groningen,3.0
+15,david-van-der-werff,David van der Werff,FC Groningen,32.0
+15,jahelille-hall,Jahelille Hall,FC Groningen,0.0
+15,jismerai-dillema,Jismerai Dillema,FC Groningen,0.0
+15,jorg-schreuders,Jorg Schreuders,FC Groningen,34.0
+15,pelle-clement,Pelle Clement,FC Groningen,22.0
+15,tika-de-jonge,Tika de Jonge,FC Groningen,13.0
+15,travis-hernes,Travis Hernes,FC Groningen,5.0
+15,tygo-land,Tygo Land,FC Groningen,32.0
+15,aske-adelgaard,Aske Adelgaard,FC Twente,39.0
+15,bart-van-rooij,Bart van Rooij,FC Twente,46.0
+15,jip-meilink,Jip Meilink,FC Twente,0.0
+15,krzysztof-kurowski,Krzysztof Kurowski,FC Twente,3.0
+15,max-bruns,Max Bruns,FC Twente,20.0
+15,robin-propper,Robin Pröpper,FC Twente,59.0
+15,ruud-nijstad,Ruud Nijstad,FC Twente,52.0
+15,stav-lemkin,Stav Lemkin,FC Twente,9.0
+15,daan-rots,Daan Rots,FC Twente,44.0
+15,filip-thorvaldsen,Filip Thorvaldsen,FC Twente,16.0
+15,lucas-vennegoor-of-hesselink,Lucas Vennegoor of Hesselink,FC Twente,24.0
+15,marko-pjaca,Marko Pjaca,FC Twente,48.0
+15,naci-unuvar,Naci Ünüvar,FC Twente,0.0
+15,sondre-rjaster,Sondre Ørjasæter,FC Twente,58.0
+15,wout-weghorst,Wout Weghorst,FC Twente,73.0
+15,joel-drommel,Joël Drommel,FC Twente,42.0
+15,lars-unnerstall,Lars Unnerstall,FC Twente,23.0
+15,remko-pasveer,Remko Pasveer,FC Twente,0.0
+15,yannick-gerritsen,Yannick Gerritsen,FC Twente,0.0
+15,benjamin-nagel,Benjamin Nagel,FC Twente,0.0
+15,daouda-weidmann,Daouda Weidmann,FC Twente,48.0
+15,gijs-besselink,Gijs Besselink,FC Twente,0.0
+15,jordy-bawuah,Jordy Bawuah,FC Twente,17.0
+15,kristian-hlynsson,Kristian Hlynsson,FC Twente,16.0
+15,ramiz-zerrouki,Ramiz Zerrouki,FC Twente,39.0
+15,thomas-van-den-belt,Thomas van den Belt,FC Twente,35.0
+15,younes-taha,Younes Taha,FC Twente,46.0
+15,arthur-zagre,Arthur Zagré,FC Utrecht,11.0
+15,guus-offerhaus,Guus Offerhaus,FC Utrecht,-4.0
+15,jakov-medic,Jakov Medic,FC Utrecht,1.0
+15,kevin-paredes,Kevin Paredes,FC Utrecht,1.0
+15,matisse-didden,Matisse Didden,FC Utrecht,35.0
+15,neville-ogidi-nwankwo,Neville Ogidi Nwankwo,FC Utrecht,1.0
+15,niklas-vesterlund,Niklas Vesterlund,FC Utrecht,22.0
+15,per-kloosterboer,Per Kloosterboer,FC Utrecht,8.0
+15,siebe-horemans,Siebe Horemans,FC Utrecht,9.0
+15,adrian-blake,Adrian Blake,FC Utrecht,28.0
+15,artem-stepanov,Artem Stepanov,FC Utrecht,46.0
+15,emmanuel-chigozie-owen,Emmanuel Chigozie Owen,FC Utrecht,0.0
+15,nordin-amrabat,Nordin Amrabat,FC Utrecht,9.0
+15,sem-van-duijn,Sem van Duijn,FC Utrecht,20.0
+15,yoann-cathline,Yoann Cathline,FC Utrecht,45.0
+15,angel-alarcon,Ángel Alarcón,FC Utrecht,38.0
+15,kevin-gadellaa,Kevin Gadellaa,FC Utrecht,0.0
+15,mees-eppink,Mees Eppink,FC Utrecht,0.0
+15,vasilios-barkas,Vasilis Barkas,FC Utrecht,8.0
+15,dani-de-wit,Dani de Wit,FC Utrecht,30.0
+15,davy-van-den-berg,Davy van den Berg,FC Utrecht,15.0
+15,joris-van-overeem,Joris van Overeem,FC Utrecht,16.0
+15,marius-broholm,Marius Broholm,FC Utrecht,9.0
+15,oualid-agougil,Oualid Agougil,FC Utrecht,10.0
+15,gijs-smal,Gijs Smal,Feyenoord,0.0
+15,givairo-read,Givairo Read,Feyenoord,68.0
+15,javi-lopez,Javi López,Feyenoord,26.0
+15,jeremiah-st-juste,Jeremiah St. Juste,Feyenoord,32.0
+15,mats-deijl,Mats Deijl,Feyenoord,9.0
+15,mika-marmol,Mika Mármol,Feyenoord,46.0
+15,tijme-wessels,Tijme Wessels,Feyenoord,6.0
+15,tsuyoshi-watanabe,Tsuyoshi Watanabe,Feyenoord,23.0
+15,anis-hadj-moussa,Anis Hadj Moussa,Feyenoord,63.0
+15,gaoussou-diarra,Gaoussou Diarra,Feyenoord,32.0
+15,goncalo-borges,Gonçalo Borges,Feyenoord,1.0
+15,jivayno-zinhagel,Jivayno Zinhagel,Feyenoord,12.0
+15,nacho-ferri,Nacho Ferri,Feyenoord,60.0
+15,shaqueel-van-persie,Shaqueel van Persie,Feyenoord,15.0
+15,florian-kastenmeier,Florian Kastenmeier,Feyenoord,1.0
+15,liam-bossin,Liam Bossin,Feyenoord,0.0
+15,mannou-berger,Mannou Berger,Feyenoord,0.0
+15,tjark-ernst,Tjark Ernst,Feyenoord,45.0
+15,charles-vanhoutte,Charles Vanhoutte,Feyenoord,20.0
+15,gjivai-zechiel,Gjivai Zechiël,Feyenoord,72.0
+15,jakub-moder,Jakub Moder,Feyenoord,1.0
+15,luciano-valente,Luciano Valente,Feyenoord,76.0
+15,oussama-targhalline,Oussama Targhalline,Feyenoord,22.0
+15,sem-steijn,Sem Steijn,Feyenoord,34.0
+15,thijs-kraaijeveld,Thijs Kraaijeveld,Feyenoord,22.0
+15,tobias-van-den-elshout,Tobias van den Elshout,Feyenoord,14.0
+15,ivo-pinto,Ivo Pinto,Fortuna Sittard,33.0
+15,ivan-marquez,Iván Márquez,Fortuna Sittard,11.0
+15,jasper-dahlhaus,Jasper Dahlhaus,Fortuna Sittard,31.0
+15,justin-hubner,Justin Hubner,Fortuna Sittard,36.0
+15,kevin-van-burgsteden,Kevin van Burgsteden,Fortuna Sittard,0.0
+15,rodrigo-guth,Rodrigo Guth,Fortuna Sittard,35.0
+15,siebe-wylin,Siebe Wylin,Fortuna Sittard,13.0
+15,syb-van-ottele,Syb van Ottele,Fortuna Sittard,29.0
+15,anthony-descotte,Anthony Descotte,Fortuna Sittard,56.0
+15,kristoffer-peterson,Kristoffer Peterson,Fortuna Sittard,12.0
+15,lequincio-zeefuik,Lequincio Zeefuik,Fortuna Sittard,30.0
+15,ole-romeny,Ole Romeny,Fortuna Sittard,8.0
+15,kaylen,Kaylen Reitmaier,Fortuna Sittard,0.0
+15,luuk-koopmans,Luuk Koopmans,Fortuna Sittard,8.0
+15,mattijs-branderhorst,Mattijs Branderhorst,Fortuna Sittard,30.0
+15,edouard-michut,Edouard Michut,Fortuna Sittard,29.0
+15,gani-buyukhan,Gani Buyukhan,Fortuna Sittard,1.0
+15,mohamed-ihattaren,Mohamed Ihattaren,Fortuna Sittard,59.0
+15,moussa-gbemou,Moussa Gbemou,Fortuna Sittard,1.0
+15,nick-de-groot,Nick de Groot,Fortuna Sittard,23.0
+15,philip-brittijn,Philip Brittijn,Fortuna Sittard,36.0
+15,shiloh-t-zand,Shiloh 't Zand,Fortuna Sittard,32.0
+15,sven-simons,Sven Simons,Fortuna Sittard,7.0
+15,yassin-oukili,Yassin Oukili,Fortuna Sittard,11.0
+15,alfons-sampsted,Alfons Sampsted,Go Ahead Eagles,24.0
+15,dean-james,Dean James,Go Ahead Eagles,19.0
+15,eus-waayers,Eus Waayers,Go Ahead Eagles,0.0
+15,gerrit-nauber,Gerrit Nauber,Go Ahead Eagles,3.0
+15,giovanni-van-zwam,Giovanni van Zwam,Go Ahead Eagles,10.0
+15,joris-kramer,Joris Kramer,Go Ahead Eagles,14.0
+15,julius-dirksen,Julius Dirksen,Go Ahead Eagles,19.0
+15,terence-lantveld,Terence Lantveld,Go Ahead Eagles,0.0
+15,tino-jukic,Tino Jukic,Go Ahead Eagles,7.0
+15,tomas-galvez,Tomas Galvez,Go Ahead Eagles,11.0
+15,dani-tijman,Dani Tijman,Go Ahead Eagles,0.0
+15,erik-flataker,Erik Flataker,Go Ahead Eagles,18.0
+15,mathis-suray,Mathis Suray,Go Ahead Eagles,53.0
+15,ofosu-boakye,Ofosu Boakye,Go Ahead Eagles,0.0
+15,oskar-sivertsen,Oskar Sivertsen,Go Ahead Eagles,15.0
+15,richonell-margaret,Richonell Margaret,Go Ahead Eagles,4.0
+15,stefan-ingi-sigurdarson,Stefán Ingi Sigurdarson,Go Ahead Eagles,43.0
+15,sren-tengstedt,Søren Tengstedt,Go Ahead Eagles,92.0
+15,thibo-baeten,Thibo Baeten,Go Ahead Eagles,14.0
+15,victor-edvardsen,Victor Edvardsen,Go Ahead Eagles,47.0
+15,kjetil-haug,Kjetil Haug,Go Ahead Eagles,14.0
+15,nando-verdoni,Nando Verdoni,Go Ahead Eagles,0.0
+15,sasha-panah,Nick Marsman,Go Ahead Eagles,0.0
+15,thomas-hulleman,Thomas Hulleman,Go Ahead Eagles,0.0
+15,evert-linthorst,Evert Linthorst,Go Ahead Eagles,25.0
+15,melle-meulensteen,Melle Meulensteen,Go Ahead Eagles,30.0
+15,robbin-weijenberg,Robbin Weijenberg,Go Ahead Eagles,3.0
+15,yassir-salah-rahmouni,Yassir Salah Rahmouni,Go Ahead Eagles,10.0
+15,ahmetcan-kaplan,Ahmetcan Kaplan,NEC,0.0
+15,almugera-kabar,Almugera Kabar,NEC,0.0
+15,bram-nuytinck,Bram Nuytinck,NEC,8.0
+15,deveron-fonville,Deveron Fonville,NEC,16.0
+15,gabriel-bras,Gabriel Brás,NEC,3.0
+15,p-schuurs,Perr Schuurs,NEC,36.0
+15,philippe-sandler,Philippe Sandler,NEC,1.0
+15,t-storm,Tobias Storm,NEC,8.0
+15,ayodele-thomas,Ayodele Thomas,NEC,-1.0
+15,bryan-linssen,Bryan Linssen,NEC,10.0
+15,clement-bischoff,Clement Bischoff,NEC,14.0
+15,dusan-tadic,Dusan Tadic,NEC,28.0
+15,kaj-sierhuis,Kaj Sierhuis,NEC,17.0
+15,kevin-kers,Kevin Kers,NEC,24.0
+15,freek-entius,Freek Entius,NEC,0.0
+15,gonzalo-crettaz,Gonzalo Crettaz,NEC,12.0
+15,joep-geneste,Joep Geneste,NEC,0.0
+15,nikolas-polster,Nikolas Polster,NEC,2.0
+15,adam-tahaui,Adam Tahaui,NEC,26.0
+15,darko-nejasmic,Darko Nejasmic,NEC,21.0
+15,dennis-geiger,Dennis Geiger,NEC,6.0
+15,isak-hansen-aaren,Isak Hansen-Aarøen,NEC,-2.0
+15,jamiro-monteiro,Jamiro Monteiro,NEC,11.0
+15,merijn-van-de-wiel,Merijn van de Wiel,NEC,0.0
+15,noe-lebreton,Noé Lebreton,NEC,21.0
+15,tjaronn-chery,Tjaronn Chery,NEC,41.0
+15,willum-thor-willumsson,Willum Thór Willumsson,NEC,10.0
+15,damian-van-der-haar,Damian van der Haar,PEC Zwolle,30.0
+15,dylan-ruward,Dylan Ruward,PEC Zwolle,0.0
+15,jan-burger,Jan Bürger,PEC Zwolle,15.0
+15,nick-viergever,Nick Viergever,PEC Zwolle,32.0
+15,olivier-aertssen,Olivier Aertssen,PEC Zwolle,16.0
+15,sherel-floranus,Sherel Floranus,PEC Zwolle,-12.0
+15,simon-graves,Simon Graves,PEC Zwolle,22.0
+15,tijs-velthuis,Tijs Velthuis,PEC Zwolle,20.0
+15,dylan-mbayo,Dylan Mbayo,PEC Zwolle,42.0
+15,elias-srensen,Elias Sørensen,PEC Zwolle,18.0
+15,ibrahim-cissoko,Ibrahim Cissoko,PEC Zwolle,19.0
+15,koen-kostons,Koen Kostons,PEC Zwolle,19.0
+15,sydney-van-hooijdonk,Sydney van Hooijdonk,PEC Zwolle,30.0
+15,younes-namli,Younes Namli,PEC Zwolle,14.0
+15,duke-verduin,Duke Verduin,PEC Zwolle,0.0
+15,jasper-schendelaar,Jasper Schendelaar,PEC Zwolle,26.0
+15,tom-de-graaff,Tom de Graaff,PEC Zwolle,0.0
+15,gabriel-reiziger,Gabriël Reiziger,PEC Zwolle,1.0
+15,gilles-van-der-wal,Gilles van der Wal,PEC Zwolle,3.0
+15,jadiel-pereira-da-gama,Jadiel Pereira da Gama,PEC Zwolle,0.0
+15,nick-fichtinger,Nick Fichtinger,PEC Zwolle,5.0
+15,odysseus-velanas,Odysseus Velanas,PEC Zwolle,4.0
+15,ryan-thomas,Ryan Thomas,PEC Zwolle,13.0
+15,thijs-oosting,Thijs Oosting,PEC Zwolle,37.0
+15,t-sommer,Tobias Sommer,PEC Zwolle,10.0
+15,armando-obispo,Armando Obispo,PSV,30.0
+15,fabian-merien,Fabian Merién,PSV,0.0
+15,filip-kostic,Filip Kostic,PSV,36.0
+15,kiliann-sildillia,Kiliann Sildillia,PSV,26.0
+15,lutsharel-geertruida,Lutsharel Geertruida,PSV,40.0
+15,mauro-junior,Mauro Júnior,PSV,60.0
+15,ryan-flamingo,Ryan Flamingo,PSV,32.0
+15,sergino-dest,Sergiño Dest,PSV,69.0
+15,yarek-gasiorowski,Yarek Gasiorowski,PSV,24.0
+15,alassane-plea,Alassane Pléa,PSV,3.0
+15,amir-bouhamdi,Amir Bouhamdi,PSV,17.0
+15,dennis-man,Dennis Man,PSV,8.0
+15,esmir-bajraktarevic,Esmir Bajraktarevic,PSV,43.0
+15,ivan-perisic,Ivan Perisic,PSV,40.0
+15,ricardo-pepi,Ricardo Pepi,PSV,52.0
+15,ruben-van-bommel,Ruben van Bommel,PSV,71.0
+15,sami-ouaissa,Sami Ouaissa,PSV,0.0
+15,matej-kovar,Matej Kovar,PSV,47.0
+15,nick-olij,Nick Olij,PSV,0.0
+15,tijn-smolenaars,Tijn Smolenaars,PSV,0.0
+15,guus-til,Guus Til,PSV,88.0
+15,joel-van-den-berg,Joël van den Berg,PSV,15.0
+15,kodai-sano,Kodai Sano,PSV,44.0
+15,noah-fernandez,Noah Fernandez,PSV,27.0
+15,paul-wanner,Paul Wanner,PSV,25.0
+15,shuryjano-cornecion,Shuryjano Cornecion,PSV,15.0
+15,sven-mijnans,Sven Mijnans,PSV,101.0
+15,billy-van-duijl,Billy van Duijl,SC Cambuur,27.0
+15,devid-eugene-bouah,Devid Bouah,SC Cambuur,7.0
+15,ismael-baouf,Ismaël Baouf,SC Cambuur,29.0
+15,jamal-amofa,Jamal Amofa,SC Cambuur,18.0
+15,jorn-berkhout,Jorn Berkhout,SC Cambuur,4.0
+15,lucas-jetten,Lucas Jetten,SC Cambuur,1.0
+15,morgan-costarelli,Morgan Costarelli,SC Cambuur,38.0
+15,f-kvam,Fabian Kvam,SC Cambuur,16.0
+15,ilyes-hamache,Ilyes Hamache,SC Cambuur,64.0
+15,nicolas-binder,Nicolas Binder,SC Cambuur,55.0
+15,sami-bouhoudane,Sami Bouhoudane,SC Cambuur,14.0
+15,s-vink,Skye Vink,SC Cambuur,7.0
+15,wiebe-kooistra,Wiebe Kooistra,SC Cambuur,7.0
+15,jasper-meijster,Jasper Meijster,SC Cambuur,0.0
+15,luca-plogmann,Luca Plogmann,SC Cambuur,0.0
+15,matthijs-kalisvaart,Matthijs Kalisvaart,SC Cambuur,0.0
+15,thijs-jansen,Thijs Jansen,SC Cambuur,23.0
+15,daan-visser,Daan Visser,SC Cambuur,1.0
+15,damian-westerhof,Damian Westerhof,SC Cambuur,0.0
+15,ethan-apkakou,Ethan Apkakou,SC Cambuur,4.0
+15,iwan-henstra,Iwan Henstra,SC Cambuur,21.0
+15,mathieu-maertens,Mathieu Maertens,SC Cambuur,7.0
+15,nicky-souren,Nicky Souren,SC Cambuur,21.0
+15,rafik-el-arguioui,Rafik El Arguioui,SC Cambuur,70.0
+15,rik-mulders,Rik Mulders,SC Cambuur,11.0
+15,wiebe-van-der-heide,Wiebe van der Heide,SC Cambuur,0.0
+15,bas-kuipers,Bas Kuipers,Sparta Rotterdam,29.0
+15,boyd-reith,Boyd Reith,Sparta Rotterdam,1.0
+15,bruno-martins-indi,Bruno Martins Indi,Sparta Rotterdam,-3.0
+15,lushendry-edward-martes,Lushendry Martes,Sparta Rotterdam,21.0
+15,marvin-young,Marvin Young,Sparta Rotterdam,34.0
+15,nick-verschuren,Nick Verschuren,Sparta Rotterdam,23.0
+15,teo-quintero,Teo Quintero,Sparta Rotterdam,11.0
+15,andrej-kostic,Andrej Kostic,Sparta Rotterdam,8.0
+15,casper-terho,Casper Terho,Sparta Rotterdam,9.0
+15,giannino-vianello,Giannino Vianello,Sparta Rotterdam,4.0
+15,joel-ideho,Joel Ideho,Sparta Rotterdam,10.0
+15,milan-zonneveld,Milan Zonneveld,Sparta Rotterdam,64.0
+15,mitchell-van-bergen,Mitchell van Bergen,Sparta Rotterdam,13.0
+15,filip-bednarek,Filip Bednarek,Sparta Rotterdam,5.0
+15,michael-brouwer,Michael Brouwer,Sparta Rotterdam,8.0
+15,pascal-kuiper,Pascal Kuiper,Sparta Rotterdam,0.0
+15,rik-suur,Rik Suur,Sparta Rotterdam,0.0
+15,ayoni-santos,Ayoni Santos,Sparta Rotterdam,30.0
+15,cedric-hatenboer,Cedric Hatenboer,Sparta Rotterdam,11.0
+15,jens-toornstra,Jens Toornstra,Sparta Rotterdam,28.0
+15,julian-baas,Julian Baas,Sparta Rotterdam,6.0
+15,robin-van-cruijsen,Robin van Cruijsen,Sparta Rotterdam,19.0
+15,shunsuke-mito,Shunsuke Mito,Sparta Rotterdam,18.0
+15,abdelnour-soualhia,Abdelnour Soualhia,Telstar,38.0
+15,gerald-alders,Gerald Alders,Telstar,3.0
+15,jeff-hardeveld,Jeff Hardeveld,Telstar,11.0
+15,marvin-peersman,Marvin Peersman,Telstar,7.0
+15,nigel-ogidi-nwankwo,Nigel Ogidi Nwankwo,Telstar,0.0
+15,prince-aning,Prince Aning,Telstar,9.0
+15,sem-valk,Sem Valk,Telstar,21.0
+15,emirhan-demircan,Emirhan Demircan,Telstar,5.0
+15,fabiano-rust,Fabiano Rust,Telstar,3.0
+15,fofin-turay,Fofin Turay,Telstar,3.0
+15,jelani-seedorf,Jelani Seedorf,Telstar,4.0
+15,patrick-brouwer,Patrick Brouwer,Telstar,31.0
+15,rui-mendes,Rui Mendes,Telstar,9.0
+15,daan-reiziger,Daan Reiziger,Telstar,0.0
+15,finn-mulder,Finn Mulder,Telstar,0.0
+15,ronald-koeman-jr,Ronald Koeman,Telstar,20.0
+15,gabi-caschili,Gabi Caschili,Telstar,7.0
+15,harrie-kuster,Harrie Kuster,Telstar,0.0
+15,isaiah-ahmed,Isaiah Ahmed,Telstar,2.0
+15,nils-rossen,Nils Rossen,Telstar,10.0
+15,noach-shenkman,Noach Shenkman,Telstar,23.0
+15,rojendro-oudsten,Rojendro Oudsten,Telstar,5.0
+15,tyrone-owusu,Tyrone Owusu,Telstar,50.0
+15,alessandro-ciranni,Alessandro Ciranni,Willem II,12.0
+15,amine-et-taibi,Amine Et-Taïbi,Willem II,2.0
+15,finn-stam,Finn Stam,Willem II,-2.0
+15,hidde-ter-avest,Hidde ter Avest,Willem II,19.0
+15,jens-mathijsen,Jens Mathijsen,Willem II,0.0
+15,justin-hoogma,Justin Hoogma,Willem II,1.0
+15,mats-lemmens,Mats Lemmens,Willem II,3.0
+15,nathan-tjoe-a-on,Nathan Tjoe-A-On,Willem II,-1.0
+15,armin-culum,Armin Culum,Willem II,0.0
+15,devin-haen,Devin Haen,Willem II,27.0
+15,eser-gurbuz,Eser Gürbüz,Willem II,3.0
+15,jaden-slory,Jaden Slory,Willem II,3.0
+15,thomas-verheydt,Thomas Verheydt,Willem II,6.0
+15,karst-de-leeuw,Karst de Leeuw,Willem II,1.0
+15,maxime-delanghe,Maxime Delanghe,Willem II,3.0
+15,thomas-didillon-hodl,Thomas Didillon-Hödl,Willem II,0.0
+15,wouter-van-der-steen,Wouter van der Steen,Willem II,0.0
+15,anass-zarrouk,Anass Zarrouk,Willem II,9.0
+15,calvin-twigt,Calvin Twigt,Willem II,19.0
+15,jari-schuurman,Jari Schuurman,Willem II,1.0
+15,kasper-boogaard,Kasper Boogaard,Willem II,-2.0
+15,per-van-loon,Per van Loon,Willem II,0.0
+15,tonny-vilhena,Tonny Vilhena,Willem II,8.0
+15,uriel-van-aalst,Uriël van Aalst,Willem II,22.0
+15,vito-van-crooij,Vito van Crooij,Willem II,-1.0
+15,darling-bladi,Darling Bladi,sc Heerenveen,6.0
+15,hristiyan-petrov,Hristiyan Petrov,sc Heerenveen,17.0
+15,maas-willemsen,Maas Willemsen,sc Heerenveen,49.0
+15,mats-egbring,Mats Egbring,sc Heerenveen,9.0
+15,mees-hilgers,Mees Hilgers,sc Heerenveen,9.0
+15,oliver-braude,Oliver Braude,sc Heerenveen,57.0
+15,sam-kersten,Sam Kersten,sc Heerenveen,43.0
+15,vasilios-zagaritis,Vasilios Zagaritis,sc Heerenveen,33.0
+15,dylan-vente,Dylan Vente,sc Heerenveen,50.0
+15,jacob-trenskow,Jacob Trenskow,sc Heerenveen,68.0
+15,kirayno-schaken,Kirayno Schaken,sc Heerenveen,13.0
+15,lanroy-machine,Lanroy Machine,sc Heerenveen,7.0
+15,marko-farji,Marko Farji,sc Heerenveen,16.0
+15,maxence-rivera,Maxence Rivera,sc Heerenveen,42.0
+15,andries-noppert,Andries Noppert,sc Heerenveen,0.0
+15,bernt-klaverboer,Bernt Klaverboer,sc Heerenveen,52.0
+15,t-schreuder,Timo Schreuder,sc Heerenveen,0.0
+15,dirk-proper,Dirk Proper,sc Heerenveen,22.0
+15,levi-smans,Levi Smans,sc Heerenveen,37.0
+15,luca-oyen,Luca Oyen,sc Heerenveen,54.0
+15,marcus-linday,Marcus Linday,sc Heerenveen,19.0
+15,nolhan-courtens,Nolhan Courtens,sc Heerenveen,39.0
+15,ringo-meerveld,Ringo Meerveld,sc Heerenveen,73.0
