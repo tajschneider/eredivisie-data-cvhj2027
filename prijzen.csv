@@ -140,7 +140,7 @@ FC Groningen,Tygo Land,Midfielder,1.80,tygo-land,,0,,32.0
 FC Twente,Aske Adelgaard,Defender,1.50,aske-adelgaard,,0,,39.0
 FC Twente,Bart van Rooij,Defender,2.50,bart-van-rooij,,0,,46.0
 FC Twente,Björn Titulaer,Defender,1.00,bjorn-titulaer,,1,,
-FC Twente,Jip Meilink,Defender,1.00,jip-meilink,,1,,0.0
+FC Twente,Jip Meilink,Defender,1.00,jip-meilink,,1,,
 FC Twente,Juliën Mesbahi,Defender,1.00,julien-mesbahi,,0,,
 FC Twente,Krzysztof Kurowski,Defender,1.20,krzysztof-kurowski,,1,duur onbekend,3.0
 FC Twente,Max Bruns,Defender,1.80,max-bruns,,0,duur onbekend,20.0
@@ -213,7 +213,7 @@ Feyenoord,Tsuyoshi Watanabe,Defender,2.80,tsuyoshi-watanabe,,0,,23.0
 Feyenoord,Anis Hadj Moussa,Forward,3.00,anis-hadj-moussa,,0,,63.0
 Feyenoord,Gaoussou Diarra,Forward,2.00,gaoussou-diarra,,0,,32.0
 Feyenoord,Gonçalo Borges,Forward,2.00,goncalo-borges,,0,,1.0
-Feyenoord,Jivayno Zinhagel,Forward,1.50,jivayno-zinhagel,,0,duur onbekend,12.0
+Feyenoord,Jivayno Zinhagel,Forward,1.50,jivayno-zinhagel,,0,,12.0
 Feyenoord,Nacho Ferri,Forward,2.50,nacho-ferri,,1,,60.0
 Feyenoord,Shaqueel van Persie,Forward,2.00,shaqueel-van-persie,,0,,15.0
 Feyenoord,Florian Kastenmeier,Goalkeeper,2.00,florian-kastenmeier,,1,,1.0
@@ -413,7 +413,7 @@ Sparta Rotterdam,Joel Ideho,Forward,1.50,joel-ideho,,0,,10.0
 Sparta Rotterdam,Milan Zonneveld,Forward,1.80,milan-zonneveld,basis,0,,64.0
 Sparta Rotterdam,Mitchell van Bergen,Forward,2.00,mitchell-van-bergen,,0,,13.0
 Sparta Rotterdam,Filip Bednarek,Goalkeeper,1.50,filip-bednarek,,0,,5.0
-Sparta Rotterdam,Michael Brouwer,Goalkeeper,1.50,michael-brouwer,,0,duur onbekend,8.0
+Sparta Rotterdam,Michael Brouwer,Goalkeeper,1.50,michael-brouwer,,0,,8.0
 Sparta Rotterdam,Pascal Kuiper,Goalkeeper,1.20,pascal-kuiper,,1,,0.0
 Sparta Rotterdam,Rik Suur,Goalkeeper,1.00,rik-suur,,1,,0.0
 Sparta Rotterdam,Alwande Roaldsøy,Midfielder,1.20,a-roaldsy,,1,,
@@ -473,7 +473,7 @@ Willem II,Amine Lachkar,Midfielder,1.20,amine-lachkar,,1,,
 Willem II,Anass Zarrouk,Midfielder,1.20,anass-zarrouk,,0,,9.0
 Willem II,Calvin Twigt,Midfielder,1.50,calvin-twigt,,0,,19.0
 Willem II,Divano Fernandez Iglesias,Midfielder,1.00,divano-fernandez-iglesias,,1,,
-Willem II,Jari Schuurman,Midfielder,1.20,jari-schuurman,,0,,1.0
+Willem II,Jari Schuurman,Midfielder,1.20,jari-schuurman,,0,duur onbekend,1.0
 Willem II,Julian van Esdonk,Midfielder,1.20,julian-van-esdonk,,1,,
 Willem II,Kasper Boogaard,Midfielder,1.50,kasper-boogaard,,0,,-2.0
 Willem II,Per van Loon,Midfielder,1.00,per-van-loon,,0,,0.0
@@ -483,7 +483,7 @@ Willem II,Tonny Vilhena,Midfielder,1.80,tonny-vilhena,,1,,8.0
 Willem II,Uriël van Aalst,Midfielder,1.50,uriel-van-aalst,,0,,22.0
 Willem II,Vito van Crooij,Midfielder,1.80,vito-van-crooij,,0,,-1.0
 sc Heerenveen,Darling Bladi,Defender,1.50,darling-bladi,,1,,6.0
-sc Heerenveen,Hristiyan Petrov,Defender,1.50,hristiyan-petrov,,0,duur onbekend,17.0
+sc Heerenveen,Hristiyan Petrov,Defender,1.50,hristiyan-petrov,,0,,17.0
 sc Heerenveen,Jimte Scholten,Defender,1.20,jimte-scholten,,1,,
 sc Heerenveen,Maas Willemsen,Defender,1.80,maas-willemsen,,0,,49.0
 sc Heerenveen,Mats Egbring,Defender,1.20,mats-egbring,,0,,9.0

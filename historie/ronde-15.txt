@@ -1,12 +1,12 @@
 --transfers auto -> 1
 --horizon auto -> 3
 Periode 4; volgende periodestart over 3 ronden.
-  verwachte goals: 54 duels uit de bron zelf, 81 teruggerekend uit de marktkansen
-Clubratings uit 135 wedstrijden (thuisvoordeel x1.22)
-spelerstats geladen: 363 spelers uit spelerstats.csv
-afwezigen geladen: 124 spelers uit afwezigen.csv (opgehaald 2026-11-27)
-LET OP: opstellingen.csv bevat geen rijen voor ronde 15 - het bestand gaat over een andere ronde en wordt niet gebruikt.
-  26 speler(s) met voldoende speeltijd uitgesloten op afwezigen.csv (waren anders koopbaar):
+  verwachte goals: 63 duels uit de bron zelf, 81 teruggerekend uit de marktkansen
+Clubratings uit 144 wedstrijden (thuisvoordeel x1.21)
+spelerstats geladen: 372 spelers uit spelerstats.csv
+afwezigen geladen: 126 spelers uit afwezigen.csv (opgehaald 2026-12-03)
+opstellingen geladen: vermoedelijke elf van 18 clubs voor ronde 15 (opgehaald 2026-12-03)
+  30 speler(s) met voldoende speeltijd uitgesloten op afwezigen.csv (waren anders koopbaar):
     Anthony Descotte          Fortuna Sittard  blessure
     Artem Stepanov            FC Utrecht       blessure, terug 2026-11-01
     Calvin Twigt              Willem II        blessure
@@ -14,6 +14,7 @@ LET OP: opstellingen.csv bevat geen rijen voor ronde 15 - het bestand gaat over 
     David van der Werff       FC Groningen     blessure
     Dennis Geiger             NEC              blessure
     Devid Bouah               SC Cambuur       schorsing, terug 2026-10-25
+    Dirk Proper               sc Heerenveen    blessure
     Dusan Tadic               NEC              blessure
     Etienne Vaessen           FC Groningen     schorsing, terug 2026-11-22
     Gerald Alders             Telstar          blessure
@@ -25,63 +26,70 @@ LET OP: opstellingen.csv bevat geen rijen voor ronde 15 - het bestand gaat over 
     Kasper Boogaard           Willem II        blessure
     Kiliann Sildillia         PSV              blessure
     Levi Smans                sc Heerenveen    blessure
+    Michael Brouwer           Sparta Rotterdam blessure
     Nesto Groen               Excelsior        schorsing, terug 2026-11-29
     Nick Verschuren           Sparta Rotterdam blessure
+    Paul Wanner               PSV              blessure
     Ricardo Pepi              PSV              blessure
     Rodrigo Guth              Fortuna Sittard  blessure
     Shunsuke Mito             Sparta Rotterdam blessure
+    Steven Berghuis           Ajax             blessure
     Vasilis Barkas            FC Utrecht       blessure
     Wouter Goes               AZ               blessure
     Yannick Eduardo           ADO Den Haag     blessure
 Horizon: ronde [15, 16, 17] (decay 0.84)
 
-OPSTELLING NU (zonder transfers)  3-5-2   verwacht 41.9 punten   kosten EUR 31.05
-  Keeper       Stijn van Gassel          Excelsior        EUR 1.80  E  2.82
-  Verdediging  Ruud Nijstad              FC Twente        EUR 2.00  E  2.75
-  Verdediging  Deveron Fonville          NEC              EUR 2.00  E  2.32
-  Verdediging  Marvin Young              Sparta Rotterdam EUR 1.80  E  2.11
-  Middenveld   Gjivai Zechiël            Feyenoord        EUR 2.00  E  5.85
-  Middenveld   Guus Til                  PSV              EUR 4.00  E  3.87
-  Middenveld   Mohamed Ihattaren         Fortuna Sittard  EUR 2.00  E  3.70
-  Middenveld   Tyrone Owusu              Telstar          EUR 1.20  E  3.00
-  Middenveld   Thijs Oosting             PEC Zwolle       EUR 2.00  E  1.82
-  Aanval       Jacob Trenskow            sc Heerenveen    EUR 2.20  E  5.26
-  Aanval       Brynjólfur Willumsson     FC Groningen     EUR 1.80  E  4.26
+UIT DE VERMOEDELIJKE ELF, IN JOUW SELECTIE (de verwachting hieronder rekent hier NIET mee):
+    Tyrone Owusu              Telstar          begon 5/5 recent, staat nu niet in de vermoedelijke elf
+    Guus Til                  PSV              begon 5/6 recent, staat nu niet in de vermoedelijke elf
+
+OPSTELLING NU (zonder transfers)  3-5-2   verwacht 39.7 punten   kosten EUR 31.05
+  Keeper       Stijn van Gassel          Excelsior        EUR 1.80  E  2.81
+  Verdediging  Ruud Nijstad              FC Twente        EUR 2.00  E  2.73
+  Verdediging  Deveron Fonville          NEC              EUR 2.00  E  2.31
+  Verdediging  Marvin Young              Sparta Rotterdam EUR 1.80  E  2.06
+  Middenveld   Gjivai Zechiël            Feyenoord        EUR 2.00  E  4.92
+  Middenveld   Mohamed Ihattaren         Fortuna Sittard  EUR 2.00  E  3.67
+  Middenveld   Guus Til                  PSV              EUR 4.00  E  3.23
+  Middenveld   Tyrone Owusu              Telstar          EUR 1.20  E  2.96
+  Middenveld   Thijs Oosting             PEC Zwolle       EUR 2.00  E  1.83
+  Aanval       Jacob Trenskow            sc Heerenveen    EUR 2.20  E  4.99
+  Aanval       Brynjólfur Willumsson     FC Groningen     EUR 1.80  E  4.11
   ---- bank (50%) ----
-  A            Mexx Meerdink             AZ               EUR 2.50  E  3.77
-  K            Kjetil Haug               Go Ahead Eagles  EUR 1.50  E  2.68
-  V            Sekou Sylla               ADO Den Haag     EUR 1.50  E  1.92
+  A            Mexx Meerdink             AZ               EUR 2.50  E  3.66
+  K            Kjetil Haug               Go Ahead Eagles  EUR 1.50  E  2.67
+  V            Sekou Sylla               ADO Den Haag     EUR 1.50  E  1.89
   M            Julian Brandt             Ajax             EUR 2.75  E  0.00
 
 AFWEZIG IN JE SELECTIE (E=0, de zoeker wil ze er dus uit):
     Julian Brandt (blessure)
 
 WAT LEVERT ELKE TRANSFER OP (gedecayde som over de horizon)
-  0 transfer(s):  104.80
-  1 transfer(s):  117.01   +12.21 t.o.v. 0
+  0 transfer(s):   99.02
+  1 transfer(s):  110.39   +11.37 t.o.v. 0
 
 MULTI-RONDE ADVIES (horizon 3, decay 0.84, 1 transfer(s))
-  ronde 15: verwacht 46.5 punten  (3-4-3)  winst +4.5
-  gedecayde som over de horizon: 117.01  (huidig team: 104.80)
+  ronde 15: verwacht 44.0 punten  (3-4-3)  winst +4.2
+  gedecayde som over de horizon: 110.39  (huidig team: 99.02)
     UIT  Julian Brandt             Ajax             EUR 2.75  E  0.00
-    IN   Tolu Arokodare            Ajax             EUR 2.50  E  5.44  E(horizon) 14.24
+    IN   Tolu Arokodare            Ajax             EUR 2.50  E  5.14  E(horizon) 13.40
 
-OPSTELLING NA DE GEADVISEERDE TRANSFERS (dit opstellen)  3-4-3   verwacht 46.5 punten   kosten EUR 30.80
-  Keeper       Stijn van Gassel          Excelsior        EUR 1.80  E  2.82
-  Verdediging  Ruud Nijstad              FC Twente        EUR 2.00  E  2.75
-  Verdediging  Deveron Fonville          NEC              EUR 2.00  E  2.32
-  Verdediging  Marvin Young              Sparta Rotterdam EUR 1.80  E  2.11
-  Middenveld   Gjivai Zechiël            Feyenoord        EUR 2.00  E  5.85
-  Middenveld   Guus Til                  PSV              EUR 4.00  E  3.87
-  Middenveld   Mohamed Ihattaren         Fortuna Sittard  EUR 2.00  E  3.70
-  Middenveld   Tyrone Owusu              Telstar          EUR 1.20  E  3.00
-  Aanval       Tolu Arokodare            Ajax             EUR 2.50  E  5.44
-  Aanval       Jacob Trenskow            sc Heerenveen    EUR 2.20  E  5.26
-  Aanval       Brynjólfur Willumsson     FC Groningen     EUR 1.80  E  4.26
+OPSTELLING NA DE GEADVISEERDE TRANSFERS (dit opstellen)  3-4-3   verwacht 44.0 punten   kosten EUR 30.80
+  Keeper       Stijn van Gassel          Excelsior        EUR 1.80  E  2.81
+  Verdediging  Ruud Nijstad              FC Twente        EUR 2.00  E  2.73
+  Verdediging  Deveron Fonville          NEC              EUR 2.00  E  2.31
+  Verdediging  Marvin Young              Sparta Rotterdam EUR 1.80  E  2.06
+  Middenveld   Gjivai Zechiël            Feyenoord        EUR 2.00  E  4.92
+  Middenveld   Mohamed Ihattaren         Fortuna Sittard  EUR 2.00  E  3.67
+  Middenveld   Guus Til                  PSV              EUR 4.00  E  3.23
+  Middenveld   Tyrone Owusu              Telstar          EUR 1.20  E  2.96
+  Aanval       Tolu Arokodare            Ajax             EUR 2.50  E  5.14
+  Aanval       Jacob Trenskow            sc Heerenveen    EUR 2.20  E  4.99
+  Aanval       Brynjólfur Willumsson     FC Groningen     EUR 1.80  E  4.11
   ---- bank (50%) ----
-  A            Mexx Meerdink             AZ               EUR 2.50  E  3.77
-  K            Kjetil Haug               Go Ahead Eagles  EUR 1.50  E  2.68
-  V            Sekou Sylla               ADO Den Haag     EUR 1.50  E  1.92
-  M            Thijs Oosting             PEC Zwolle       EUR 2.00  E  1.82
+  A            Mexx Meerdink             AZ               EUR 2.50  E  3.66
+  K            Kjetil Haug               Go Ahead Eagles  EUR 1.50  E  2.67
+  V            Sekou Sylla               ADO Den Haag     EUR 1.50  E  1.89
+  M            Thijs Oosting             PEC Zwolle       EUR 2.00  E  1.83
 
 besluit -> besluit.json
