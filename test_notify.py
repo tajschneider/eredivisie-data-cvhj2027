@@ -274,6 +274,80 @@ def test_alleen_de_nieuwste_opstelling_telt():
     return ok and g
 
 
+def test_afwezigen_alleen_uit_de_laatste_run():
+    """Wie ooit geblesseerd was, moet niet voor altijd afwezig blijven.
+
+    afwezigen.csv groeit aan: elke run schrijft de afwezigen van elke club er
+    opnieuw bij. Alle rijen nemen betekent dat een speler die hersteld is er
+    nooit meer uit komt -- en een afwezige krijgt E=0, dus de zoeker wil hem
+    verkopen.
+
+    Gemeten op 04-12-2026: 126 spelers stonden als afwezig in het bestand
+    terwijl de run van 3 december er 61 meldde. Van de 65 die bleven hangen
+    hadden er 45 in hun laatste wedstrijd gewoon gespeeld. Julian Brandt was
+    op 20 november geblesseerd gemeld, speelde in ronde 14 weer 74 minuten in
+    de basis en stond in de opstelling van 3 december -- en het advies wilde
+    hem verkopen met E=0.
+
+    DE RUN is de eenheid, niet de club. Een regel per club lijkt
+    voorzichtiger, maar dit bestand krijgt alleen een rij voor wie afwezig IS:
+    clubs zonder blessures staan er helemaal niet in. Excelsior en sc
+    Heerenveen hadden het hele seizoen zes en zeven afwezigen en staan in de
+    meeste runs op nul -- per club zou hun enige oude melding eeuwig blijven
+    staan.
+    """
+    import tempfile, os
+    import cvhj_model as m
+
+    map_ = tempfile.mkdtemp()
+    pad = os.path.join(map_, "afwezigen.csv")
+    with open(pad, "w", encoding="utf-8") as f:
+        f.write("opgehaald,club,speler,speler_id,reden,verwacht_terug,"
+                "tegenstander,datum\n")
+        # oude run: Brandt geblesseerd, Gloukh geschorst
+        f.write("2026-11-20,Ajax,Julian Brandt,julian-brandt,blessure,,ADO,2026-11-22\n")
+        f.write("2026-11-20,Ajax,Oscar Gloukh,oscar-gloukh,schorsing,,ADO,2026-11-22\n")
+        f.write("2026-11-20,NEC,Dirk Proper,dirk-proper,blessure,,PSV,2026-11-22\n")
+        # nieuwe run: Brandt hersteld, Gloukh nog steeds geschorst,
+        # NEC meldt niemand meer
+        f.write("2026-12-03,Ajax,Oscar Gloukh,oscar-gloukh,schorsing,,PSV,2026-12-06\n")
+
+    afwezig, opgehaald = m.lees_afwezigen(pad)
+    namen = {k for k in afwezig if "|" not in k}
+    ok = True
+
+    g = namen == {"oscar-gloukh"}
+    print(f"  {'OK  ' if g else 'FOUT'} alleen wie in de laatste run staat: "
+          f"{sorted(namen)}")
+    ok = ok and g
+
+    g = "julian-brandt" not in afwezig
+    print(f"  {'OK  ' if g else 'FOUT'} een herstelde speler valt eruit")
+    ok = ok and g
+
+    g = "dirk-proper" not in afwezig
+    print(f"  {'OK  ' if g else 'FOUT'} een club die in de laatste run niemand "
+          f"meldt, heeft niemand afwezig")
+    ok = ok and g
+
+    g = opgehaald == "2026-12-03"
+    print(f"  {'OK  ' if g else 'FOUT'} de ophaaldatum is die van de laatste run "
+          f"({opgehaald})")
+    ok = ok and g
+
+    # Een leeg bestand blijft "niemand afwezig" en wordt geen None: dat
+    # onderscheid draagt elders een beslissing.
+    leeg = os.path.join(map_, "leeg.csv")
+    with open(leeg, "w", encoding="utf-8") as f:
+        f.write("opgehaald,club,speler,speler_id,reden,verwacht_terug,"
+                "tegenstander,datum\n")
+    a2, o2 = m.lees_afwezigen(leeg)
+    g = a2 == {} and a2 is not None
+    print(f"  {'OK  ' if g else 'FOUT'} een leeg bestand blijft 'niemand "
+          f"afwezig' en geen None")
+    return ok and g
+
+
 def main():
     print("geen vals alarm bij normale invoer\n")
     ok1 = test_normaal_geen_valse_alarmen()
@@ -294,8 +368,11 @@ def main():
     print("\nalleen de nieuwste opstelling telt\n")
     ok9 = test_alleen_de_nieuwste_opstelling_telt()
 
+    print("\nafwezigen alleen uit de laatste run\n")
+    ok10 = test_afwezigen_alleen_uit_de_laatste_run()
+
     print()
-    if all([ok1, ok2, ok3, ok4, ok5, ok6, ok7, ok8, ok9]):
+    if all([ok1, ok2, ok3, ok4, ok5, ok6, ok7, ok8, ok9, ok10]):
         print("OK: alles wat het model weet over onbetrouwbare invoer, bereikt de mail.")
     else:
         sys.exit("MISLUKT: zie hierboven -- een waarschuwing die jou niet bereikt, "

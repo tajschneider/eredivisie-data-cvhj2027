@@ -1054,14 +1054,44 @@ def lees_afwezigen(pad):
             raise SystemExit(f"{pad}: kolom(men) {sorted(mist)} ontbreken "
                              f"(gevonden: {sorted(rijen[0])}). Draai scrape_eredivisie.py "
                              f"opnieuw, of verwijder het bestand om zonder te rekenen.")
+    # ALLEEN DE NIEUWSTE MOMENTOPNAME PER CLUB. afwezigen.csv groeit aan: elke
+    # run schrijft de afwezigen van elke club er opnieuw bij. Alle rijen nemen
+    # betekent dat wie ooit geblesseerd was, dat voor altijd blijft -- en een
+    # afwezige krijgt E=0, dus de zoeker wil hem verkopen.
+    #
+    # Gemeten op 04-12-2026: 126 spelers stonden als afwezig in het bestand,
+    # terwijl de scrape van 3 december er 61 meldde. Van de 65 die bleven
+    # hangen hadden er 45 in hun laatste wedstrijd gewoon gespeeld. Julian
+    # Brandt was op 20 november geblesseerd gemeld, speelde in ronde 14 weer
+    # 74 minuten in de basis en stond in de opstelling van 3 december -- en
+    # het advies wilde hem verkopen met E=0.
+    #
+    # DE RUN is de eenheid, niet de club. Eerst stond hier een regel per club
+    # -- "mist een club in de laatste run, houd dan zijn vorige lijst" -- maar
+    # die klopt niet: dit bestand krijgt alleen een rij voor wie afwezig IS.
+    # Excelsior en sc Heerenveen hebben het hele seizoen zes en zeven
+    # afwezigen gehad en staan in de meeste runs op nul. Voor hen betekent
+    # "geen rijen" gewoon dat er niemand mist, en een regel per club zou hun
+    # enige oude melding eeuwig vasthouden -- precies de fout die hier
+    # gerepareerd wordt.
+    #
+    # Prijs hiervan: kan de bron de blessureblok van een club een keer niet
+    # lezen, dan gelden zijn afwezigen die run als beschikbaar. Dat is zichtbaar
+    # -- controle.py meldt per club "geen blok met blessures of schorsingen
+    # gevonden" -- en daar hoort het ook thuis, want dat is een leesfout en
+    # geen modelbesluit.
+    nieuwste = max((r.get("opgehaald") or "" for r in rijen), default="")
+
     for r in rijen:
         club = norm_club(r.get("club", ""))
+        d = r.get("opgehaald") or ""
+        if d != nieuwste:
+            continue
         post = {"speler": r["speler"], "club": club, "reden": r.get("reden", ""),
                 "verwacht_terug": r.get("verwacht_terug", "")}
         if r.get("speler_id"):
             afwezig[r["speler_id"]] = post
         afwezig[f"{norm(r['speler'])}|{norm(club)}"] = post
-        d = r.get("opgehaald") or ""
         if d and (opgehaald is None or d > opgehaald):
             opgehaald = d
     return afwezig, opgehaald
