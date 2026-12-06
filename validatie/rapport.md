@@ -1,6 +1,6 @@
 # Validatie ronde 15 (2026-12-06)
 
-Periode 4; volgende periodestart pas over 3 ronden (venster 1). Dit is meting 11.
+Periode 4; volgende periodestart pas over 3 ronden (venster 1). Dit is meting 12.
 
 ## Testsuites
 
@@ -21,7 +21,7 @@ Gemeten over 13 evalueerbare ronde(n).
 
 - **top15_gevangen**: 0.229 (ongewijzigd sinds vorige meting)
 - **rho**: 0.321 (ongewijzigd sinds vorige meting)
-- **rmse**: 3.391 (ongewijzigd sinds vorige meting)
+- **rmse**: 3.396 (+0.005 sinds vorige meting, slechter)
 
 `top15_gevangen` is de beslissingsmaat: welk deel van het gat tussen willekeurig en perfect kiezen vangt de top-15 van het model. Dat is wat je in punten merkt; RMSE staat erbij voor de vergelijkbaarheid met eerdere metingen.
 
