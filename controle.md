@@ -1,50 +1,50 @@
 # Controle scrape — MET WAARSCHUWINGEN
 
-Uitgevoerd 2026-12-04. 0 fout(en), 1 waarschuwing(en), 32 controles.
+Uitgevoerd 2026-12-07. 0 fout(en), 1 waarschuwing(en), 33 controles.
 
 ## Waarschuwingen
 
-- **opstellingen.csv** — geen basiskansen (0 van 198 rijen gevuld)  
-  de bron publiceert ze met tussenpozen, dus dit kan volgende run weer goed zijn. Blokkeert niet, maar het model rekent dan zonder speeltijdkans: draai scrape_eredivisie.py --debug op een opstellingspagina als het blijft staan
+- **clubs.csv** — ronde 15: 16/18 clubs met uitslag  
+  uitgesteld duel of een gemiste wedstrijd
 
 ## Metingen
 
 | Meting | Waarde |
 |---|---|
 | afwezigen_clubs | 16 |
-| afwezigen_laatste | 65 |
-| clubs_eerstvolgende_met_xg | 18 van 18 |
+| afwezigen_laatste | 66 |
+| clubs_eerstvolgende_met_xg | 2 van 2 |
 | clubs_eerstvolgende_ronde | 15 |
-| clubs_gespeeld_met_xg | 90 van 252 |
-| clubs_komend_met_xg | 36 van 36 |
-| clubs_met_kansen | 288 |
+| clubs_gespeeld_met_xg | 106 van 268 |
+| clubs_komend_met_xg | 20 van 38 |
+| clubs_met_kansen | 306 |
 | clubs_met_xg | 126 |
-| clubs_rijen_met_uitslag | 252 |
-| clubs_verder_vooruit_met_xg | 18 van 18 |
+| clubs_rijen_met_uitslag | 268 |
+| clubs_verder_vooruit_met_xg | 18 van 36 |
 | clubs_verschillend | 18 |
 | clubs_volledige_ronden | 14 |
 | dagen_oud | 0 |
 | minuten_onzichtbaar_voor_model | 0 |
-| nieuwste_ophaaldatum | 2026-12-04 |
+| nieuwste_ophaaldatum | 2026-12-07 |
 | opstellingen_clubs | 18 |
-| opstellingen_kansen_gevuld | 0 |
-| opstellingen_kansen_verschillend | 0 |
+| opstellingen_kansen_gevuld | 198 |
+| opstellingen_kansen_verschillend | 47 |
 | prijzen_clubs | 18 |
 | prijzen_goedkoopste15 | 15.0 |
 | prijzen_koppelgraad | 477 van 508 (94%) |
 | prijzen_spelers | 508 |
-| rijen_afwezigen.csv | 867 |
+| rijen_afwezigen.csv | 933 |
 | rijen_clubs.csv | 612 |
-| rijen_opstellingen.csv | 2970 |
+| rijen_opstellingen.csv | 3168 |
 | rijen_prijzen.csv | 508 |
-| rijen_spelers.csv | 5415 |
-| rijen_spelers_seizoen.csv | 6098 |
-| ronderijen_ronden | 14 |
+| rijen_spelers.csv | 5655 |
+| rijen_spelers_seizoen.csv | 6608 |
+| ronderijen_ronden | 15 |
 | seizoen_dalende_tellers | 0 |
 | seizoen_feitcorrecties | 0 |
 | seizoen_minuten_revisies | 0 |
-| seizoen_momentopnamen | 12 |
-| seizoen_spelers_laatste | 509 |
+| seizoen_momentopnamen | 13 |
+| seizoen_spelers_laatste | 510 |
 | spelers_met_twee_slugs | 18 |
 
 ## Alle controles
@@ -54,16 +54,17 @@ Uitgevoerd 2026-12-04. 0 fout(en), 1 waarschuwing(en), 32 controles.
 | OK | clubs.csv | geen dubbele ronde/club |
 | OK | clubs.csv | 18 verschillende clubs in het bestand |
 | OK | clubs.csv | elke ronde ongeveer 18 rijen (34 ronden) |
+| WAARSCHUWING | clubs.csv | ronde 15: 16/18 clubs met uitslag |
 | OK | clubs.csv | thuis- en uitrij spiegelen |
 | OK | clubs.csv | kansen tellen op tot 100 |
 | OK | clubs.csv | verwachte goals plausibel |
 | OK | clubs.csv | uitslag, resultaat, ploegpunten en clean sheet rijmen |
 | OK | clubs.csv | geen uitslag bij een wedstrijd in de toekomst |
-| OK | clubs.csv | verwachte goals bij 18 van de 18 rijen van ronde 15, de eerstvolgende |
-| OK | spelers_seizoen.csv | 509 spelers in de stand van 2026-12-04 |
+| OK | clubs.csv | verwachte goals bij 2 van de 2 rijen van ronde 15, de eerstvolgende |
+| OK | spelers_seizoen.csv | 510 spelers in de stand van 2026-12-07 |
 | OK | spelers_seizoen.csv | 18 clubs |
 | OK | spelers_seizoen.csv | tellers intern consistent |
-| OK | spelers_seizoen.csv | geen dalende seizoenstotalen tussen 2026-12-03 en 2026-12-04 |
+| OK | spelers_seizoen.csv | geen dalende seizoenstotalen tussen 2026-12-04 en 2026-12-07 |
 | OK | spelers.csv | geen dubbele ronde/speler/club |
 | OK | spelers.csv | geen speeltijd onder een onbekende slug |
 | OK | spelers.csv | elke rij heeft een ronde |
@@ -73,8 +74,8 @@ Uitgevoerd 2026-12-04. 0 fout(en), 1 waarschuwing(en), 32 controles.
 | OK | opstellingen.csv | 18 clubs |
 | OK | opstellingen.csv | elke club 11 basisspelers |
 | OK | opstellingen.csv | basiskansen tussen 0 en 100 |
-| WAARSCHUWING | opstellingen.csv | geen basiskansen (0 van 198 rijen gevuld) |
-| OK | opstellingen.csv | basiskansen varieren: niet gemeten bij 0 gevulde kans(en), deze toets heeft er 50 nodig |
+| OK | opstellingen.csv | basiskansen aanwezig (198 van 198 rijen gevuld) |
+| OK | opstellingen.csv | basiskansen varieren (47 verschillende waarden over 198 spelers) |
 | OK | prijzen.csv | 508 spelers in de lijst |
 | OK | prijzen.csv | 18 clubs |
 | OK | prijzen.csv | vier posities in het Engels |

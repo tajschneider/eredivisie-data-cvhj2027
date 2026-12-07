@@ -5414,3 +5414,243 @@ ronde,datum,speler_id,speler,club,positie,duels,basis,minuten,goals,assists,geel
 14,2026-11-29,jason-ceka,Jason Ceka,SC Cambuur,Forward,1,1,90,0,0,0,0,0,0,,14,2026-12-03
 14,2026-11-29,nicolas-binder,Nicolas Binder,SC Cambuur,Forward,1,1,90,0,0,0,0,0,0,,14,2026-12-03
 14,2026-11-29,sami-bouhoudane,Sami Bouhoudane,SC Cambuur,Forward,1,0,16,0,0,0,0,0,0,,14,2026-12-03
+15,2026-12-06,matej-kovar,Matej Kovar,PSV,Goalkeeper,1,1,90,0,0,0,0,6,0,,15,2026-12-07
+15,2026-12-06,armando-obispo,Armando Obispo,PSV,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,filip-kostic,Filip Kostic,PSV,Defender,1,1,68,0,0,1,0,0,0,,15,2026-12-07
+15,2026-12-06,kiliann-sildillia,Kiliann Sildillia,PSV,Defender,1,0,22,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,lutsharel-geertruida,Lutsharel Geertruida,PSV,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,ryan-flamingo,Ryan Flamingo,PSV,Defender,1,0,9,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,sergino-dest,Sergiño Dest,PSV,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,guus-til,Guus Til,PSV,Midfielder,1,1,90,0,0,,0,0,0,,15,2026-12-07
+15,2026-12-06,kodai-sano,Kodai Sano,PSV,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,paul-wanner,Paul Wanner,PSV,Midfielder,1,1,81,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,sven-mijnans,Sven Mijnans,PSV,Midfielder,1,1,17,1,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,ayoni-santos,Ayoni Santos,PSV,Forward,1,0,9,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,esmir-bajraktarevic,Esmir Bajraktarevic,PSV,Forward,1,0,9,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,ivan-perisic,Ivan Perisic,PSV,Forward,1,1,81,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,ricardo-pepi,Ricardo Pepi,PSV,Forward,1,0,73,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,ruben-van-bommel,Ruben van Bommel,PSV,Forward,1,1,81,0,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,florian-kastenmeier,Florian Kastenmeier,Feyenoord,Goalkeeper,1,1,90,0,0,0,0,5,0,,15,2026-12-07
+15,2026-12-06,gijs-smal,Gijs Smal,Feyenoord,Defender,1,0,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,givairo-read,Givairo Read,Feyenoord,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,javi-lopez,Javi López,Feyenoord,Defender,1,1,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,mika-marmol,Mika Mármol,Feyenoord,Defender,1,1,82,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,thijs-kraaijeveld,Thijs Kraaijeveld,Feyenoord,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jakub-moder,Jakub Moder,Feyenoord,Midfielder,1,1,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,luciano-valente,Luciano Valente,Feyenoord,Midfielder,1,1,88,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,oussama-targhalline,Oussama Targhalline,Feyenoord,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,sem-steijn,Sem Steijn,Feyenoord,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,anis-hadj-moussa,Anis Hadj Moussa,Feyenoord,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,gaoussou-diarra,Gaoussou Diarra,Feyenoord,Forward,1,0,2,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jerayno-schaken,Jerayno Schaken,Feyenoord,Forward,1,0,8,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,nacho-ferri,Nacho Ferri,Feyenoord,Forward,1,1,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,reiss-nelson,Reiss Nelson,Feyenoord,Forward,1,0,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,shaqueel-van-persie,Shaqueel van Persie,Feyenoord,Forward,1,0,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,joel-drommel,Joël Drommel,FC Twente,Goalkeeper,1,1,90,0,0,0,0,2,0,,15,2026-12-07
+15,2026-12-06,aske-adelgaard,Aske Adelgaard,FC Twente,Defender,1,1,87,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,bart-van-rooij,Bart van Rooij,FC Twente,Defender,1,1,42,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,micha-rosiak,Michał Rosiak,FC Twente,Defender,1,0,48,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,robin-propper,Robin Pröpper,FC Twente,Defender,1,1,90,0,0,,0,0,0,,15,2026-12-07
+15,2026-12-06,stav-lemkin,Stav Lemkin,FC Twente,Defender,1,1,68,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,daouda-weidmann,Daouda Weidmann,FC Twente,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jordy-bawuah,Jordy Bawuah,FC Twente,Midfielder,1,0,22,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,ramiz-zerrouki,Ramiz Zerrouki,FC Twente,Midfielder,1,1,90,1,0,1,0,0,0,,15,2026-12-07
+15,2026-12-06,younes-taha,Younes Taha,FC Twente,Midfielder,1,1,90,0,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,daan-rots,Daan Rots,FC Twente,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,lucas-vennegoor-of-hesselink,Lucas Vennegoor of Hesselink,FC Twente,Forward,1,0,3,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,marko-pjaca,Marko Pjaca,FC Twente,Forward,1,1,68,1,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,sondre-rjaster,Sondre Ørjasæter,FC Twente,Forward,1,0,22,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,wout-weghorst,Wout Weghorst,FC Twente,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,gonzalo-crettaz,Gonzalo Crettaz,NEC,Goalkeeper,1,1,90,0,0,0,0,3,1,,15,2026-12-07
+15,2026-12-06,ahmetcan-kaplan,Ahmetcan Kaplan,NEC,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,deveron-fonville,Deveron Fonville,NEC,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,darko-nejasmic,Darko Nejasmic,NEC,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,dennis-geiger,Dennis Geiger,NEC,Midfielder,1,0,20,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,dusan-tadic,Dusan Tadic,NEC,Midfielder,1,1,90,0,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,isak-hansen-aaren,Isak Hansen-Aarøen,NEC,Midfielder,1,0,3,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jamiro-monteiro,Jamiro Monteiro,NEC,Midfielder,1,1,90,1,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,mitchel-bakker,Mitchel Bakker,NEC,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,noe-lebreton,Noé Lebreton,NEC,Midfielder,1,1,87,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,willum-thor-willumsson,Willum Thór Willumsson,NEC,Midfielder,1,0,3,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,adam-tahaui,Adam Tahaui,NEC,Forward,1,1,87,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,clement-bischoff,Clement Mutahi Bischoff,NEC,Forward,1,1,82,2,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,kaj-sierhuis,Kaj Sierhuis,NEC,Forward,1,1,70,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,kevin-kers,Kevin Kers,NEC,Forward,1,0,8,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,maarten-paes,Maarten Paes,Ajax,Goalkeeper,1,1,90,0,0,0,0,3,1,,15,2026-12-07
+15,2026-12-06,aaron-bouwman,Aaron Bouwman,Ajax,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,dies-janse,Dies Janse,Ajax,Defender,1,1,90,0,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jofre-torrents,Jofre Torrents,Ajax,Defender,1,0,7,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,lucas-rosa,Lucas Rosa,Ajax,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,youri-baas,Youri Baas,Ajax,Defender,1,1,83,0,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,davy-klaassen,Davy Klaassen,Ajax,Midfielder,1,1,79,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,julian-brandt,Julian Brandt,Ajax,Midfielder,1,1,70,1,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,oscar-gloukh,Oscar Gloukh,Ajax,Midfielder,1,1,70,0,1,,0,0,0,,15,2026-12-07
+15,2026-12-06,rayane-bounida,Rayane Bounida,Ajax,Midfielder,1,0,20,1,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,sofyan-amrabat,Sofyan Amrabat,Ajax,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,yves-bissouma,Yves Bissouma,Ajax,Midfielder,1,0,11,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,abdellah-ouazane,Abdellah Ouazane,Ajax,Forward,1,0,20,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,steven-berghuis,Steven Berghuis,Ajax,Forward,1,1,70,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,tolu-arokodare,Tolu Arokodare,Ajax,Forward,1,1,90,2,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,viktor-tsygankov,Viktor Tsygankov,Ajax,Forward,1,0,20,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jari-de-busser,Jari De Busser,AZ,Goalkeeper,1,1,90,0,0,0,0,1,0,,15,2026-12-07
+15,2026-12-06,denso-kasius,Denso Kasius,AZ,Defender,1,0,19,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,elijah-dijkstra,Elijah Dijkstra,AZ,Defender,1,1,71,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,mateo-chavez,Mateo Chávez,AZ,Defender,1,1,71,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,mees-de-wit,Mees de Wit,AZ,Defender,1,0,19,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,wesley-hoedt,Wesley Hoedt,AZ,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,wouter-goes,Wouter Goes,AZ,Defender,1,1,84,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,dave-kwakman,Dave Kwakman,AZ,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jordy-clasie,Jordy Clasie,AZ,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,peer-koopmeiners,Peer Koopmeiners,AZ,Midfielder,1,1,90,0,1,1,0,0,0,,15,2026-12-07
+15,2026-12-06,ayoub-oufkir,Ayoub Oufkir,AZ,Forward,1,1,60,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,bendeguz-kovacs,Bendegúz Kovács,AZ,Forward,1,0,6,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,calvin-stengs,Calvin Stengs,AZ,Forward,1,0,30,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,mexx-meerdink,Mexx Meerdink,AZ,Forward,1,1,90,1,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,ro-zangelo-daal,Ro-Zangelo Daal,AZ,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,vasilios-barkas,Vasilios Barkas,FC Utrecht,Goalkeeper,1,1,90,0,0,0,0,8,0,,15,2026-12-07
+15,2026-12-06,guus-offerhaus,Guus Offerhaus,FC Utrecht,Defender,1,0,33,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,matisse-didden,Matisse Didden,FC Utrecht,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,niklas-vesterlund,Niklas Vesterlund,FC Utrecht,Defender,1,1,80,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,nikolas-panagiotou,Nikolas Panagiotou,FC Utrecht,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,per-kloosterboer,Per Kloosterboer,FC Utrecht,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,siebe-horemans,Siebe Horemans,FC Utrecht,Defender,1,0,10,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,davy-van-den-berg,Davy van den Berg,FC Utrecht,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,joris-van-overeem,Joris van Overeem,FC Utrecht,Midfielder,1,1,57,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,kevin-paredes,Kevin Paredes,FC Utrecht,Midfielder,1,0,10,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,adrian-blake,Adrian Blake,FC Utrecht,Forward,1,0,33,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,artem-stepanov,Artem Stepanov,FC Utrecht,Forward,1,1,57,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,marius-broholm,Marius Broholm,FC Utrecht,Forward,1,0,10,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,nordin-amrabat,Nordin Amrabat,FC Utrecht,Forward,1,1,80,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,sem-van-duijn,Sem van Duijn,FC Utrecht,Forward,1,1,80,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,yoann-cathline,Yoann Cathline,FC Utrecht,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,bernt-klaverboer,Bernt Klaverboer,sc Heerenveen,Goalkeeper,1,1,90,0,0,0,0,2,0,,15,2026-12-07
+15,2026-12-06,hristiyan-petrov,Hristiyan Petrov,sc Heerenveen,Defender,1,0,6,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,mees-hilgers,Mees Hilgers,sc Heerenveen,Defender,1,1,79,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,oliver-braude,Oliver Braude,sc Heerenveen,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,sam-kersten,Sam Kersten,sc Heerenveen,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,vasilios-zagaritis,Vasilios Zagaritis,sc Heerenveen,Defender,1,1,90,0,0,1,0,0,0,,15,2026-12-07
+15,2026-12-06,dirk-proper,Dirk Proper,sc Heerenveen,Midfielder,1,0,33,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,levi-smans,Levi Smans,sc Heerenveen,Midfielder,1,1,90,0,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,marcus-linday,Marcus Linday,sc Heerenveen,Midfielder,1,1,79,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,nolhan-courtens,Nolhan Courtens,sc Heerenveen,Midfielder,1,1,57,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,ringo-meerveld,Ringo Meerveld,sc Heerenveen,Midfielder,1,1,58,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,dylan-vente,Dylan Vente,sc Heerenveen,Forward,1,1,84,1,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jacob-trenskow,Jacob Trenskow,sc Heerenveen,Forward,1,1,90,0,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,luca-oyen,Luca Oyen,sc Heerenveen,Forward,1,0,11,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,maxence-rivera,Maxence Rivera,sc Heerenveen,Forward,1,0,32,1,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,roberts-uldrikis,Roberts Uldrikis,sc Heerenveen,Forward,1,0,11,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,etienne-vaessen,Etienne Vaessen,FC Groningen,Goalkeeper,1,1,90,0,0,0,0,2,0,,15,2026-12-07
+15,2026-12-06,hans-hateboer,Hans Hateboer,FC Groningen,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,marco-rente,Marco Rente,FC Groningen,Defender,1,0,11,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,thijmen-blokzijl,Thijmen Blokzijl,FC Groningen,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,tyrique-mercera,Tyrique Mercera,FC Groningen,Defender,1,0,31,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,wouter-prins,Wouter Prins,FC Groningen,Defender,1,1,59,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,pelle-clement,Pelle Clement,FC Groningen,Midfielder,1,1,90,0,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,thom-van-bergen,Thom van Bergen,FC Groningen,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,tika-de-jonge,Tika de Jonge,FC Groningen,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,tygo-land,Tygo Land,FC Groningen,Midfielder,1,1,79,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,brynjolfur-willumsson,Brynjólfur Willumsson,FC Groningen,Forward,1,1,90,1,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,david-van-der-werff,David van der Werff,FC Groningen,Forward,1,1,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jacob-ondrejka,Jacob Ondrejka,FC Groningen,Forward,1,0,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jorg-schreuders,Jorg Schreuders,FC Groningen,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,filip-bednarek,Filip Bednarek,Sparta Rotterdam,Goalkeeper,1,1,90,0,0,0,0,4,0,,15,2026-12-07
+15,2026-12-06,bas-kuipers,Bas Kuipers,Sparta Rotterdam,Defender,1,1,90,0,0,1,0,0,0,,15,2026-12-07
+15,2026-12-06,boyd-reith,Boyd Reith,Sparta Rotterdam,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,bruno-martins-indi,Bruno Martins Indi,Sparta Rotterdam,Defender,1,1,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,marvin-young,Marvin Young,Sparta Rotterdam,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,nick-verschuren,Nick Verschuren,Sparta Rotterdam,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,a-roaldsy,Alwande Roaldsøy,Sparta Rotterdam,Midfielder,1,0,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,cedric-hatenboer,Cedric Hatenboer,Sparta Rotterdam,Midfielder,1,1,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,julian-baas,Julian Baas,Sparta Rotterdam,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,robin-van-cruijsen,Robin van Cruijsen,Sparta Rotterdam,Midfielder,1,0,21,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,shunsuke-mito,Shunsuke Mito,Sparta Rotterdam,Midfielder,1,1,69,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,andrej-kostic,Andrej Kostic,Sparta Rotterdam,Forward,1,0,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,joel-ideho,Joel Ideho,Sparta Rotterdam,Forward,1,0,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,milan-zonneveld,Milan Zonneveld,Sparta Rotterdam,Forward,1,1,45,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,mitchell-van-bergen,Mitchell van Bergen,Sparta Rotterdam,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,luuk-koopmans,Luuk Koopmans,Fortuna Sittard,Goalkeeper,1,1,90,0,0,0,0,5,1,,15,2026-12-07
+15,2026-12-06,ivan-marquez,Iván Márquez,Fortuna Sittard,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,justin-hubner,Justin Hubner,Fortuna Sittard,Defender,1,1,90,0,0,1,0,0,0,,15,2026-12-07
+15,2026-12-06,rodrigo-guth,Rodrigo Guth,Fortuna Sittard,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,syb-van-ottele,Syb van Ottele,Fortuna Sittard,Defender,1,0,29,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,ivo-pinto,Ivo Pinto,Fortuna Sittard,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jasper-dahlhaus,Jasper Dahlhaus,Fortuna Sittard,Midfielder,1,1,85,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,mohamed-ihattaren,Mohamed Ihattaren,Fortuna Sittard,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,moussa-gbemou,Moussa Gbemou,Fortuna Sittard,Midfielder,1,1,61,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,nick-de-groot,Nick de Groot,Fortuna Sittard,Midfielder,1,0,5,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,shiloh-t-zand,Shiloh 't Zand,Fortuna Sittard,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,siebe-wylin,Siebe Wylin,Fortuna Sittard,Midfielder,1,0,1,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,sven-simons,Sven Simons,Fortuna Sittard,Midfielder,1,0,29,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,anthony-descotte,Anthony Descotte,Fortuna Sittard,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,kristoffer-peterson,Kristoffer Peterson,Fortuna Sittard,Forward,1,1,61,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jasper-cillessen,Jasper Cillessen,Go Ahead Eagles,Goalkeeper,1,1,90,0,0,0,0,4,0,,15,2026-12-07
+15,2026-12-06,alfons-sampsted,Alfons Sampsted,Go Ahead Eagles,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,gerrit-nauber,Gerrit Nauber,Go Ahead Eagles,Defender,1,0,7,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,joris-kramer,Joris Kramer,Go Ahead Eagles,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,julius-dirksen,Julius Dirksen,Go Ahead Eagles,Defender,1,1,83,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,tino-jukic,Tino Jukic,Go Ahead Eagles,Defender,1,0,2,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,tomas-galvez,Tomas Galvez,Go Ahead Eagles,Defender,1,0,2,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,evert-linthorst,Evert Linthorst,Go Ahead Eagles,Midfielder,1,0,84,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,melle-meulensteen,Melle Meulensteen,Go Ahead Eagles,Midfielder,1,1,4,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,robbin-weijenberg,Robbin Weijenberg,Go Ahead Eagles,Midfielder,1,0,6,1,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,victor-edvardsen,Victor Edvardsen,Go Ahead Eagles,Midfielder,1,1,90,1,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,yassir-salah-rahmouni,Yassir Salah Rahmouni,Go Ahead Eagles,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,erik-flataker,Erik Flataker,Go Ahead Eagles,Forward,1,1,84,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,mathis-suray,Mathis Suray,Go Ahead Eagles,Forward,1,1,90,1,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,sren-tengstedt,Søren Tengstedt,Go Ahead Eagles,Forward,1,1,90,0,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,thibo-baeten,Thibo Baeten,Go Ahead Eagles,Forward,1,1,88,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jasper-schendelaar,Jasper Schendelaar,PEC Zwolle,Goalkeeper,1,1,90,0,0,0,0,3,1,,15,2026-12-07
+15,2026-12-06,damian-van-der-haar,Damian van der Haar,PEC Zwolle,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,nick-viergever,Nick Viergever,PEC Zwolle,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,olivier-aertssen,Olivier Aertssen,PEC Zwolle,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,tijs-velthuis,Tijs Velthuis,PEC Zwolle,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,gilles-van-der-wal,Gilles van der Wal,PEC Zwolle,Midfielder,1,0,18,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,nick-fichtinger,Nick Fichtinger,PEC Zwolle,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,thijs-oosting,Thijs Oosting,PEC Zwolle,Midfielder,1,0,29,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,t-sommer,Tobias Sommer,PEC Zwolle,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,dylan-mbayo,Dylan Mbayo,PEC Zwolle,Forward,1,1,61,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,ibrahim-cissoko,Ibrahim Cissoko,PEC Zwolle,Forward,1,1,72,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,sydney-van-hooijdonk,Sydney van Hooijdonk,PEC Zwolle,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,younes-namli,Younes Namli,PEC Zwolle,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,ronald-koeman-jr,Ronald Koeman Jr.,Telstar,Goalkeeper,1,1,90,0,0,0,0,7,0,,15,2026-12-07
+15,2026-12-06,abdelnour-soualhia,Abdelnour Soualhia,Telstar,Defender,1,1,90,0,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,gerald-alders,Gerald Alders,Telstar,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jeff-hardeveld,Jeff Hardeveld,Telstar,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,marvin-peersman,Marvin Peersman,Telstar,Defender,1,1,89,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,prince-aning,Prince Aning,Telstar,Defender,1,0,1,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,sem-valk,Sem Valk,Telstar,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,isaiah-ahmed,Isaiah Ahmed,Telstar,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,nils-rossen,Nils Rossen,Telstar,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,patrick-brouwer,Patrick Brouwer,Telstar,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,ar-jany-martha,Ar'jany Martha,Telstar,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,nokkvi-thorisson,Nökkvi Thórisson,Telstar,Forward,1,1,73,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,rui-mendes,Rui Mendes,Telstar,Forward,1,0,17,1,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,karst-de-leeuw,Karst de Leeuw,Willem II,Goalkeeper,1,1,90,0,0,0,0,5,1,,15,2026-12-07
+15,2026-12-06,hidde-ter-avest,Hidde ter Avest,Willem II,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,mats-lemmens,Mats Lemmens,Willem II,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,maxim-dekker,Maxim Dekker,Willem II,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,nathan-tjoe-a-on,Nathan Tjoe-A-On,Willem II,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,anass-zarrouk,Anass Zarrouk,Willem II,Midfielder,1,0,1,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,calvin-twigt,Calvin Twigt,Willem II,Midfielder,1,1,89,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,kasper-boogaard,Kasper Boogaard,Willem II,Midfielder,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,tonny-vilhena,Tonny Vilhena,Willem II,Midfielder,1,1,90,0,1,0,0,0,0,,15,2026-12-07
+15,2026-12-06,armin-culum,Armin Culum,Willem II,Forward,1,0,27,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,devin-haen,Devin Haen,Willem II,Forward,1,1,76,1,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,eser-gurbuz,Eser Gürbüz,Willem II,Forward,1,1,63,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jaden-slory,Jaden Slory,Willem II,Forward,1,0,27,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,thomas-verheydt,Thomas Verheydt,Willem II,Forward,1,0,14,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,vito-van-crooij,Vito van Crooij,Willem II,Forward,1,1,63,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,thijs-jansen,Thijs Jansen,SC Cambuur,Goalkeeper,1,1,90,0,0,0,0,5,0,,15,2026-12-07
+15,2026-12-06,billy-van-duijl,Billy van Duijl,SC Cambuur,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,devid-eugene-bouah,Devid Eugene Bouah,SC Cambuur,Defender,1,1,85,0,0,1,0,0,0,,15,2026-12-07
+15,2026-12-06,ismael-baouf,Ismaël Baouf,SC Cambuur,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,morgan-costarelli,Morgan Costarelli,SC Cambuur,Defender,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,mathieu-maertens,Mathieu Maertens,SC Cambuur,Midfielder,1,1,71,0,0,1,0,0,0,,15,2026-12-07
+15,2026-12-06,nicky-souren,Nicky Souren,SC Cambuur,Midfielder,1,1,84,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,rafik-el-arguioui,Rafik El Arguioui,SC Cambuur,Midfielder,1,1,90,1,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,wout-asselman,Wout Asselman,SC Cambuur,Midfielder,1,0,19,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,ilyes-hamache,Ilyes Hamache,SC Cambuur,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,iwan-henstra,Iwan Henstra,SC Cambuur,Forward,1,0,5,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,jason-ceka,Jason Ceka,SC Cambuur,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,nicolas-binder,Nicolas Binder,SC Cambuur,Forward,1,1,90,0,0,0,0,0,0,,15,2026-12-07
+15,2026-12-06,sami-bouhoudane,Sami Bouhoudane,SC Cambuur,Forward,1,0,6,0,0,0,0,0,0,,15,2026-12-07
