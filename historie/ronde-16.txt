@@ -1,0 +1,68 @@
+--transfers auto -> 1
+--horizon auto -> 2
+Periode 4; volgende periodestart over 2 ronden.
+  verwachte goals: 63 duels uit de bron zelf, 90 teruggerekend uit de marktkansen
+Clubratings uit 153 wedstrijden (thuisvoordeel x1.21)
+spelerstats geladen: 378 spelers uit spelerstats.csv
+afwezigen geladen: 66 spelers uit afwezigen.csv (opgehaald 2026-12-07)
+opstellingen geladen: vermoedelijke elf van 18 clubs voor ronde 16 (opgehaald 2026-12-07)
+Horizon: ronde [16, 17] (decay 0.84)
+
+UIT DE VERMOEDELIJKE ELF, IN JOUW SELECTIE (de verwachting hieronder rekent hier NIET mee):
+    Tyrone Owusu              Telstar          begon 4/4 recent, staat nu niet in de vermoedelijke elf
+
+OPSTELLING NU (zonder transfers)  3-5-2   verwacht 41.4 punten   kosten EUR 30.90
+  Keeper       Stijn van Gassel          Excelsior        EUR 1.80  E  2.86
+  Verdediging  Sekou Sylla               ADO Den Haag     EUR 1.50  E  1.92
+  Verdediging  Deveron Fonville          NEC              EUR 2.00  E  1.52
+  Verdediging  Marvin Young              Sparta Rotterdam EUR 1.80  E  1.19
+  Middenveld   Sven Mijnans              PSV              EUR 3.80  E  8.23
+  Middenveld   Julian Brandt             Ajax             EUR 2.80  E  7.20
+  Middenveld   Mohamed Ihattaren         Fortuna Sittard  EUR 2.00  E  2.55
+  Middenveld   Thijs Oosting             PEC Zwolle       EUR 2.00  E  2.05
+  Middenveld   Tyrone Owusu              Telstar          EUR 1.20  E  1.73
+  Aanval       Mexx Meerdink             AZ               EUR 2.50  E  5.08
+  Aanval       Jacob Trenskow            sc Heerenveen    EUR 2.20  E  4.10
+  ---- bank (50%) ----
+  A            Brynjólfur Willumsson     FC Groningen     EUR 1.80  E  3.22
+  K            Kjetil Haug               Go Ahead Eagles  EUR 1.50  E  2.71
+  V            Ruud Nijstad              FC Twente        EUR 2.00  E  0.00
+  M            Gjivai Zechiël            Feyenoord        EUR 2.00  E  0.00
+
+GEBLESSEERD IN JE SELECTIE:
+    Gjivai Zechiël (duur onbekend)
+    Ruud Nijstad (tot en met 1 maart)
+
+AFWEZIG IN JE SELECTIE (E=0, de zoeker wil ze er dus uit):
+    Gjivai Zechiël (blessure)
+    Ruud Nijstad (blessure, terug 2027-03-01)
+
+WAT LEVERT ELKE TRANSFER OP (gedecayde som over de horizon)
+  0 transfer(s):   77.92
+  1 transfer(s):   84.40   +6.48 t.o.v. 0
+
+MULTI-RONDE ADVIES (horizon 2, decay 0.84, 1 transfer(s))
+  ronde 16: verwacht 44.8 punten  (3-5-2)  winst +3.4
+  gedecayde som over de horizon: 84.40  (huidig team: 77.92)
+    UIT  Gjivai Zechiël            Feyenoord        EUR 2.00  E  0.00
+    IN   Luciano Valente           Feyenoord        EUR 2.80  E  4.28  E(horizon)  7.77
+
+OPSTELLING NA DE GEADVISEERDE TRANSFERS (dit opstellen)  3-5-2   verwacht 44.8 punten   kosten EUR 31.70
+  Keeper       Stijn van Gassel          Excelsior        EUR 1.80  E  2.86
+  Verdediging  Sekou Sylla               ADO Den Haag     EUR 1.50  E  1.92
+  Verdediging  Deveron Fonville          NEC              EUR 2.00  E  1.52
+  Verdediging  Marvin Young              Sparta Rotterdam EUR 1.80  E  1.19
+  Middenveld   Sven Mijnans              PSV              EUR 3.80  E  8.23
+  Middenveld   Julian Brandt             Ajax             EUR 2.80  E  7.20
+  Middenveld   Luciano Valente           Feyenoord        EUR 2.80  E  4.28
+  Middenveld   Mohamed Ihattaren         Fortuna Sittard  EUR 2.00  E  2.55
+  Middenveld   Thijs Oosting             PEC Zwolle       EUR 2.00  E  2.05
+  Aanval       Mexx Meerdink             AZ               EUR 2.50  E  5.08
+  Aanval       Jacob Trenskow            sc Heerenveen    EUR 2.20  E  4.10
+  ---- bank (50%) ----
+  A            Brynjólfur Willumsson     FC Groningen     EUR 1.80  E  3.22
+  K            Kjetil Haug               Go Ahead Eagles  EUR 1.50  E  2.71
+  M            Tyrone Owusu              Telstar          EUR 1.20  E  1.73
+  V            Ruud Nijstad              FC Twente        EUR 2.00  E  0.00
+
+besluit -> besluit.json
