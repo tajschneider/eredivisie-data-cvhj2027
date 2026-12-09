@@ -977,6 +977,81 @@ def lees(pad):
         return list(csv.DictReader(f))
 
 
+MAANDEN = {"januari": 1, "februari": 2, "maart": 3, "april": 4, "mei": 5,
+           "juni": 6, "juli": 7, "augustus": 8, "september": 9,
+           "oktober": 10, "november": 11, "december": 12}
+
+# Hoeveel dagen een wedstrijd van het midden van zijn ronde mag afliggen.
+# Een speelronde loopt van vrijdag tot en met maandag, dus vier dagen; tien
+# geeft ruimte voor een duel dat een paar dagen is verschoven zonder uit zijn
+# ronde te vallen. Ter vergelijking: het geval waarvoor dit bestaat ligt er
+# acht WEKEN naast.
+RONDE_SPREIDING_DAGEN = 10
+
+# Minder dan dit aantal leesbare datums in een ronde: niets uitsluiten. Met
+# twee of drie datums is "het midden" geen midden, en een wedstrijd ten
+# onrechte laten vallen is erger dan er een te veel meenemen -- dan mist de
+# speler een wedstrijd die wel gespeeld wordt.
+MINIMUM_DATUMS = 4
+
+
+def datum_van(tekst):
+    """De datum uit een programma-regel, of None.
+
+    Drie vormen komen voor in programma.csv:
+      "zondag 13 december 2026, 20:00"                        -> 13-12-2026
+      "weekend van vrijdag 5 tot en met zondag 7 februari 2027" -> 07-02-2027
+      "Uitgesteld"                                            -> None
+
+    Bij een bereik telt de LAATSTE datum: dat is de uiterste dag waarop het
+    duel valt, en voor de vraag "hoort dit bij deze ronde" is die het veiligst.
+    """
+    import datetime
+    import re as _re
+    laatste = None
+    for m in _re.finditer(r"(\d{1,2})\s+([a-z]+)\s+(\d{4})", (tekst or "").lower()):
+        dag, maand, jaar = m.group(1), m.group(2), m.group(3)
+        if maand in MAANDEN:
+            try:
+                laatste = datetime.date(int(jaar), MAANDEN[maand], int(dag))
+            except ValueError:
+                pass
+    return laatste
+
+
+def verplaatst_uit_ronde(rijen, ronde):
+    """Welke wedstrijden staan wel ONDER deze ronde maar vallen er buiten?
+
+    Op 09-12-2026 stond FC Twente - Sparta Rotterdam onder ronde 16, te spelen
+    in "weekend van vrijdag 5 tot en met zondag 7 februari 2027" -- acht weken
+    na de rest van die ronde. Geen van beide programma-lezers keek naar de
+    datumkolom, dus het model dichtte Marvin Young 1.19 punten toe voor een
+    wedstrijd die dat weekend niet gespeeld werd, en zette hem in de basis.
+
+    De maat is de MEDIAAN van de ronde, niet de vroegste datum: een ronde die
+    op donderdag begint mag niet haar eigen maandagduel uitsluiten. Bij te
+    weinig leesbare datums wordt er niets uitgesloten -- een wedstrijd ten
+    onrechte laten vallen kost een speler een hele wedstrijd, en dat is erger
+    dan de fout die hier gerepareerd wordt.
+
+    Geeft {(thuis, uit): datum} terug voor de rijen die er NIET bij horen.
+    """
+    van_ronde = [r for r in rijen
+                 if str(r.get("ronde", "")) == str(ronde)
+                 and (r.get("soort") or "regulier") == "regulier"]
+    datums = {}
+    for r in van_ronde:
+        d = datum_van(r.get("datum"))
+        if d is not None:
+            datums[(r["thuis"], r["uit"])] = d
+    if len(datums) < MINIMUM_DATUMS:
+        return {}
+    op_rij = sorted(datums.values())
+    midden = op_rij[len(op_rij) // 2]
+    return {k: d for k, d in datums.items()
+            if abs((d - midden).days) > RONDE_SPREIDING_DAGEN}
+
+
 def lees_programma(pad, ronde=None):
     """programma.csv -> (PROGRAMMA, INHAAL).
 
@@ -1006,11 +1081,17 @@ def lees_programma(pad, ronde=None):
     if not Path(pad).exists():
         return None, None
     programma, inhaal = [], {}
-    for r in lees(pad):
+    rijen = lees(pad)
+    # Wedstrijden die onder deze ronde staan maar er qua datum buiten vallen:
+    # zie verplaatst_uit_ronde(). Zonder ronde valt er niets te vergelijken.
+    buiten = verplaatst_uit_ronde(rijen, ronde) if ronde is not None else {}
+    for r in rijen:
         thuis, uit = norm_club(r["thuis"]), norm_club(r["uit"])
         soort = r.get("soort", "regulier")
         if soort == "regulier":
             if ronde is not None and r.get("ronde") and str(r["ronde"]) != str(ronde):
+                continue
+            if (r["thuis"], r["uit"]) in buiten:
                 continue
             programma.append((thuis, uit))
         elif soort == "inhaal":

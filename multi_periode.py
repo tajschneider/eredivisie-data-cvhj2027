@@ -81,18 +81,31 @@ def lees_programma_per_ronde(pad, m):
     """
     if not Path(pad).exists():
         return {}
+    rijen = m.lees(pad)
     per_ronde = collections.defaultdict(lambda: ([], {}))
-    for r in m.lees(pad):
+    # Per ronde: welke wedstrijden staan er wel onder, maar vallen er qua
+    # datum buiten? Zie cvhj_model.verplaatst_uit_ronde(). Die worden hier
+    # overgeslagen EN apart teruggegeven, want het verschil tussen "deze
+    # wedstrijd is verplaatst" en "deze ronde is al begonnen" bepaalt of een
+    # advies geweigerd moet worden of alleen een opmerking verdient.
+    verplaatst = {}
+    for ronde in {int(r["ronde"]) for r in rijen if r.get("ronde")}:
+        buiten = m.verplaatst_uit_ronde(rijen, ronde)
+        if buiten:
+            verplaatst[ronde] = buiten
+    for r in rijen:
         ronde = int(r["ronde"])
         thuis, uit = m.norm_club(r["thuis"]), m.norm_club(r["uit"])
         soort = r.get("soort", "regulier")
         programma, inhaal = per_ronde[ronde]
         if soort == "regulier":
+            if (r["thuis"], r["uit"]) in verplaatst.get(ronde, {}):
+                continue
             programma.append((thuis, uit))
         elif soort == "inhaal":
             inhaal[thuis] = (uit, True)
             inhaal[uit] = (thuis, False)
-    return dict(per_ronde)
+    return dict(per_ronde), verplaatst
 
 
 def bouw_horizon_pools(m, prijsrijen, spelerrijen, aanval, verdediging, thuisvoordeel,
@@ -463,7 +476,8 @@ def kies_uit_ladder(ladder, drempel):
     return gekozen
 
 
-def dekking_van_ronde(per_ronde, ronde, selectie_in, volledig=None):
+def dekking_van_ronde(per_ronde, ronde, selectie_in, volledig=None,
+                      verplaatst=None):
     """Hoeveel wedstrijden van deze ronde staan er nog in het programma?
 
     Pouletips haalt een gespeelde wedstrijd uit het programma. Draait het
@@ -474,16 +488,31 @@ def dekking_van_ronde(per_ronde, ronde, selectie_in, volledig=None):
     hetzelfde bestand, niet uit een constante 18/2. Zo blijft dit kloppen als
     de competitie ooit van omvang verandert, en meet het zichzelf aan de
     eigen bron in plaats van aan een aanname.
+
+    `verplaatst` zijn de wedstrijden die wel onder deze ronde staan maar er
+    qua datum buiten vallen (zie cvhj_model.verplaatst_uit_ronde). Die tellen
+    MEE in `volledig`: de ronde is dan niet half gedraaid maar kleiner, en dat
+    onderscheid bepaalt of het advies geweigerd moet worden of alleen een
+    opmerking verdient. Zonder deze correctie zou een verplaatste wedstrijd
+    een weigering opleveren met de uitleg "de ronde is al begonnen", en dat
+    is onwaar.
     """
     duels = per_ronde[ronde][0]
+    verplaatst = verplaatst or {}
     if volledig is None:
-        volledig = max((len(v[0]) for v in per_ronde.values()), default=len(duels))
+        maten = [len(v[0]) for v in per_ronde.values()]
+        volledig = max(maten, default=len(duels))
     clubs = {c for duel in duels for c in duel}
     # selectie_in is {naam: (club, positie, prijs)} uit lees_selectie().
     geraakt = sorted(naam for naam, gegevens in (selectie_in or {}).items()
                      if gegevens and gegevens[0] and gegevens[0] not in clubs)
-    return {"wedstrijden": len(duels), "verwacht": volledig,
-            "eigen_spelers_zonder_wedstrijd": geraakt}
+    clubs_verplaatst = {c for duel in verplaatst for c in duel}
+    raakt_mij = sorted(naam for naam, gegevens in (selectie_in or {}).items()
+                       if gegevens and gegevens[0] in clubs_verplaatst)
+    return {"wedstrijden": len(duels) + len(verplaatst), "verwacht": volledig,
+            "eigen_spelers_zonder_wedstrijd": geraakt,
+            "verplaatst": dict(verplaatst),
+            "eigen_spelers_verplaatst": raakt_mij}
 
 
 def main():
@@ -650,7 +679,7 @@ def main():
               f"worden over de hele horizon uitgesloten zonder naar hun "
               f"terugkeerdatum te kijken.")
 
-    per_ronde = lees_programma_per_ronde(a.programma, m)
+    per_ronde, verplaatst = lees_programma_per_ronde(a.programma, m)
     if a.ronde not in per_ronde:
         sys.exit(f"Geen programma voor ronde {a.ronde} in {a.programma}. "
                  f"Draai eerst scrape_programma.py --ronde {a.ronde} --horizon {a.horizon}.")
@@ -670,12 +699,31 @@ def main():
     # er verder normaal uitziet, wordt gelezen als een formaliteit -- en dit
     # advies is niet minder nauwkeurig maar onbruikbaar. Wie de rest van een
     # halve ronde toch wil bekijken, zegt dat expliciet met --halve-ronde.
-    ronde_gedekt = dekking_van_ronde(per_ronde, a.ronde, selectie_in)
+    ronde_gedekt = dekking_van_ronde(per_ronde, a.ronde, selectie_in,
+                                     verplaatst=verplaatst.get(a.ronde))
     wedstrijden_nu, volledig = ronde_gedekt["wedstrijden"], ronde_gedekt["verwacht"]
+
+    # VERPLAATST IS GEEN GESPEELD. Een wedstrijd die onder deze ronde staat
+    # maar weken later valt, maakt de ronde kleiner zonder dat er iets is
+    # afgewerkt. Dat weigeren met "de ronde is al begonnen" is een blokkade
+    # met een onjuiste uitleg -- en een weigering die je niet kunt vertrouwen
+    # leer je wegklikken. Dus: benoemen, en gewoon doorrekenen. De spelers van
+    # die clubs krijgen vanzelf E=0 omdat ze geen wedstrijd hebben.
+    weg = ronde_gedekt.get("verplaatst") or {}
+    if weg:
+        clubs = ", ".join(f"{t_}-{u}" for (t_, u) in sorted(weg))
+        raakt = ronde_gedekt.get("eigen_spelers_verplaatst") or []
+        print(f"LET OP: {len(weg)} wedstrijd(en) van ronde {a.ronde} worden later "
+              f"gespeeld en tellen hier niet mee: {clubs}."
+              + (f" In jouw selectie raakt dat: {', '.join(raakt)}." if raakt
+                 else ""))
+
     if wedstrijden_nu < volledig:
         geraakt = ronde_gedekt["eigen_spelers_zonder_wedstrijd"]
         kop = (f"RONDE {a.ronde} IS AL BEGONNEN: het programma bevat "
-               f"{wedstrijden_nu} van de {volledig} wedstrijden.")
+               f"{wedstrijden_nu} van de {volledig} wedstrijden"
+               + (f" ({len(weg)} daarvan staan hierboven als verplaatst)"
+                  if weg else "") + ".")
         if not a.halve_ronde:
             sys.exit(
                 f"{kop}\n"

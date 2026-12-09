@@ -53,7 +53,7 @@ def _horizon_opzet(m, start_ronde, horizon):
     prijsrijen = m.lees("prijzen.csv")
     selectie_in = m.lees_selectie("selectie.csv") or m.SELECTIE
     aanval, verdediging, thuisvoordeel, _ = m.schat_clubratings(clubrijen)
-    per_ronde = lees_programma_per_ronde("programma.csv", m)
+    per_ronde, _ = lees_programma_per_ronde("programma.csv", m)
     afwezig, _ = m.lees_afwezigen("afwezigen.csv")
     reeksen, metadata, rondes = bouw_horizon_pools(
         m, prijsrijen, spelerrijen, aanval, verdediging, thuisvoordeel,
@@ -144,7 +144,7 @@ def test_bank_per_ronde():
     Rouleren, niet loten: de uitkomst moet reproduceerbaar zijn.
     """
     m = laad_model()
-    per_ronde = lees_programma_per_ronde("programma.csv", m)
+    per_ronde, _ = lees_programma_per_ronde("programma.csv", m)
     if not per_ronde:
         print("  overgeslagen: geen programma.csv")
         return True
@@ -322,7 +322,7 @@ def test_inhaalronde_telt_mee():
     prijsrijen = m.lees("prijzen.csv")
     aanval, verdediging, thuisvoordeel, _ = m.schat_clubratings(clubrijen)
 
-    per_ronde = lees_programma_per_ronde("programma.csv", m)
+    per_ronde, _ = lees_programma_per_ronde("programma.csv", m)
     if not per_ronde:
         print("  overgeslagen: geen programma.csv")
         return True
@@ -375,7 +375,7 @@ def test_horizon_1_matcht_brute_force(ronde, transfers, vervuild=False):
             return True
 
     aanval, verdediging, thuisvoordeel, _ = m.schat_clubratings(clubrijen)
-    per_ronde = lees_programma_per_ronde("programma.csv", m)
+    per_ronde, _ = lees_programma_per_ronde("programma.csv", m)
     if ronde not in per_ronde:
         print(f"  overgeslagen: geen programma voor ronde {ronde}")
         return True
@@ -651,14 +651,115 @@ def test_ijking_verlaagt_maar_verandert_de_volgorde_niet():
     return ok and g
 
 
+def test_wedstrijd_buiten_zijn_ronde():
+    """Een wedstrijd die onder een ronde staat maar er weken later valt.
+
+    Op 09-12-2026 stond FC Twente - Sparta Rotterdam onder ronde 16, te spelen
+    in "weekend van vrijdag 5 tot en met zondag 7 februari 2027" -- acht weken
+    na de rest van die ronde. Geen van beide programma-lezers keek naar de
+    datumkolom, dus het model dichtte Marvin Young 1.19 punten toe voor een
+    wedstrijd die dat weekend niet gespeeld werd, en zette hem in de basis.
+
+    Twee kanten, en de tweede is de lastigste: zo'n wedstrijd mag NIET als
+    "de ronde is al begonnen" geweigerd worden. Verplaatst is geen gespeeld;
+    een weigering met een onjuiste uitleg leer je wegklikken.
+    """
+    import datetime
+    import cvhj_model as m
+    import multi_periode as mp
+    ok = True
+
+    # 1. De drie datumvormen die in programma.csv voorkomen.
+    gevallen = [
+        ("zondag 13 december 2026, 20:00", datetime.date(2026, 12, 13)),
+        ("weekend van vrijdag 5 tot en met zondag 7 februari 2027",
+         datetime.date(2027, 2, 7)),   # bij een bereik telt de laatste dag
+        ("Uitgesteld", None),
+        ("", None),
+        ("zaterdag 31 februari 2027, 12:00", None),   # bestaat niet
+    ]
+    for tekst, verwacht in gevallen:
+        g = m.datum_van(tekst) == verwacht
+        print(f"  {'OK  ' if g else 'FOUT'} datum_van({tekst[:40]!r}) "
+              f"= {m.datum_van(tekst)}")
+        ok = ok and g
+
+    def rij(ronde, thuis, uit, datum, soort="regulier"):
+        return {"ronde": str(ronde), "thuis": thuis, "uit": uit,
+                "datum": datum, "soort": soort}
+
+    # 2. Een normale ronde van vrijdag tot en met maandag: niets uitsluiten.
+    #    Dit is de kant die pijn doet als hij fout gaat -- dan mist een speler
+    #    een wedstrijd die wel gespeeld wordt.
+    normaal = [
+        rij(16, "A", "B", "vrijdag 11 december 2026, 20:00"),
+        rij(16, "C", "D", "zaterdag 12 december 2026, 16:30"),
+        rij(16, "E", "F", "zaterdag 12 december 2026, 18:45"),
+        rij(16, "G", "H", "zondag 13 december 2026, 12:15"),
+        rij(16, "I", "J", "zondag 13 december 2026, 14:30"),
+        rij(16, "K", "L", "maandag 14 december 2026, 20:00"),
+    ]
+    g = m.verplaatst_uit_ronde(normaal, 16) == {}
+    print(f"  {'OK  ' if g else 'FOUT'} vrijdag tot en met maandag blijft heel")
+    ok = ok and g
+
+    # 3. Het echte geval: een duel in februari onder ronde 16.
+    met_februari = normaal + [
+        rij(16, "FC Twente", "Sparta Rotterdam",
+            "weekend van vrijdag 5 tot en met zondag 7 februari 2027")]
+    buiten = m.verplaatst_uit_ronde(met_februari, 16)
+    g = list(buiten) == [("FC Twente", "Sparta Rotterdam")]
+    print(f"  {'OK  ' if g else 'FOUT'} het duel van februari valt buiten ronde "
+          f"16: {list(buiten)}")
+    ok = ok and g
+
+    # 4. Te weinig leesbare datums: niets uitsluiten. Met twee of drie datums
+    #    is "het midden" geen midden.
+    mager = [rij(16, "A", "B", "zaterdag 12 december 2026, 16:30"),
+             rij(16, "C", "D", "Uitgesteld"),
+             rij(16, "FC Twente", "Sparta Rotterdam",
+                 "weekend van vrijdag 5 tot en met zondag 7 februari 2027")]
+    g = m.verplaatst_uit_ronde(mager, 16) == {}
+    print(f"  {'OK  ' if g else 'FOUT'} bij te weinig datums wordt niets "
+          f"uitgesloten")
+    ok = ok and g
+
+    # 5. En de weigering: verplaatst telt mee in het totaal, dus de ronde is
+    #    niet "half gedraaid" en het advies gaat gewoon door.
+    per_ronde = {16: ([("a", "b")] * 8, {}), 17: ([("a", "b")] * 9, {})}
+    zonder = mp.dekking_van_ronde(per_ronde, 16, {})
+    met = mp.dekking_van_ronde(per_ronde, 16, {},
+                               verplaatst={("FC Twente", "Sparta Rotterdam"):
+                                           datetime.date(2027, 2, 7)})
+    g = (zonder["wedstrijden"] == 8 < zonder["verwacht"]
+         and met["wedstrijden"] == 9 == met["verwacht"])
+    print(f"  {'OK  ' if g else 'FOUT'} 8 van 9 is een halve ronde, 8 plus een "
+          f"verplaatste niet ({zonder['wedstrijden']} tegen "
+          f"{met['wedstrijden']} van {met['verwacht']})")
+    ok = ok and g
+
+    # 6. En hij noemt wie het raakt, want dat is waar je naar handelt.
+    met2 = mp.dekking_van_ronde(
+        per_ronde, 16, {"Marvin Young": ("Sparta Rotterdam", "V", 1.8),
+                        "Sven Mijnans": ("PSV", "M", 3.8)},
+        verplaatst={("FC Twente", "Sparta Rotterdam"): datetime.date(2027, 2, 7)})
+    g = met2["eigen_spelers_verplaatst"] == ["Marvin Young"]
+    print(f"  {'OK  ' if g else 'FOUT'} hij noemt je eigen spelers: "
+          f"{met2['eigen_spelers_verplaatst']}")
+    return ok and g
+
+
 def main():
     m = laad_model()
     clubrijen = m.lees("clubs.csv")
-    per_ronde = lees_programma_per_ronde("programma.csv", m)
+    per_ronde, _ = lees_programma_per_ronde("programma.csv", m)
     rondes = sorted(per_ronde) or [max(int(r["ronde"]) for r in clubrijen) + 1]
 
-    print("IJking: hoogte omlaag, volgorde gelijk\n")
-    alles_ok = test_ijking_verlaagt_maar_verandert_de_volgorde_niet()
+    print("Een wedstrijd buiten zijn ronde\n")
+    alles_ok = test_wedstrijd_buiten_zijn_ronde()
+
+    print("\nIJking: hoogte omlaag, volgorde gelijk\n")
+    alles_ok = test_ijking_verlaagt_maar_verandert_de_volgorde_niet() and alles_ok
 
     print("\nDekking van de ronde (weigeren bij een half gedraaide ronde)\n")
     alles_ok = test_dekking_van_ronde() and alles_ok
