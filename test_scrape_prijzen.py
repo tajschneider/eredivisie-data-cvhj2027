@@ -2420,6 +2420,87 @@ def test_sweep_zwijgt_over_ontbrekende_kansen():
     return ok and g
 
 
+BS_PAGINA = """<html><body>
+<a href="https://www.blessuresenschorsingen.nl/nieuws-over-pepi-77">nieuws</a>
+<h1>Blessures en schorsingen PSV</h1>
+<h3>afwezig (2)</h3>
+<a href="https://www.blessuresenschorsingen.nl/sven-mijnans-3203">
+  <span>Basisspeler</span><span>MID</span><span>OUT</span>
+  <span>Sven Mijnans</span><span>kuitblessure</span>
+  <span>10 jan. 2027</span><span>afwezig al 6 dagen</span></a>
+<a href="/adamo-nagalo-12"><span>Adamo Nagalo</span><span>Schorsing</span>
+  <span>1 jun. 2027</span></a>
+<h3>twijfelgeval (1)</h3>
+<a href="/ivan-perisic-5"><span>Ivan Perisic</span><span>50%</span></a>
+<h2>Geen blessure of schorsing bekend</h2>
+<a href="/joey-veerman-9"><span>Joey Veerman</span></a>
+<a href="/guus-til-10"><span>Guus Til</span></a>
+<h2>Laatste blessure nieuws</h2>
+<a href="/luuk-de-jong-11">Luuk de Jong terug</a>
+</body></html>"""
+
+
+def test_tweede_blessurebron():
+    """blessuresenschorsingen.nl naast pouletips (Mijnans/Zechiël, 11-12-2026).
+
+    Mijnans miste in pouletips en moet erbij komen; een speler die pouletips
+    geblesseerd houdt maar de tweede bron expliciet fit noemt, telt als
+    beschikbaar; een twijfelgeval en wie onder een andere kop staat, niet.
+    """
+    import csv, os, tempfile
+    from bs4 import BeautifulSoup
+    import tweede_bron as tb
+    import cvhj_model as m
+    ok = True
+
+    def eis(g, wat):
+        nonlocal ok
+        print(f"  {'OK  ' if g else 'FOUT'} {wat}")
+        ok = ok and g
+
+    r = tb.parse_bs_club(BeautifulSoup(BS_PAGINA, "html.parser"))
+    afw = {s["speler_id"]: s for s in r["afwezig"]}
+    eis(set(afw) == {"sven-mijnans", "adamo-nagalo"}, f"afwezigen gelezen: {sorted(afw)}")
+    eis(afw["sven-mijnans"]["speler"] == "Sven Mijnans"
+        and afw["sven-mijnans"]["verwacht_terug"] == "2027-01-10"
+        and afw["sven-mijnans"]["reden"] == "blessure", "naam, datum en reden van Mijnans")
+    eis(afw["adamo-nagalo"]["reden"] == "schorsing", "schorsing herkend")
+    eis([s["speler_id"] for s in r["twijfel"]] == ["ivan-perisic"], "twijfelgeval apart")
+    eis({s["speler_id"] for s in r["fit"]} == {"joey-veerman", "guus-til"},
+        "fit-lijst stopt bij de volgende kop (geen nieuwslinks)")
+
+    pt = [{"opgehaald": "2026-12-11", "club": "PSV", "speler": "Joey Veerman",
+           "speler_id": "joey-veerman", "reden": "blessure", "verwacht_terug": "",
+           "tegenstander": "Telstar", "datum": "2026-12-13"},
+          {"opgehaald": "2026-12-11", "club": "PSV", "speler": "Adamo Nagalo",
+           "speler_id": "adamo-nagalo", "reden": "schorsing", "verwacht_terug": "",
+           "tegenstander": "Telstar", "datum": "2026-12-13"},
+          {"opgehaald": "2026-12-11", "club": "Ajax", "speler": "Kasper Dolberg",
+           "speler_id": "kasper-dolberg", "reden": "blessure", "verwacht_terug": "",
+           "tegenstander": "SC Cambuur", "datum": "2026-12-13"}]
+    rijen = tb.voeg_samen(pt, {"PSV": r}, "2026-12-11")
+    bron = {x["speler_id"]: x["bron"] for x in rijen}
+    eis(bron == {"joey-veerman": tb.TEGENGESPROKEN, "adamo-nagalo": "beide",
+                 "sven-mijnans": "bs", "kasper-dolberg": "pouletips"}, f"bronnen: {bron}")
+    eis(next(x for x in rijen if x["speler_id"] == "adamo-nagalo")["verwacht_terug"]
+        == "2027-06-01", "lege terugkeerdatum aangevuld uit de tweede bron")
+
+    pad = os.path.join(tempfile.mkdtemp(), "afwezigen.csv")
+    with open(pad, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(rijen[0]))
+        w.writeheader()
+        w.writerows(rijen)
+    a, _ = m.lees_afwezigen(pad)
+    eis("sven-mijnans" in a and "joey-veerman" not in a and "kasper-dolberg" in a,
+        "model: Mijnans afwezig, tegengesproken Veerman beschikbaar")
+
+    tekst = "\n".join(tb.overzicht(rijen, ["Sven Mijnans", "Guus Til"]))
+    eis("Alleen in de tweede bron" in tekst and "Sven Mijnans: AFWEZIG" in tekst
+        and "Guus Til: geen melding" in tekst and "tweede bron zegt fit" in tekst,
+        "overzicht noemt nieuwe, tegengesproken en eigen spelers")
+    return ok
+
+
 def main():
     print("splits_status()\n")
     ok1 = test_splits_status()
@@ -2497,10 +2578,13 @@ def main():
     print("\nde broncontrole leest dezelfde lijst als de scrape\n")
     ok26 = test_broncontrole_leest_dezelfde_lijst_als_de_scrape()
 
+    print("\nde tweede blessurebron\n")
+    ok27 = test_tweede_blessurebron()
+
     print()
     if all([ok1, ok2, ok3, ok4, ok5, ok6, ok7, ok8, ok9, ok10, ok11, ok12,
             ok13, ok14, ok15, ok16, ok17, ok18, ok19, ok20, ok21,
-            ok22, ok23, ok24, ok25, ok26]):
+            ok22, ok23, ok24, ok25, ok26, ok27]):
         print("OK: splits_status(), vind_bijna_match(), de opstellingsparser, het\n"
               "    kolomformaat van spelers.csv en de betaalmuurgrens gedragen zich\n"
               "    zoals verwacht.")
