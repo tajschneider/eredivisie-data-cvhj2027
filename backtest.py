@@ -8,7 +8,11 @@ alleen dat de uitvoer anders is, niet of hij beter is. Met dit script wordt
 elke wijziging aan cvhj_model.py (krimpconstanten, assists, kaarten, meertraps)
 een voor/na-vergelijking op dezelfde ronden.
 
-Belangrijke beperking, vooraf: de "werkelijke punten" die dit script gebruikt
+Waarheid: waar punten_historie.csv de ronde dekt, de ECHTE CVHJ-punten per
+speler (zie lees_app_punten()), inclusief wie niet speelde. Alleen voor de
+overige ronden geldt nog de beperking hieronder.
+
+Belangrijke beperking, vooraf: de "werkelijke punten" die dit script daar gebruikt
 zijn een RECONSTRUCTIE uit clubs.csv en spelers.csv --
     ploegpunten + clean_sheet_bonus(positie) + goals * doelpuntwaarde(positie)
 Dat mist precies dezelfde termen die het model zelf nog niet kent: assists,
@@ -163,6 +167,63 @@ def punten_met_positie(w, positie_kort, m):
     return p
 
 
+APP_PAD = "punten_historie.csv"
+# Een momentopname die stil is blijven staan, herken je aan een verschil dat
+# veel kleiner is dan normaal: de week erna zitten dan twee ronden in één
+# verschil. Gemeten op 11-12-2026: ronde 6 (som 182) en ronde 10 (som 95)
+# tegen een mediaan van ruim 600. Beide en hun opvolger vallen dan af.
+STIL_DREMPEL = 0.4
+_APP_CACHE = {}
+
+
+def lees_app_punten(pad=APP_PAD):
+    """{ronde: {speler_id: punten}} uit de 'behaald'-momentopnamen, of {}.
+
+    DIT IS DE ECHTE MEETLAT, op één term na. punten_historie.csv bevat per
+    speler het seizoenstotaal aan CVHJ-punten zoals pouletips het toont, één
+    opname per week. Opname N min opname N-1 is ronde N-1 (nagelopen tegen de
+    app: Mijnans 11 en Brandt 14 in ronde 15, Fonville 6, Trenskow 5).
+
+    Wat erin ontbreekt: de reddingspunten van keepers. Pouletips rekent die
+    niet mee in 'behaald', de app wel (Kovár ronde 15: app 4 = winst 3 +
+    reddingen 1, historie +3; ronde 14: app 10, historie +8). Die worden in
+    evalueer_ronde() weer opgeteld uit de reddingen in spelers.csv.
+
+    Een ronde waarvan de opname stil bleef staan, valt eruit samen met de
+    ronde erna (die bevat er dan twee). Liever een ronde minder dan een ronde
+    met de punten van een andere erin.
+    """
+    pad = Path(pad)
+    if not pad.is_absolute():
+        pad = HIER / pad
+    if not pad.exists():
+        return {}
+    sleutel = (str(pad), pad.stat().st_mtime)
+    if sleutel in _APP_CACHE:
+        return _APP_CACHE[sleutel]
+    opname = collections.defaultdict(dict)
+    with pad.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            try:
+                opname[int(r["ronde"])][r["speler_id"]] = float(r["behaald"])
+            except (KeyError, TypeError, ValueError):
+                continue
+    verschil = {}
+    for n in sorted(opname):
+        if n - 1 not in opname:
+            continue
+        vorig, nu = opname[n - 1], opname[n]
+        verschil[n - 1] = {sid: nu[sid] - vorig[sid] for sid in nu if sid in vorig}
+    sommen = sorted(sum(v.values()) for v in verschil.values())
+    uit = {}
+    if sommen:
+        mediaan = sommen[len(sommen) // 2]
+        stil = {r for r, v in verschil.items() if sum(v.values()) < STIL_DREMPEL * mediaan}
+        uit = {r: v for r, v in verschil.items() if r not in stil and r - 1 not in stil}
+    _APP_CACHE[sleutel] = uit
+    return uit
+
+
 def lees_echte_punten(pad="eigen_elf.csv"):
     """{(ronde, genormaliseerde naam): punten} uit eigen_elf.csv, of {}.
 
@@ -259,8 +320,16 @@ def spearman(x, y):
 
 
 def evalueer_ronde(m, clubrijen, spelerrijen, prijsrijen, ronde, venster, min_minuten,
-                   fbref=None, echte_punten=None):
-    """Eén ronde: fit op < ronde, voorspel ronde, vergelijk met werkelijkheid."""
+                   fbref=None, echte_punten=None, app_punten=None):
+    """Eén ronde: fit op < ronde, voorspel ronde, vergelijk met werkelijkheid.
+
+    Waar punten_historie.csv de ronde dekt (zie lees_app_punten()), is dat de
+    waarheid, voor IEDERE speler in de pool -- ook wie niet speelde en dus 0
+    scoorde. Dat hoort erbij: een speler kopen die op de bank blijft is
+    precies de fout die het model moet leren vermijden. Alleen waar die
+    historie ontbreekt, valt het terug op de reconstructie uit spelers.csv,
+    en dan als vanouds zonder niet-spelers. app_punten={} schakelt de
+    historie uit."""
     training = [r for r in clubrijen if int(r["ronde"]) < ronde]
     if not training:
         return None
@@ -314,17 +383,26 @@ def evalueer_ronde(m, clubrijen, spelerrijen, prijsrijen, ronde, venster, min_mi
     # twee uit elkaar te houden zijn. Een gemengde meetlat die je niet kunt
     # ontwarren is geen verbetering -- zie de samenvatting onderaan.
     echte = echte_punten if echte_punten is not None else lees_echte_punten()
+    app = (app_punten if app_punten is not None else lees_app_punten()).get(ronde)
 
     voorspeld, echt, rijen = [], [], []
     for p in pool:
         w = werkelijk.get(p["speler_id"])
-        if w is None or w["minuten"] == 0:
+        if app is not None:
+            if p["speler_id"] not in app:
+                continue  # niet in de historie (nieuw of vertrokken): geen meting
+            wp, bron = app[p["speler_id"]], "app"
+            if p["pos"] == "K" and w is not None:
+                # 'behaald' mist de reddingspunten; zie lees_app_punten().
+                wp += w["reddingen"] // m.REDDINGEN_PER_PUNT
+        elif w is None or w["minuten"] == 0:
             continue  # niet gespeeld deze ronde (blessure, bank, transfer) -- geen "fout", geen data
-        gemeten = echte.get((ronde, achternaam(p["speler"])))
-        if gemeten is None:
-            wp, bron = punten_met_positie(w, p["pos"], m), "reconstructie"
         else:
-            wp, bron = gemeten, "gemeten"
+            gemeten = echte.get((ronde, achternaam(p["speler"])))
+            if gemeten is None:
+                wp, bron = punten_met_positie(w, p["pos"], m), "reconstructie"
+            else:
+                wp, bron = gemeten, "gemeten"
         voorspeld.append(p["E"]); echt.append(wp)
         rijen.append({"ronde": ronde, "speler": p["speler"], "club": p["club"], "pos": p["pos"],
                      "voorspeld": round(p["E"], 3), "werkelijk": round(wp, 3),
@@ -481,6 +559,14 @@ def main():
     # Hoeveel van de waarheid hierboven GEMETEN is, en hoeveel gereconstrueerd.
     # Die twee horen uit elkaar gehouden te worden: de hoofdmaat hierboven is
     # een mengsel, en een mengsel dat je niet kunt ontwarren is geen meting.
+    app_n = sum(1 for r in resultaten for x in r["rijen"] if x.get("bron") == "app")
+    app_ronden = sorted({r["ronde"] for r in resultaten
+                         if any(x.get("bron") == "app" for x in r["rijen"])})
+    print(f"\nWAARHEID: {app_n} van {sum(r['n'] for r in resultaten)} rijen komen uit "
+          f"punten_historie.csv (echte CVHJ-punten, keepers + reddingspunten),")
+    print(f"  in ronde {', '.join(map(str, app_ronden)) or '-'}. Daar tellen ook "
+          f"niet-spelers mee (0 punten); de RMSE ligt dus op een andere schaal")
+    print(f"  dan in de gereconstrueerde ronden. Vergelijk varianten, geen ronden.")
     gemeten_n = sum(r.get("n_gemeten", 0) for r in resultaten)
     alle_n = sum(r["n"] for r in resultaten)
     if gemeten_n:
