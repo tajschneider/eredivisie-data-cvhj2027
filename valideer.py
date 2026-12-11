@@ -636,8 +636,11 @@ def main():
         "",
         "## Wat dit rapport NIET zegt",
         "",
-        "- De waarheid in de backtest komt uit `spelers.csv` en mist assists, kaarten "
-        "en keepersreddingen. Elke maat hierboven is dus een ondergrens.",
+        "- De waarheid in de backtest is de echte CVHJ-score uit `punten_historie.csv` "
+        "(plus reddingspunten, die pouletips daar weglaat), inclusief wie niet speelde. "
+        "Alleen ronden zonder bruikbare momentopname vallen terug op de reconstructie "
+        "uit `spelers.csv`. Sinds deze overstap (december 2026) liggen rmse, rho en "
+        "top15_gevangen op een andere schaal dan de metingen ervoor.",
         f"- Met {model['rondes_geevalueerd']} ronde(n) is de onzekerheid groot; een "
         "verschil tussen twee metingen is pas een signaal als het zich herhaalt.",
         "- Groene testsuites zeggen dat de code consistent is, niet dat de "
