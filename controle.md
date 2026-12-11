@@ -1,41 +1,43 @@
 # Controle scrape — MET WAARSCHUWINGEN
 
-Uitgevoerd 2026-12-07. 0 fout(en), 1 waarschuwing(en), 33 controles.
+Uitgevoerd 2026-12-11. 0 fout(en), 2 waarschuwing(en), 34 controles.
 
 ## Waarschuwingen
 
 - **clubs.csv** — ronde 15: 16/18 clubs met uitslag  
   uitgesteld duel of een gemiste wedstrijd
+- **versheid** — spelers_seizoen.csv loopt achter (2026-12-07 tegen 2026-12-11)  
+  normaal bij een lichte run, verdacht na een volledige
 
 ## Metingen
 
 | Meting | Waarde |
 |---|---|
 | afwezigen_clubs | 16 |
-| afwezigen_laatste | 66 |
+| afwezigen_laatste | 65 |
 | clubs_eerstvolgende_met_xg | 2 van 2 |
 | clubs_eerstvolgende_ronde | 15 |
 | clubs_gespeeld_met_xg | 106 van 268 |
-| clubs_komend_met_xg | 20 van 38 |
+| clubs_komend_met_xg | 38 van 38 |
 | clubs_met_kansen | 306 |
-| clubs_met_xg | 126 |
+| clubs_met_xg | 144 |
 | clubs_rijen_met_uitslag | 268 |
-| clubs_verder_vooruit_met_xg | 18 van 36 |
+| clubs_verder_vooruit_met_xg | 36 van 36 |
 | clubs_verschillend | 18 |
 | clubs_volledige_ronden | 14 |
 | dagen_oud | 0 |
 | minuten_onzichtbaar_voor_model | 0 |
-| nieuwste_ophaaldatum | 2026-12-07 |
+| nieuwste_ophaaldatum | 2026-12-11 |
 | opstellingen_clubs | 18 |
-| opstellingen_kansen_gevuld | 198 |
-| opstellingen_kansen_verschillend | 47 |
+| opstellingen_kansen_gevuld | 22 |
+| opstellingen_kansen_verschillend | 19 |
 | prijzen_clubs | 18 |
 | prijzen_goedkoopste15 | 15.0 |
 | prijzen_koppelgraad | 477 van 508 (94%) |
 | prijzen_spelers | 508 |
-| rijen_afwezigen.csv | 933 |
+| rijen_afwezigen.csv | 998 |
 | rijen_clubs.csv | 612 |
-| rijen_opstellingen.csv | 3168 |
+| rijen_opstellingen.csv | 3366 |
 | rijen_prijzen.csv | 508 |
 | rijen_spelers.csv | 5655 |
 | rijen_spelers_seizoen.csv | 6608 |
@@ -74,8 +76,8 @@ Uitgevoerd 2026-12-07. 0 fout(en), 1 waarschuwing(en), 33 controles.
 | OK | opstellingen.csv | 18 clubs |
 | OK | opstellingen.csv | elke club 11 basisspelers |
 | OK | opstellingen.csv | basiskansen tussen 0 en 100 |
-| OK | opstellingen.csv | basiskansen aanwezig (198 van 198 rijen gevuld) |
-| OK | opstellingen.csv | basiskansen varieren (47 verschillende waarden over 198 spelers) |
+| OK | opstellingen.csv | basiskansen aanwezig (22 van 198 rijen gevuld) |
+| OK | opstellingen.csv | basiskansen varieren: niet gemeten bij 22 gevulde kans(en), deze toets heeft er 50 nodig |
 | OK | prijzen.csv | 508 spelers in de lijst |
 | OK | prijzen.csv | 18 clubs |
 | OK | prijzen.csv | vier posities in het Engels |
@@ -84,3 +86,4 @@ Uitgevoerd 2026-12-07. 0 fout(en), 1 waarschuwing(en), 33 controles.
 | OK | prijzen.csv | vijftien goedkoopste spelers kosten 15.00 |
 | OK | prijzen.csv | 477 van de 508 prijsrijen koppelt aan een gescrapete speler (94%) |
 | OK | versheid | nieuwste gegevens zijn 0 dag(en) oud |
+| WAARSCHUWING | versheid | spelers_seizoen.csv loopt achter (2026-12-07 tegen 2026-12-11) |
