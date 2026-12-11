@@ -1168,6 +1168,13 @@ def lees_afwezigen(pad):
         d = r.get("opgehaald") or ""
         if d != nieuwste:
             continue
+        # Pouletips meldt hem afwezig, de tweede bron noemt hem expliciet fit
+        # (Zechiël, dec. 2026: speelde terwijl pouletips hem geblesseerd
+        # hield). Dan telt hij als beschikbaar -- zichtbaar, niet stil.
+        if r.get("bron") == "pouletips-tegengesproken":
+            print(f"  {r['speler']} ({club}): pouletips zegt {r.get('reden')}, "
+                  f"tweede bron zegt fit -> telt als beschikbaar")
+            continue
         post = {"speler": r["speler"], "club": club, "reden": r.get("reden", ""),
                 "verwacht_terug": r.get("verwacht_terug", "")}
         if r.get("speler_id"):

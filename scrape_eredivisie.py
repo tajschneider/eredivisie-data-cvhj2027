@@ -123,8 +123,10 @@ SPELER_COLS = ["ronde", "datum", "speler_id", "speler", "club", "positie",
                "duels", "basis", "minuten", "goals", "assists", "geel",
                "rood", "reddingen", "clean_sheet", "ploegpunten", "venster",
                "opgehaald"]
+# `bron`: pouletips, bs (blessuresenschorsingen.nl), beide, of
+# pouletips-tegengesproken. Zie tweede_bron.py.
 AFWEZIG_COLS = ["opgehaald", "club", "speler", "speler_id", "reden",
-                "verwacht_terug", "tegenstander", "datum"]
+                "verwacht_terug", "tegenstander", "datum", "bron"]
 # De CVHJ-spelerslijst. speler_id staat erin zodat de koppeling met de
 # gescrapete spelers exact is en niet op naam hoeft.
 PRIJS_COLS = ["team", "speler", "positie", "prijs", "speler_id", "opgehaald"]
@@ -1615,9 +1617,25 @@ def taak_afwezigen():
         afw += a_
         vlag = "" if e_ else "   <-- CONTROLEER"
         print(f"  {club}: {len(e_)} basis, {len(a_)} afwezig{vlag}")
+    # Tweede bron. Mag de pouletips-scrape nooit breken: bij elke fout blijft
+    # het pouletips alleen, zoals voorheen.
+    try:
+        import tweede_bron
+        bs = tweede_bron.haal_bs(get, list(CLUB_SLUG.values()))
+        print(f"  tweede bron: {len(bs)} van {len(CLUB_SLUG)} clubs gelezen")
+        afw = tweede_bron.voeg_samen(afw, bs, VANDAAG)
+    except Exception as e:
+        print(f"  tweede bron: ! {type(e).__name__}: {e} -- alleen pouletips")
+        afw = [dict(r, bron="pouletips") for r in afw]
     if afw:
         schrijf(OUT / "afwezigen.csv", AFWEZIG_COLS, afw,
                 ["opgehaald", "club", "speler_id"])
+        try:
+            import tweede_bron
+            print("\n".join(tweede_bron.overzicht(lees(OUT / "afwezigen.csv"),
+                                                  tweede_bron.eigen_elf())))
+        except Exception as e:
+            print(f"  blessureoverzicht: ! {type(e).__name__}: {e}")
     if elf:
         schrijf(OUT / "opstellingen.csv", OPSTELLING_COLS, elf,
                 ["opgehaald", "club", "speler_id"])
