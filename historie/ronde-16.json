@@ -39,7 +39,7 @@
     "soort": "spelerstats",
     "spelers": 378
   },
-  "gegenereerd": "2026-12-07T20:34:13",
+  "gegenereerd": "2026-12-11T02:15:06",
   "transfers_toegestaan": 1,
   "transfers_beschikbaar": 1,
   "transfer_drempel": 0.0,
@@ -160,10 +160,6 @@
   "bijna_match": [],
   "geblesseerd_in_selectie": [
     {
-      "speler": "Gjivai Zechiël",
-      "duur": "duur onbekend"
-    },
-    {
       "speler": "Ruud Nijstad",
       "duur": "tot en met 1 maart"
     }
@@ -207,7 +203,7 @@
     }
   ],
   "inhaal": [],
-  "pool_grootte": 287,
+  "pool_grootte": 284,
   "ronde_gedekt": {
     "wedstrijden": 9,
     "verwacht": 9,

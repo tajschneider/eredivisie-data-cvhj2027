@@ -1,23 +1,23 @@
 ronde,datum,thuis,uit,kans_thuis,kans_gelijk,kans_uit,verwacht_thuis,verwacht_uit,soort
-16,"zondag 13 december 2026, 20:00",Ajax,SC Cambuur,73,14,13,2,1,regulier
+16,"zondag 13 december 2026, 20:00",Ajax,SC Cambuur,70,16,14,2,1,regulier
 16,"zondag 13 december 2026, 16:45",AZ,NEC,59,20,21,2,1,regulier
-16,"zondag 13 december 2026, 14:30",FC Groningen,Feyenoord,28,22,50,1,1,regulier
+16,"zondag 13 december 2026, 14:30",FC Groningen,Feyenoord,29,23,48,1,1,regulier
 16,weekend van vrijdag 5 tot en met zondag 7 februari 2027,FC Twente,Sparta Rotterdam,60,22,18,2,1,regulier
 16,"zaterdag 12 december 2026, 16:30",FC Utrecht,Fortuna Sittard,56,22,22,1,1,regulier
 16,"zaterdag 12 december 2026, 21:00",PEC Zwolle,Excelsior,40,26,34,1,1,regulier
 16,"zondag 13 december 2026, 12:15",PSV,Telstar,82,10,8,3,0,regulier
-16,"zaterdag 12 december 2026, 18:45",sc Heerenveen,Go Ahead Eagles,55,22,23,1,1,regulier
+16,"zaterdag 12 december 2026, 18:45",sc Heerenveen,Go Ahead Eagles,56,22,22,1,1,regulier
 16,"zondag 13 december 2026, 14:30",Willem II,ADO Den Haag,35,24,41,1,1,regulier
 15,Uitgesteld,ADO Den Haag,Excelsior,40,25,35,1,1,inhaal
-17,"zaterdag 19 december 2026, 16:30",Excelsior,AZ,20,22,58,,,regulier
-17,"zaterdag 19 december 2026, 21:00",FC Utrecht,sc Heerenveen,32,25,43,,,regulier
-17,"zondag 20 december 2026, 14:30",Feyenoord,FC Twente,44,24,32,,,regulier
-17,"zaterdag 19 december 2026, 18:45",Fortuna Sittard,Sparta Rotterdam,43,25,32,,,regulier
-17,"zondag 20 december 2026, 16:45",Go Ahead Eagles,Ajax,22,22,56,,,regulier
-17,"zondag 20 december 2026, 12:15",NEC,ADO Den Haag,61,20,19,,,regulier
-17,"zondag 20 december 2026, 20:00",PSV,PEC Zwolle,86,9,5,,,regulier
-17,"zondag 20 december 2026, 14:30",SC Cambuur,FC Groningen,31,25,44,,,regulier
-17,"vrijdag 18 december 2026, 20:00",Telstar,Willem II,54,24,22,,,regulier
+17,"zaterdag 19 december 2026, 16:30",Excelsior,AZ,21,19,60,1,2,regulier
+17,"zaterdag 19 december 2026, 21:00",FC Utrecht,sc Heerenveen,33,22,45,1,1,regulier
+17,"zondag 20 december 2026, 14:30",Feyenoord,FC Twente,46,21,33,1,1,regulier
+17,"zaterdag 19 december 2026, 18:45",Fortuna Sittard,Sparta Rotterdam,43,23,34,1,1,regulier
+17,"zondag 20 december 2026, 16:45",Go Ahead Eagles,Ajax,24,19,57,1,2,regulier
+17,"zondag 20 december 2026, 12:15",NEC,ADO Den Haag,61,19,20,2,1,regulier
+17,"zondag 20 december 2026, 20:00",PSV,PEC Zwolle,82,11,7,3,0,regulier
+17,"zondag 20 december 2026, 14:30",SC Cambuur,FC Groningen,33,22,45,1,1,regulier
+17,"vrijdag 18 december 2026, 20:00",Telstar,Willem II,55,21,24,1,1,regulier
 18,"zondag 10 januari 2027, 14:30",ADO Den Haag,Telstar,43,25,32,1,1,regulier
 18,"zaterdag 9 januari 2027, 21:00",AZ,sc Heerenveen,55,23,22,1,1,regulier
 18,"zondag 10 januari 2027, 16:45",FC Groningen,Go Ahead Eagles,52,24,24,1,1,regulier

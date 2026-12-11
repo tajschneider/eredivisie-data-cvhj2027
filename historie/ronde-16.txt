@@ -6,6 +6,8 @@ Clubratings uit 153 wedstrijden (thuisvoordeel x1.21)
 spelerstats geladen: 378 spelers uit spelerstats.csv
 afwezigen geladen: 66 spelers uit afwezigen.csv (opgehaald 2026-12-07)
 opstellingen geladen: vermoedelijke elf van 18 clubs voor ronde 16 (opgehaald 2026-12-07)
+  1 speler(s) met voldoende speeltijd uitgesloten op afwezigen.csv (waren anders koopbaar):
+    Gjivai Zechiël            Feyenoord        blessure
 Horizon: ronde [16, 17] (decay 0.84)
 
 UIT DE VERMOEDELIJKE ELF, IN JOUW SELECTIE (de verwachting hieronder rekent hier NIET mee):
@@ -30,7 +32,6 @@ OPSTELLING NU (zonder transfers)  3-5-2   verwacht 41.4 punten   kosten EUR 30.9
   M            Gjivai Zechiël            Feyenoord        EUR 2.00  E  0.00
 
 GEBLESSEERD IN JE SELECTIE:
-    Gjivai Zechiël (duur onbekend)
     Ruud Nijstad (tot en met 1 maart)
 
 AFWEZIG IN JE SELECTIE (E=0, de zoeker wil ze er dus uit):
