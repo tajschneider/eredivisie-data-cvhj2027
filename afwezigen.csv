@@ -1,999 +1,1065 @@
-opgehaald,club,speler,speler_id,reden,verwacht_terug,tegenstander,datum
-2026-10-19,PSV,Paul Wanner,paul-wanner,blessure,,Feyenoord,2026-10-25
-2026-10-19,PSV,Ricardo Pepi,ricardo-pepi,blessure,,Feyenoord,2026-10-25
-2026-10-19,PSV,Alassane Pléa,alassane-plea,schorsing,,Feyenoord,2026-10-25
-2026-10-19,PSV,Sami Ouaissa,sami-ouaissa,blessure,,Feyenoord,2026-10-25
-2026-10-19,PSV,Kiliann Sildillia,kiliann-sildillia,blessure,,Feyenoord,2026-10-25
-2026-10-19,PSV,Jerdy Schouten,jerdy-schouten,blessure,,Feyenoord,2026-10-25
-2026-10-19,PSV,Sam Lammers,sam-lammers,blessure,,Feyenoord,2026-10-25
-2026-10-19,PSV,Adamo Nagalo,adamo-nagalo,schorsing,,Feyenoord,2026-10-25
-2026-10-19,Feyenoord,Reiss Nelson,reiss-nelson,blessure,,PSV,2026-10-25
-2026-10-19,Feyenoord,Jordan Bos,jordan-bos,blessure,,PSV,2026-10-25
-2026-10-19,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,,PSV,2026-10-25
-2026-10-19,Feyenoord,Gijs Smal,gijs-smal,blessure,,PSV,2026-10-25
-2026-10-19,Feyenoord,Shaqueel van Persie,shaqueel-van-persie,blessure,,PSV,2026-10-25
-2026-10-19,Ajax,Steven Berghuis,steven-berghuis,blessure,,Sparta Rotterdam,2026-10-25
-2026-10-19,Ajax,Anton Gaaei,anton-gaaei,blessure,,Sparta Rotterdam,2026-10-25
-2026-10-19,Ajax,Kasper Dolberg,kasper-dolberg,blessure,,Sparta Rotterdam,2026-10-25
-2026-10-19,Ajax,Daley Blind,daley-blind,blessure,,Sparta Rotterdam,2026-10-25
-2026-10-19,AZ,Kees Smit,kees-smit,blessure,,FC Twente,2026-10-25
-2026-10-19,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,FC Twente,2026-10-25
-2026-10-19,AZ,Hobie Verhulst,hobie-verhulst,schorsing,,FC Twente,2026-10-25
-2026-10-19,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,AZ,2026-10-25
-2026-10-19,FC Twente,Max Bruns,max-bruns,blessure,,AZ,2026-10-25
-2026-10-19,FC Utrecht,Artem Stepanov,artem-stepanov,blessure,,PEC Zwolle,2026-10-24
-2026-10-19,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,PEC Zwolle,2026-10-24
-2026-10-19,NEC,Dusan Tadic,dusan-tadic,blessure,,FC Groningen,2026-10-25
-2026-10-19,NEC,Philippe Sandler,philippe-sandler,blessure,,FC Groningen,2026-10-25
-2026-10-19,NEC,Bram Nuytinck,bram-nuytinck,blessure,,FC Groningen,2026-10-25
-2026-10-19,NEC,Emre Mor,emre-mor,blessure,,FC Groningen,2026-10-25
-2026-10-19,NEC,Freek Entius,freek-entius,schorsing,,FC Groningen,2026-10-25
-2026-10-19,sc Heerenveen,Dirk Proper,dirk-proper,blessure,,ADO Den Haag,2026-10-24
-2026-10-19,FC Groningen,Tyrique Mercera,tyrique-mercera,blessure,,NEC,2026-10-25
-2026-10-19,FC Groningen,Rijk Janse,rijk-janse,blessure,,NEC,2026-10-25
-2026-10-19,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,NEC,2026-10-25
-2026-10-19,FC Groningen,Malcolm Jeng,malcolm-jeng,blessure,,NEC,2026-10-25
-2026-10-19,Sparta Rotterdam,Shunsuke Mito,shunsuke-mito,blessure,,Ajax,2026-10-25
-2026-10-19,Fortuna Sittard,Jasper Dahlhaus,jasper-dahlhaus,blessure,,Excelsior,2026-10-25
-2026-10-19,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,Excelsior,2026-10-25
-2026-10-19,Go Ahead Eagles,Julius Dirksen,julius-dirksen,blessure,,Telstar,2026-10-23
-2026-10-19,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Telstar,2026-10-23
-2026-10-19,Willem II,Justin Hoogma,justin-hoogma,blessure,,SC Cambuur,2026-10-24
-2026-10-19,Willem II,Kasper Boogaard,kasper-boogaard,blessure,,SC Cambuur,2026-10-24
-2026-10-19,Willem II,Wouter van der Steen,wouter-van-der-steen,blessure,,SC Cambuur,2026-10-24
-2026-10-19,Willem II,Thijs Muller,thijs-muller,blessure,,SC Cambuur,2026-10-24
-2026-10-19,Willem II,Armin Culum,armin-culum,blessure,,SC Cambuur,2026-10-24
-2026-10-19,ADO Den Haag,Cameron Peupion,cameron-peupion,blessure,,sc Heerenveen,2026-10-24
-2026-10-19,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,sc Heerenveen,2026-10-24
-2026-10-19,ADO Den Haag,Donát Bárány,donat-barany,blessure,,sc Heerenveen,2026-10-24
-2026-10-19,ADO Den Haag,Sem Eekhout,sem-eekhout,schorsing,,sc Heerenveen,2026-10-24
-2026-10-19,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,,Willem II,2026-10-24
-2026-10-19,SC Cambuur,Wout Asselman,wout-asselman,blessure,,Willem II,2026-10-24
-2026-10-23,PSV,Wessel Kuhn,wessel-kuhn,blessure,2027-03-01,Feyenoord,2026-10-25
-2026-10-23,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,Feyenoord,2026-10-25
-2026-10-23,PSV,Sam Lammers,sam-lammers,blessure,,Feyenoord,2026-10-25
-2026-10-23,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,Feyenoord,2026-10-25
-2026-10-23,PSV,Paul Wanner,paul-wanner,blessure,,Feyenoord,2026-10-25
-2026-10-23,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,Feyenoord,2026-10-25
-2026-10-23,PSV,Ricardo Daniel Pepi,ricardo-daniel-pepi,blessure,,Feyenoord,2026-10-25
-2026-10-23,Feyenoord,Shaqueel van Persie,shaqueel-van-persie,blessure,,PSV,2026-10-25
-2026-10-23,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,PSV,2026-10-25
-2026-10-23,Feyenoord,Reiss Nelson,reiss-nelson,blessure,,PSV,2026-10-25
-2026-10-23,Feyenoord,Gijs Smal,gijs-smal,blessure,,PSV,2026-10-25
-2026-10-23,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,PSV,2026-10-25
-2026-10-23,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,PSV,2026-10-25
-2026-10-23,Ajax,Anton Gaaei,anton-gaaei,blessure,,Sparta Rotterdam,2026-10-25
-2026-10-23,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,Sparta Rotterdam,2026-10-25
-2026-10-23,Ajax,Steven Berghuis,steven-berghuis,blessure,,Sparta Rotterdam,2026-10-25
-2026-10-23,Ajax,Oliver Valaker Edvardsen,oliver-valaker-edvardsen,blessure,,Sparta Rotterdam,2026-10-25
-2026-10-23,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,Sparta Rotterdam,2026-10-25
-2026-10-23,Ajax,Daley Blind,daley-blind,blessure,,Sparta Rotterdam,2026-10-25
-2026-10-23,AZ,Kees Smit,kees-smit,blessure,,FC Twente,2026-10-25
-2026-10-23,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,FC Twente,2026-10-25
-2026-10-23,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,FC Twente,2026-10-25
-2026-10-23,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,AZ,2026-10-25
-2026-10-23,FC Twente,Max Bruns,max-bruns,blessure,,AZ,2026-10-25
-2026-10-23,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,PEC Zwolle,2026-10-24
-2026-10-23,FC Utrecht,Artem Stepanov,artem-stepanov,blessure,2026-11-02,PEC Zwolle,2026-10-24
-2026-10-23,NEC,Bram Nuytinck,bram-nuytinck,blessure,,FC Groningen,2026-10-25
-2026-10-23,NEC,Ayodele Thomas,ayodele-thomas,schorsing,,FC Groningen,2026-10-25
-2026-10-23,NEC,Dušan Tadić,dusan-tadic,blessure,,FC Groningen,2026-10-25
-2026-10-23,NEC,Emre Mor,emre-mor,blessure,,FC Groningen,2026-10-25
-2026-10-23,NEC,Philippe Sandler,philippe-sandler,blessure,,FC Groningen,2026-10-25
-2026-10-23,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,FC Groningen,2026-10-25
-2026-10-23,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,FC Groningen,2026-10-25
-2026-10-23,sc Heerenveen,Dirk Proper,dirk-proper,blessure,,ADO Den Haag,2026-10-24
-2026-10-23,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,NEC,2026-10-25
-2026-10-23,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,NEC,2026-10-25
-2026-10-23,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,NEC,2026-10-25
-2026-10-23,FC Groningen,Stije Resink,stije-resink,blessure,2027-01-01,NEC,2026-10-25
-2026-10-23,FC Groningen,Tyrique Mercera,tyrique-mercera,blessure,,NEC,2026-10-25
-2026-10-23,Sparta Rotterdam,Shunsuke Mito,shunsuke-mito,blessure,,Ajax,2026-10-25
-2026-10-23,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Excelsior,2026-10-25
-2026-10-23,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,Excelsior,2026-10-25
-2026-10-23,Fortuna Sittard,Mohammed Amine Ihattaren,mohammed-amine-ihattaren,blessure,,Excelsior,2026-10-25
-2026-10-23,Fortuna Sittard,Jasper Dahlhaus,jasper-dahlhaus,blessure,,Excelsior,2026-10-25
-2026-10-23,Fortuna Sittard,Iván Márquez Álvarez,ivan-marquez-alvarez,blessure,,Excelsior,2026-10-25
-2026-10-23,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Telstar,2026-10-23
-2026-10-23,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,Go Ahead Eagles,2026-10-23
-2026-10-23,Willem II,Armin Culum,armin-culum,blessure,,SC Cambuur,2026-10-24
-2026-10-23,Willem II,Justin Hoogma,justin-hoogma,blessure,,SC Cambuur,2026-10-24
-2026-10-23,Willem II,Thomas Didillon,thomas-didillon,blessure,,SC Cambuur,2026-10-24
-2026-10-23,Willem II,Wouter van der Steen,wouter-van-der-steen,blessure,,SC Cambuur,2026-10-24
-2026-10-23,Willem II,Thijs Muller,thijs-muller,blessure,,SC Cambuur,2026-10-24
-2026-10-23,Willem II,Calvin Twigt,calvin-twigt,blessure,,SC Cambuur,2026-10-24
-2026-10-23,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,sc Heerenveen,2026-10-24
-2026-10-23,ADO Den Haag,Sem Eekhout,sem-eekhout,schorsing,2026-10-25,sc Heerenveen,2026-10-24
-2026-10-23,ADO Den Haag,Donát Bárány,donat-barany,blessure,,sc Heerenveen,2026-10-24
-2026-10-23,SC Cambuur,Wout Asselman,wout-asselman,blessure,,Willem II,2026-10-24
-2026-10-23,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,Willem II,2026-10-24
-2026-10-23,SC Cambuur,Devid Eugene Bouah,devid-eugene-bouah,schorsing,2026-10-25,Willem II,2026-10-24
-2026-10-26,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,Willem II,2026-10-31
-2026-10-26,PSV,Sam Lammers,sam-lammers,blessure,,Willem II,2026-10-31
-2026-10-26,PSV,Paul Wanner,paul-wanner,blessure,,Willem II,2026-10-31
-2026-10-26,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,Willem II,2026-10-31
-2026-10-26,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,Willem II,2026-10-31
-2026-10-26,PSV,Ricardo Daniel Pepi,ricardo-daniel-pepi,blessure,,Willem II,2026-10-31
-2026-10-26,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Fortuna Sittard,2026-10-31
-2026-10-26,Feyenoord,Shaqueel van Persie,shaqueel-van-persie,blessure,,Fortuna Sittard,2026-10-31
-2026-10-26,Feyenoord,Gijs Smal,gijs-smal,blessure,,Fortuna Sittard,2026-10-31
-2026-10-26,Feyenoord,Reiss Nelson,reiss-nelson,blessure,,Fortuna Sittard,2026-10-31
-2026-10-26,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Fortuna Sittard,2026-10-31
-2026-10-26,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Fortuna Sittard,2026-10-31
-2026-10-26,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,AZ,2026-10-31
-2026-10-26,Ajax,Steven Berghuis,steven-berghuis,blessure,,AZ,2026-10-31
-2026-10-26,Ajax,Anton Gaaei,anton-gaaei,blessure,,AZ,2026-10-31
-2026-10-26,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,AZ,2026-10-31
-2026-10-26,Ajax,Oliver Valaker Edvardsen,oliver-valaker-edvardsen,blessure,,AZ,2026-10-31
-2026-10-26,AZ,Kees Smit,kees-smit,blessure,,Ajax,2026-10-31
-2026-10-26,AZ,Wouter Goes,wouter-goes,blessure,,Ajax,2026-10-31
-2026-10-26,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Ajax,2026-10-31
-2026-10-26,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Ajax,2026-10-31
-2026-10-26,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Ajax,2026-10-31
-2026-10-26,FC Twente,Max Bruns,max-bruns,blessure,,Excelsior,2026-11-01
-2026-10-26,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Excelsior,2026-11-01
-2026-10-26,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Excelsior,2026-11-01
-2026-10-26,FC Utrecht,Vasileios Barkas,vasilios-barkas,blessure,,Telstar,2026-11-01
-2026-10-26,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,Telstar,2026-11-01
-2026-10-26,FC Utrecht,Marius Sivertsen Broholm,marius-sivertsen-broholm,blessure,,Telstar,2026-11-01
-2026-10-26,FC Utrecht,Artem Stepanov,artem-stepanov,blessure,2026-11-01,Telstar,2026-11-01
-2026-10-26,NEC,Dušan Tadić,dusan-tadic,blessure,,sc Heerenveen,2026-10-31
-2026-10-26,NEC,Bram Nuytinck,bram-nuytinck,blessure,,sc Heerenveen,2026-10-31
-2026-10-26,NEC,Emre Mor,emre-mor,blessure,,sc Heerenveen,2026-10-31
-2026-10-26,NEC,Philippe Sandler,philippe-sandler,blessure,,sc Heerenveen,2026-10-31
-2026-10-26,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,sc Heerenveen,2026-10-31
-2026-10-26,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,sc Heerenveen,2026-10-31
-2026-10-26,sc Heerenveen,Levi Smans,levi-smans,blessure,,NEC,2026-10-31
-2026-10-26,sc Heerenveen,Dirk Proper,dirk-proper,blessure,,NEC,2026-10-31
-2026-10-26,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Sparta Rotterdam,2026-11-01
-2026-10-26,FC Groningen,Ryan Metu,ryan-metu,blessure,,Sparta Rotterdam,2026-11-01
-2026-10-26,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Sparta Rotterdam,2026-11-01
-2026-10-26,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,Sparta Rotterdam,2026-11-01
-2026-10-26,FC Groningen,Tyrique Mercera,tyrique-mercera,blessure,,Sparta Rotterdam,2026-11-01
-2026-10-26,Sparta Rotterdam,Shunsuke Mito,shunsuke-mito,blessure,,FC Groningen,2026-11-01
-2026-10-26,Fortuna Sittard,Anthony Descotte,anthony-descotte,blessure,,Feyenoord,2026-10-31
-2026-10-26,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,Feyenoord,2026-10-31
-2026-10-26,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,SC Cambuur,2026-10-31
-2026-10-26,PEC Zwolle,Filip Yavorov Krastev,filip-yavorov-krastev,blessure,2026-11-01,ADO Den Haag,2026-11-01
-2026-10-26,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,ADO Den Haag,2026-11-01
-2026-10-26,Willem II,Wouter van der Steen,wouter-van-der-steen,blessure,,PSV,2026-10-31
-2026-10-26,Willem II,Thijs Muller,thijs-muller,blessure,,PSV,2026-10-31
-2026-10-26,Willem II,Justin Hoogma,justin-hoogma,blessure,,PSV,2026-10-31
-2026-10-26,ADO Den Haag,Donát Bárány,donat-barany,blessure,,PEC Zwolle,2026-11-01
-2026-10-26,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,PEC Zwolle,2026-11-01
-2026-10-26,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,Go Ahead Eagles,2026-10-31
-2026-10-26,SC Cambuur,Wout Asselman,wout-asselman,blessure,,Go Ahead Eagles,2026-10-31
-2026-10-26,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,Go Ahead Eagles,2026-10-31
-2026-10-30,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,Willem II,2026-10-31
-2026-10-30,PSV,Paul Wanner,paul-wanner,blessure,,Willem II,2026-10-31
-2026-10-30,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,Willem II,2026-10-31
-2026-10-30,PSV,Sam Lammers,sam-lammers,blessure,,Willem II,2026-10-31
-2026-10-30,PSV,Sami Ouaissa,sami-ouaissa,blessure,,Willem II,2026-10-31
-2026-10-30,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,Willem II,2026-10-31
-2026-10-30,PSV,Ricardo Daniel Pepi,ricardo-daniel-pepi,blessure,,Willem II,2026-10-31
-2026-10-30,Feyenoord,Shaqueel van Persie,shaqueel-van-persie,blessure,,Fortuna Sittard,2026-10-31
-2026-10-30,Feyenoord,Reiss Nelson,reiss-nelson,blessure,,Fortuna Sittard,2026-10-31
-2026-10-30,Feyenoord,Gijs Smal,gijs-smal,blessure,,Fortuna Sittard,2026-10-31
-2026-10-30,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Fortuna Sittard,2026-10-31
-2026-10-30,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Fortuna Sittard,2026-10-31
-2026-10-30,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Fortuna Sittard,2026-10-31
-2026-10-30,Ajax,Anton Gaaei,anton-gaaei,blessure,,AZ,2026-10-31
-2026-10-30,Ajax,Oliver Valaker Edvardsen,oliver-valaker-edvardsen,blessure,,AZ,2026-10-31
-2026-10-30,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,AZ,2026-10-31
-2026-10-30,Ajax,Steven Berghuis,steven-berghuis,blessure,,AZ,2026-10-31
-2026-10-30,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,AZ,2026-10-31
-2026-10-30,AZ,Kees Smit,kees-smit,blessure,,Ajax,2026-10-31
-2026-10-30,AZ,Wouter Goes,wouter-goes,blessure,,Ajax,2026-10-31
-2026-10-30,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Ajax,2026-10-31
-2026-10-30,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Ajax,2026-10-31
-2026-10-30,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Ajax,2026-10-31
-2026-10-30,FC Twente,Max Bruns,max-bruns,blessure,,Excelsior,2026-11-01
-2026-10-30,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Excelsior,2026-11-01
-2026-10-30,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Excelsior,2026-11-01
-2026-10-30,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,Telstar,2026-11-01
-2026-10-30,FC Utrecht,Vasileios Barkas,vasilios-barkas,blessure,,Telstar,2026-11-01
-2026-10-30,FC Utrecht,Marius Sivertsen Broholm,marius-sivertsen-broholm,blessure,,Telstar,2026-11-01
-2026-10-30,FC Utrecht,Artem Stepanov,artem-stepanov,blessure,2026-11-01,Telstar,2026-11-01
-2026-10-30,NEC,Bram Nuytinck,bram-nuytinck,blessure,,sc Heerenveen,2026-10-31
-2026-10-30,NEC,Emre Mor,emre-mor,blessure,,sc Heerenveen,2026-10-31
-2026-10-30,NEC,Dušan Tadić,dusan-tadic,blessure,,sc Heerenveen,2026-10-31
-2026-10-30,NEC,Philippe Sandler,philippe-sandler,blessure,,sc Heerenveen,2026-10-31
-2026-10-30,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,sc Heerenveen,2026-10-31
-2026-10-30,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,sc Heerenveen,2026-10-31
-2026-10-30,sc Heerenveen,Levi Smans,levi-smans,blessure,,NEC,2026-10-31
-2026-10-30,sc Heerenveen,Dirk Proper,dirk-proper,blessure,,NEC,2026-10-31
-2026-10-30,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,Sparta Rotterdam,2026-11-01
-2026-10-30,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Sparta Rotterdam,2026-11-01
-2026-10-30,FC Groningen,Ryan Metu,ryan-metu,blessure,,Sparta Rotterdam,2026-11-01
-2026-10-30,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Sparta Rotterdam,2026-11-01
-2026-10-30,FC Groningen,Tyrique Mercera,tyrique-mercera,blessure,,Sparta Rotterdam,2026-11-01
-2026-10-30,Sparta Rotterdam,Shunsuke Mito,shunsuke-mito,blessure,,FC Groningen,2026-11-01
-2026-10-30,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Feyenoord,2026-10-31
-2026-10-30,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,SC Cambuur,2026-10-31
-2026-10-30,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,ADO Den Haag,2026-11-01
-2026-10-30,PEC Zwolle,Filip Yavorov Krastev,filip-yavorov-krastev,blessure,2026-11-01,ADO Den Haag,2026-11-01
-2026-10-30,Telstar,Gerald Alders,gerald-alders,blessure,,FC Utrecht,2026-11-01
-2026-10-30,Willem II,Thijs Muller,thijs-muller,blessure,,PSV,2026-10-31
-2026-10-30,Willem II,Justin Hoogma,justin-hoogma,blessure,,PSV,2026-10-31
-2026-10-30,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,PEC Zwolle,2026-11-01
-2026-10-30,ADO Den Haag,Donát Bárány,donat-barany,blessure,,PEC Zwolle,2026-11-01
-2026-10-30,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,Go Ahead Eagles,2026-10-31
-2026-10-30,SC Cambuur,Wout Asselman,wout-asselman,blessure,,Go Ahead Eagles,2026-10-31
-2026-10-30,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,Go Ahead Eagles,2026-10-31
-2026-11-02,PSV,Sam Lammers,sam-lammers,blessure,,SC Cambuur,2026-11-08
-2026-11-02,PSV,Sami Ouaissa,sami-ouaissa,blessure,,SC Cambuur,2026-11-08
-2026-11-02,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,SC Cambuur,2026-11-08
-2026-11-02,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,SC Cambuur,2026-11-08
-2026-11-02,PSV,Paul Wanner,paul-wanner,blessure,,SC Cambuur,2026-11-08
-2026-11-02,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,SC Cambuur,2026-11-08
-2026-11-02,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,sc Heerenveen,2026-11-08
-2026-11-02,Feyenoord,Jakub Moder,jakub-moder,blessure,,sc Heerenveen,2026-11-08
-2026-11-02,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,sc Heerenveen,2026-11-08
-2026-11-02,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,sc Heerenveen,2026-11-08
-2026-11-02,Ajax,Anton Gaaei,anton-gaaei,blessure,,FC Twente,2026-11-08
-2026-11-02,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,FC Twente,2026-11-08
-2026-11-02,Ajax,Oliver Valaker Edvardsen,oliver-valaker-edvardsen,blessure,,FC Twente,2026-11-08
-2026-11-02,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,FC Twente,2026-11-08
-2026-11-02,AZ,Jeroen Zoet,jeroen-zoet,blessure,,FC Groningen,2026-11-08
-2026-11-02,AZ,Kees Smit,kees-smit,blessure,,FC Groningen,2026-11-08
-2026-11-02,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,FC Groningen,2026-11-08
-2026-11-02,AZ,Stije Resink,stije-resink,blessure,2027-01-01,FC Groningen,2026-11-08
-2026-11-02,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,FC Groningen,2026-11-08
-2026-11-02,FC Twente,Max Bruns,max-bruns,blessure,,Ajax,2026-11-08
-2026-11-02,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Ajax,2026-11-08
-2026-11-02,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Ajax,2026-11-08
-2026-11-02,FC Utrecht,Vasileios Barkas,vasilios-barkas,blessure,,NEC,2026-11-08
-2026-11-02,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,NEC,2026-11-08
-2026-11-02,FC Utrecht,Marius Sivertsen Broholm,marius-sivertsen-broholm,blessure,,NEC,2026-11-08
-2026-11-02,NEC,Emre Mor,emre-mor,blessure,,FC Utrecht,2026-11-08
-2026-11-02,NEC,Dušan Tadić,dusan-tadic,blessure,,FC Utrecht,2026-11-08
-2026-11-02,NEC,Bram Nuytinck,bram-nuytinck,blessure,,FC Utrecht,2026-11-08
-2026-11-02,NEC,Philippe Sandler,philippe-sandler,blessure,,FC Utrecht,2026-11-08
-2026-11-02,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,FC Utrecht,2026-11-08
-2026-11-02,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,FC Utrecht,2026-11-08
-2026-11-02,FC Groningen,Ryan Metu,ryan-metu,blessure,,AZ,2026-11-08
-2026-11-02,FC Groningen,David van der Werff,david-van-der-werff,blessure,,AZ,2026-11-08
-2026-11-02,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,AZ,2026-11-08
-2026-11-02,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,AZ,2026-11-08
-2026-11-02,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,AZ,2026-11-08
-2026-11-02,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,AZ,2026-11-08
-2026-11-02,FC Groningen,Tyrique Mercera,tyrique-mercera,blessure,,AZ,2026-11-08
-2026-11-02,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Telstar,2026-11-07
-2026-11-02,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Excelsior,2026-11-07
-2026-11-02,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Willem II,2026-11-06
-2026-11-02,Telstar,Gerald Alders,gerald-alders,blessure,,Fortuna Sittard,2026-11-07
-2026-11-02,Willem II,Justin Hoogma,justin-hoogma,blessure,,PEC Zwolle,2026-11-06
-2026-11-02,Willem II,Thijs Muller,thijs-muller,blessure,,PEC Zwolle,2026-11-06
-2026-11-02,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Sparta Rotterdam,2026-11-07
-2026-11-02,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,PSV,2026-11-08
-2026-11-02,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,PSV,2026-11-08
-2026-11-02,SC Cambuur,Wout Asselman,wout-asselman,blessure,,PSV,2026-11-08
-2026-11-05,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,SC Cambuur,2026-11-08
-2026-11-05,PSV,Sam Lammers,sam-lammers,blessure,,SC Cambuur,2026-11-08
-2026-11-05,PSV,Paul Wanner,paul-wanner,blessure,,SC Cambuur,2026-11-08
-2026-11-05,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,SC Cambuur,2026-11-08
-2026-11-05,PSV,Sami Ouaissa,sami-ouaissa,blessure,,SC Cambuur,2026-11-08
-2026-11-05,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,SC Cambuur,2026-11-08
-2026-11-05,Feyenoord,Jakub Moder,jakub-moder,blessure,,sc Heerenveen,2026-11-08
-2026-11-05,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,sc Heerenveen,2026-11-08
-2026-11-05,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,sc Heerenveen,2026-11-08
-2026-11-05,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,sc Heerenveen,2026-11-08
-2026-11-05,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,sc Heerenveen,2026-11-08
-2026-11-05,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,FC Twente,2026-11-08
-2026-11-05,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,FC Twente,2026-11-08
-2026-11-05,Ajax,Oliver Valaker Edvardsen,oliver-valaker-edvardsen,blessure,,FC Twente,2026-11-08
-2026-11-05,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,FC Twente,2026-11-08
-2026-11-05,Ajax,Anton Gaaei,anton-gaaei,blessure,,FC Twente,2026-11-08
-2026-11-05,AZ,Kees Smit,kees-smit,blessure,,FC Groningen,2026-11-08
-2026-11-05,AZ,Jeroen Zoet,jeroen-zoet,blessure,,FC Groningen,2026-11-08
-2026-11-05,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,FC Groningen,2026-11-08
-2026-11-05,AZ,Stije Resink,stije-resink,blessure,2027-01-01,FC Groningen,2026-11-08
-2026-11-05,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,FC Groningen,2026-11-08
-2026-11-05,FC Twente,Max Bruns,max-bruns,blessure,,Ajax,2026-11-08
-2026-11-05,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Ajax,2026-11-08
-2026-11-05,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Ajax,2026-11-08
-2026-11-05,FC Utrecht,Vasileios Barkas,vasilios-barkas,blessure,,NEC,2026-11-08
-2026-11-05,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,NEC,2026-11-08
-2026-11-05,NEC,Philippe Sandler,philippe-sandler,blessure,,FC Utrecht,2026-11-08
-2026-11-05,NEC,Dušan Tadić,dusan-tadic,blessure,,FC Utrecht,2026-11-08
-2026-11-05,NEC,Dennis Geiger,dennis-geiger,blessure,,FC Utrecht,2026-11-08
-2026-11-05,NEC,Bram Nuytinck,bram-nuytinck,blessure,,FC Utrecht,2026-11-08
-2026-11-05,NEC,Emre Mor,emre-mor,blessure,,FC Utrecht,2026-11-08
-2026-11-05,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,FC Utrecht,2026-11-08
-2026-11-05,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,FC Utrecht,2026-11-08
-2026-11-05,FC Groningen,David van der Werff,david-van-der-werff,blessure,,AZ,2026-11-08
-2026-11-05,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,AZ,2026-11-08
-2026-11-05,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,AZ,2026-11-08
-2026-11-05,FC Groningen,Ryan Metu,ryan-metu,blessure,,AZ,2026-11-08
-2026-11-05,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,AZ,2026-11-08
-2026-11-05,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,AZ,2026-11-08
-2026-11-05,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Telstar,2026-11-07
-2026-11-05,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Excelsior,2026-11-07
-2026-11-05,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Willem II,2026-11-06
-2026-11-05,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Willem II,2026-11-06
-2026-11-05,Telstar,Gerald Alders,gerald-alders,blessure,,Fortuna Sittard,2026-11-07
-2026-11-05,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,Fortuna Sittard,2026-11-07
-2026-11-05,Willem II,Thijs Muller,thijs-muller,blessure,,PEC Zwolle,2026-11-06
-2026-11-05,Willem II,Justin Hoogma,justin-hoogma,blessure,,PEC Zwolle,2026-11-06
-2026-11-05,Willem II,Jaden Fernando Slory,jaden-fernando-slory,schorsing,2026-11-07,PEC Zwolle,2026-11-06
-2026-11-05,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Sparta Rotterdam,2026-11-07
-2026-11-05,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,PSV,2026-11-08
-2026-11-05,SC Cambuur,Wout Asselman,wout-asselman,blessure,,PSV,2026-11-08
-2026-11-05,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,PSV,2026-11-08
-2026-11-06,PSV,Sam Lammers,sam-lammers,blessure,,SC Cambuur,2026-11-08
-2026-11-06,PSV,Paul Wanner,paul-wanner,blessure,,SC Cambuur,2026-11-08
-2026-11-06,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,SC Cambuur,2026-11-08
-2026-11-06,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,SC Cambuur,2026-11-08
-2026-11-06,PSV,Sami Ouaissa,sami-ouaissa,blessure,,SC Cambuur,2026-11-08
-2026-11-06,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,SC Cambuur,2026-11-08
-2026-11-06,Feyenoord,Jakub Moder,jakub-moder,blessure,,sc Heerenveen,2026-11-08
-2026-11-06,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,sc Heerenveen,2026-11-08
-2026-11-06,Feyenoord,Jivayno Zinhagel,jivayno-zinhagel,blessure,,sc Heerenveen,2026-11-08
-2026-11-06,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,sc Heerenveen,2026-11-08
-2026-11-06,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,sc Heerenveen,2026-11-08
-2026-11-06,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,sc Heerenveen,2026-11-08
-2026-11-06,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,FC Twente,2026-11-08
-2026-11-06,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,FC Twente,2026-11-08
-2026-11-06,Ajax,Oliver Valaker Edvardsen,oliver-valaker-edvardsen,blessure,,FC Twente,2026-11-08
-2026-11-06,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,FC Twente,2026-11-08
-2026-11-06,Ajax,Anton Gaaei,anton-gaaei,blessure,,FC Twente,2026-11-08
-2026-11-06,AZ,Kees Smit,kees-smit,blessure,,FC Groningen,2026-11-08
-2026-11-06,AZ,Jeroen Zoet,jeroen-zoet,blessure,,FC Groningen,2026-11-08
-2026-11-06,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,FC Groningen,2026-11-08
-2026-11-06,AZ,Stije Resink,stije-resink,blessure,2027-01-01,FC Groningen,2026-11-08
-2026-11-06,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,FC Groningen,2026-11-08
-2026-11-06,FC Twente,Max Bruns,max-bruns,blessure,,Ajax,2026-11-08
-2026-11-06,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Ajax,2026-11-08
-2026-11-06,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Ajax,2026-11-08
-2026-11-06,FC Utrecht,Vasileios Barkas,vasilios-barkas,blessure,,NEC,2026-11-08
-2026-11-06,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,NEC,2026-11-08
-2026-11-06,NEC,Philippe Sandler,philippe-sandler,blessure,,FC Utrecht,2026-11-08
-2026-11-06,NEC,Dennis Geiger,dennis-geiger,blessure,,FC Utrecht,2026-11-08
-2026-11-06,NEC,Dušan Tadić,dusan-tadic,blessure,,FC Utrecht,2026-11-08
-2026-11-06,NEC,Bram Nuytinck,bram-nuytinck,blessure,,FC Utrecht,2026-11-08
-2026-11-06,NEC,Emre Mor,emre-mor,blessure,,FC Utrecht,2026-11-08
-2026-11-06,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,FC Utrecht,2026-11-08
-2026-11-06,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,FC Utrecht,2026-11-08
-2026-11-06,FC Groningen,David van der Werff,david-van-der-werff,blessure,,AZ,2026-11-08
-2026-11-06,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,AZ,2026-11-08
-2026-11-06,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,AZ,2026-11-08
-2026-11-06,FC Groningen,Ryan Metu,ryan-metu,blessure,,AZ,2026-11-08
-2026-11-06,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,AZ,2026-11-08
-2026-11-06,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,AZ,2026-11-08
-2026-11-06,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Telstar,2026-11-07
-2026-11-06,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Excelsior,2026-11-07
-2026-11-06,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Willem II,2026-11-06
-2026-11-06,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Willem II,2026-11-06
-2026-11-06,Telstar,Gerald Alders,gerald-alders,blessure,,Fortuna Sittard,2026-11-07
-2026-11-06,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,Fortuna Sittard,2026-11-07
-2026-11-06,Willem II,Thijs Muller,thijs-muller,blessure,,PEC Zwolle,2026-11-06
-2026-11-06,Willem II,Justin Hoogma,justin-hoogma,blessure,,PEC Zwolle,2026-11-06
-2026-11-06,Willem II,Jaden Fernando Slory,jaden-fernando-slory,schorsing,2026-11-07,PEC Zwolle,2026-11-06
-2026-11-06,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Sparta Rotterdam,2026-11-07
-2026-11-06,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,PSV,2026-11-08
-2026-11-06,SC Cambuur,Wout Asselman,wout-asselman,blessure,,PSV,2026-11-08
-2026-11-06,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,PSV,2026-11-08
-2026-11-10,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,NEC,2026-11-21
-2026-11-10,PSV,Paul Wanner,paul-wanner,blessure,,NEC,2026-11-21
-2026-11-10,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,NEC,2026-11-21
-2026-11-10,PSV,Ivan Perišić,ivan-perisic,blessure,,NEC,2026-11-21
-2026-11-10,PSV,Sami Ouaissa,sami-ouaissa,blessure,,NEC,2026-11-21
-2026-11-10,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,NEC,2026-11-21
-2026-11-10,Feyenoord,Jivayno Zinhagel,jivayno-zinhagel,blessure,,Excelsior,2026-11-21
-2026-11-10,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,Excelsior,2026-11-21
-2026-11-10,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Excelsior,2026-11-21
-2026-11-10,Feyenoord,Jakub Moder,jakub-moder,blessure,,Excelsior,2026-11-21
-2026-11-10,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Excelsior,2026-11-21
-2026-11-10,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Excelsior,2026-11-21
-2026-11-10,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,ADO Den Haag,2026-11-22
-2026-11-10,Ajax,Thilo Kehrer,thilo-kehrer,blessure,,ADO Den Haag,2026-11-22
-2026-11-10,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,ADO Den Haag,2026-11-22
-2026-11-10,Ajax,Anton Gaaei,anton-gaaei,blessure,,ADO Den Haag,2026-11-22
-2026-11-10,Ajax,Steven Berghuis,steven-berghuis,blessure,,ADO Den Haag,2026-11-22
-2026-11-10,Ajax,Julian Brandt,julian-brandt,blessure,,ADO Den Haag,2026-11-22
-2026-11-10,AZ,Lewis Schouten,lewis-schouten,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-10,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-10,AZ,Jeroen Zoet,jeroen-zoet,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-10,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Sparta Rotterdam,2026-11-22
-2026-11-10,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Sparta Rotterdam,2026-11-22
-2026-11-10,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-10,FC Twente,Max Bruns,max-bruns,blessure,,Willem II,2026-11-22
-2026-11-10,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Willem II,2026-11-22
-2026-11-10,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Willem II,2026-11-22
-2026-11-10,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,SC Cambuur,2026-11-21
-2026-11-10,NEC,Dennis Geiger,dennis-geiger,blessure,,PSV,2026-11-21
-2026-11-10,NEC,Perr Schuurs,p-schuurs,blessure,,PSV,2026-11-21
-2026-11-10,NEC,Bram Nuytinck,bram-nuytinck,blessure,,PSV,2026-11-21
-2026-11-10,NEC,Emre Mor,emre-mor,blessure,,PSV,2026-11-21
-2026-11-10,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,PSV,2026-11-21
-2026-11-10,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,PSV,2026-11-21
-2026-11-10,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,sc Heerenveen,2026-11-21
-2026-11-10,FC Groningen,Ryan Metu,ryan-metu,blessure,,sc Heerenveen,2026-11-21
-2026-11-10,FC Groningen,David van der Werff,david-van-der-werff,blessure,,sc Heerenveen,2026-11-21
-2026-11-10,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,sc Heerenveen,2026-11-21
-2026-11-10,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,sc Heerenveen,2026-11-21
-2026-11-10,Sparta Rotterdam,Michael Brouwer,michael-brouwer,blessure,,AZ,2026-11-22
-2026-11-10,Sparta Rotterdam,Julian Baas,julian-baas,blessure,,AZ,2026-11-22
-2026-11-10,Sparta Rotterdam,Nick Verschuren,nick-verschuren,blessure,,AZ,2026-11-22
-2026-11-10,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-10,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-10,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-10,Fortuna Sittard,Rodrigo Guth,rodrigo-guth,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-10,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-10,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Fortuna Sittard,2026-11-22
-2026-11-10,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Telstar,2026-11-21
-2026-11-10,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Telstar,2026-11-21
-2026-11-10,Excelsior,Nesto Groen,nesto-groen,schorsing,2026-11-29,Feyenoord,2026-11-21
-2026-11-10,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,PEC Zwolle,2026-11-21
-2026-11-10,Telstar,Gerald Alders,gerald-alders,blessure,,PEC Zwolle,2026-11-21
-2026-11-10,Willem II,Justin Hoogma,justin-hoogma,blessure,,FC Twente,2026-11-22
-2026-11-10,ADO Den Haag,Alejandro Pozo Pozo,alejandro-pozo-pozo,blessure,,Ajax,2026-11-22
-2026-11-10,ADO Den Haag,Yannick Fereira Eduardo,yannick-eduardo,blessure,,Ajax,2026-11-22
-2026-11-10,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Ajax,2026-11-22
-2026-11-10,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,FC Utrecht,2026-11-21
-2026-11-10,SC Cambuur,Wout Asselman,wout-asselman,blessure,,FC Utrecht,2026-11-21
-2026-11-10,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,FC Utrecht,2026-11-21
-2026-11-10,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,FC Utrecht,2026-11-21
-2026-11-14,PSV,Sami Ouaissa,sami-ouaissa,blessure,,NEC,2026-11-21
-2026-11-14,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,NEC,2026-11-21
-2026-11-14,PSV,Ivan Perišić,ivan-perisic,blessure,,NEC,2026-11-21
-2026-11-14,PSV,Paul Wanner,paul-wanner,blessure,,NEC,2026-11-21
-2026-11-14,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,NEC,2026-11-21
-2026-11-14,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,NEC,2026-11-21
-2026-11-14,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,Excelsior,2026-11-21
-2026-11-14,Feyenoord,Jivayno Zinhagel,jivayno-zinhagel,blessure,,Excelsior,2026-11-21
-2026-11-14,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Excelsior,2026-11-21
-2026-11-14,Feyenoord,Jakub Moder,jakub-moder,blessure,,Excelsior,2026-11-21
-2026-11-14,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Excelsior,2026-11-21
-2026-11-14,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Excelsior,2026-11-21
-2026-11-14,Ajax,Steven Berghuis,steven-berghuis,blessure,,ADO Den Haag,2026-11-22
-2026-11-14,Ajax,Thilo Kehrer,thilo-kehrer,blessure,,ADO Den Haag,2026-11-22
-2026-11-14,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,ADO Den Haag,2026-11-22
-2026-11-14,Ajax,Anton Gaaei,anton-gaaei,blessure,,ADO Den Haag,2026-11-22
-2026-11-14,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,ADO Den Haag,2026-11-22
-2026-11-14,Ajax,Julian Brandt,julian-brandt,blessure,,ADO Den Haag,2026-11-22
-2026-11-14,AZ,Lewis Schouten,lewis-schouten,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-14,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-14,AZ,Jeroen Zoet,jeroen-zoet,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-14,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Sparta Rotterdam,2026-11-22
-2026-11-14,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Sparta Rotterdam,2026-11-22
-2026-11-14,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-14,FC Twente,Max Bruns,max-bruns,blessure,,Willem II,2026-11-22
-2026-11-14,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Willem II,2026-11-22
-2026-11-14,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Willem II,2026-11-22
-2026-11-14,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,SC Cambuur,2026-11-21
-2026-11-14,NEC,Bram Nuytinck,bram-nuytinck,blessure,,PSV,2026-11-21
-2026-11-14,NEC,Perr Schuurs,p-schuurs,blessure,,PSV,2026-11-21
-2026-11-14,NEC,Dennis Geiger,dennis-geiger,blessure,,PSV,2026-11-21
-2026-11-14,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,PSV,2026-11-21
-2026-11-14,NEC,Emre Mor,emre-mor,blessure,,PSV,2026-11-21
-2026-11-14,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,PSV,2026-11-21
-2026-11-14,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,sc Heerenveen,2026-11-21
-2026-11-14,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,sc Heerenveen,2026-11-21
-2026-11-14,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,sc Heerenveen,2026-11-21
-2026-11-14,FC Groningen,Ryan Metu,ryan-metu,blessure,,sc Heerenveen,2026-11-21
-2026-11-14,FC Groningen,Etienne Vaessen,etienne-vaessen,schorsing,2026-11-22,sc Heerenveen,2026-11-21
-2026-11-14,FC Groningen,Hans Hateboer,hans-hateboer,schorsing,2026-11-22,sc Heerenveen,2026-11-21
-2026-11-14,FC Groningen,David van der Werff,david-van-der-werff,blessure,,sc Heerenveen,2026-11-21
-2026-11-14,Sparta Rotterdam,Nick Verschuren,nick-verschuren,blessure,,AZ,2026-11-22
-2026-11-14,Sparta Rotterdam,Julian Baas,julian-baas,blessure,,AZ,2026-11-22
-2026-11-14,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-14,Fortuna Sittard,Rodrigo Guth,rodrigo-guth,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-14,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-14,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-14,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-14,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Fortuna Sittard,2026-11-22
-2026-11-14,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Telstar,2026-11-21
-2026-11-14,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Telstar,2026-11-21
-2026-11-14,Excelsior,Nesto Groen,nesto-groen,schorsing,2026-11-29,Feyenoord,2026-11-21
-2026-11-14,Telstar,Gerald Alders,gerald-alders,blessure,,PEC Zwolle,2026-11-21
-2026-11-14,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,PEC Zwolle,2026-11-21
-2026-11-14,Willem II,Justin Hoogma,justin-hoogma,blessure,,FC Twente,2026-11-22
-2026-11-14,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Ajax,2026-11-22
-2026-11-14,ADO Den Haag,Alejandro Pozo Pozo,alejandro-pozo-pozo,blessure,,Ajax,2026-11-22
-2026-11-14,ADO Den Haag,Yannick Fereira Eduardo,yannick-eduardo,blessure,,Ajax,2026-11-22
-2026-11-14,SC Cambuur,Wout Asselman,wout-asselman,blessure,,FC Utrecht,2026-11-21
-2026-11-14,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,FC Utrecht,2026-11-21
-2026-11-14,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,FC Utrecht,2026-11-21
-2026-11-14,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,FC Utrecht,2026-11-21
-2026-11-16,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,NEC,2026-11-21
-2026-11-16,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,NEC,2026-11-21
-2026-11-16,PSV,Sami Ouaissa,sami-ouaissa,blessure,,NEC,2026-11-21
-2026-11-16,PSV,Paul Wanner,paul-wanner,blessure,,NEC,2026-11-21
-2026-11-16,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,NEC,2026-11-21
-2026-11-16,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Excelsior,2026-11-21
-2026-11-16,Feyenoord,Jakub Moder,jakub-moder,blessure,,Excelsior,2026-11-21
-2026-11-16,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Excelsior,2026-11-21
-2026-11-16,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Excelsior,2026-11-21
-2026-11-16,Ajax,Steven Berghuis,steven-berghuis,blessure,,ADO Den Haag,2026-11-22
-2026-11-16,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,ADO Den Haag,2026-11-22
-2026-11-16,Ajax,Julian Brandt,julian-brandt,blessure,,ADO Den Haag,2026-11-22
-2026-11-16,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,ADO Den Haag,2026-11-22
-2026-11-16,Ajax,Thilo Kehrer,thilo-kehrer,blessure,,ADO Den Haag,2026-11-22
-2026-11-16,Ajax,Anton Gaaei,anton-gaaei,blessure,,ADO Den Haag,2026-11-22
-2026-11-16,AZ,Kees Smit,kees-smit,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-16,AZ,Lewis Schouten,lewis-schouten,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-16,AZ,Rome-Jayden Owusu-Oduro,rome-jayden-owusu-oduro,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-16,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-16,AZ,Jeroen Zoet,jeroen-zoet,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-16,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Sparta Rotterdam,2026-11-22
-2026-11-16,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Sparta Rotterdam,2026-11-22
-2026-11-16,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-16,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Willem II,2026-11-22
-2026-11-16,FC Twente,Max Bruns,max-bruns,blessure,,Willem II,2026-11-22
-2026-11-16,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Willem II,2026-11-22
-2026-11-16,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,SC Cambuur,2026-11-21
-2026-11-16,NEC,Perr Schuurs,p-schuurs,blessure,,PSV,2026-11-21
-2026-11-16,NEC,Bram Nuytinck,bram-nuytinck,blessure,,PSV,2026-11-21
-2026-11-16,NEC,Emre Mor,emre-mor,blessure,,PSV,2026-11-21
-2026-11-16,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,PSV,2026-11-21
-2026-11-16,NEC,Dennis Geiger,dennis-geiger,blessure,,PSV,2026-11-21
-2026-11-16,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,PSV,2026-11-21
-2026-11-16,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,sc Heerenveen,2026-11-21
-2026-11-16,FC Groningen,Ryan Metu,ryan-metu,blessure,,sc Heerenveen,2026-11-21
-2026-11-16,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,sc Heerenveen,2026-11-21
-2026-11-16,FC Groningen,David van der Werff,david-van-der-werff,blessure,,sc Heerenveen,2026-11-21
-2026-11-16,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,sc Heerenveen,2026-11-21
-2026-11-16,FC Groningen,Etienne Vaessen,etienne-vaessen,schorsing,2026-11-22,sc Heerenveen,2026-11-21
-2026-11-16,FC Groningen,Hans Hateboer,hans-hateboer,schorsing,2026-11-22,sc Heerenveen,2026-11-21
-2026-11-16,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,,AZ,2026-11-22
-2026-11-16,Sparta Rotterdam,Nick Verschuren,nick-verschuren,blessure,,AZ,2026-11-22
-2026-11-16,Sparta Rotterdam,Julian Baas,julian-baas,blessure,,AZ,2026-11-22
-2026-11-16,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-16,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-16,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-16,Fortuna Sittard,Rodrigo Guth,rodrigo-guth,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-16,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-16,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Fortuna Sittard,2026-11-22
-2026-11-16,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Telstar,2026-11-21
-2026-11-16,Excelsior,Nesto Groen,nesto-groen,schorsing,2026-11-29,Feyenoord,2026-11-21
-2026-11-16,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,PEC Zwolle,2026-11-21
-2026-11-16,Telstar,Gerald Alders,gerald-alders,blessure,,PEC Zwolle,2026-11-21
-2026-11-16,Willem II,Justin Hoogma,justin-hoogma,blessure,,FC Twente,2026-11-22
-2026-11-16,ADO Den Haag,Yannick Fereira Eduardo,yannick-eduardo,blessure,,Ajax,2026-11-22
-2026-11-16,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Ajax,2026-11-22
-2026-11-16,ADO Den Haag,Alejandro Pozo Pozo,alejandro-pozo-pozo,blessure,,Ajax,2026-11-22
-2026-11-16,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,FC Utrecht,2026-11-21
-2026-11-16,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,FC Utrecht,2026-11-21
-2026-11-16,SC Cambuur,Wout Asselman,wout-asselman,blessure,,FC Utrecht,2026-11-21
-2026-11-19,PSV,Paul Wanner,paul-wanner,blessure,,NEC,2026-11-21
-2026-11-19,PSV,Sami Ouaissa,sami-ouaissa,blessure,,NEC,2026-11-21
-2026-11-19,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,NEC,2026-11-21
-2026-11-19,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,NEC,2026-11-21
-2026-11-19,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,NEC,2026-11-21
-2026-11-19,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Excelsior,2026-11-21
-2026-11-19,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,Excelsior,2026-11-21
-2026-11-19,Feyenoord,Jivayno Zinhagel,jivayno-zinhagel,blessure,,Excelsior,2026-11-21
-2026-11-19,Feyenoord,Jakub Moder,jakub-moder,blessure,,Excelsior,2026-11-21
-2026-11-19,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Excelsior,2026-11-21
-2026-11-19,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Excelsior,2026-11-21
-2026-11-19,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,ADO Den Haag,2026-11-22
-2026-11-19,Ajax,Thilo Kehrer,thilo-kehrer,blessure,,ADO Den Haag,2026-11-22
-2026-11-19,Ajax,Anton Gaaei,anton-gaaei,blessure,,ADO Den Haag,2026-11-22
-2026-11-19,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,ADO Den Haag,2026-11-22
-2026-11-19,Ajax,Julian Brandt,julian-brandt,blessure,,ADO Den Haag,2026-11-22
-2026-11-19,Ajax,Steven Berghuis,steven-berghuis,blessure,,ADO Den Haag,2026-11-22
-2026-11-19,AZ,Rome-Jayden Owusu-Oduro,rome-jayden-owusu-oduro,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-19,AZ,Lewis Schouten,lewis-schouten,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-19,AZ,Jeroen Zoet,jeroen-zoet,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-19,AZ,Kees Smit,kees-smit,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-19,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-19,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Sparta Rotterdam,2026-11-22
-2026-11-19,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Sparta Rotterdam,2026-11-22
-2026-11-19,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-19,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Willem II,2026-11-22
-2026-11-19,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Willem II,2026-11-22
-2026-11-19,FC Twente,Max Bruns,max-bruns,blessure,,Willem II,2026-11-22
-2026-11-19,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,SC Cambuur,2026-11-21
-2026-11-19,NEC,Bram Nuytinck,bram-nuytinck,blessure,,PSV,2026-11-21
-2026-11-19,NEC,Perr Schuurs,p-schuurs,blessure,,PSV,2026-11-21
-2026-11-19,NEC,Dennis Geiger,dennis-geiger,blessure,,PSV,2026-11-21
-2026-11-19,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,PSV,2026-11-21
-2026-11-19,NEC,Emre Mor,emre-mor,blessure,,PSV,2026-11-21
-2026-11-19,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,PSV,2026-11-21
-2026-11-19,FC Groningen,Hans Hateboer,hans-hateboer,schorsing,2026-11-22,sc Heerenveen,2026-11-21
-2026-11-19,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,sc Heerenveen,2026-11-21
-2026-11-19,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,sc Heerenveen,2026-11-21
-2026-11-19,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,sc Heerenveen,2026-11-21
-2026-11-19,FC Groningen,Ryan Metu,ryan-metu,blessure,,sc Heerenveen,2026-11-21
-2026-11-19,FC Groningen,Etienne Vaessen,etienne-vaessen,schorsing,2026-11-22,sc Heerenveen,2026-11-21
-2026-11-19,FC Groningen,David van der Werff,david-van-der-werff,blessure,,sc Heerenveen,2026-11-21
-2026-11-19,Sparta Rotterdam,Nick Verschuren,nick-verschuren,blessure,,AZ,2026-11-22
-2026-11-19,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,,AZ,2026-11-22
-2026-11-19,Sparta Rotterdam,Julian Baas,julian-baas,blessure,,AZ,2026-11-22
-2026-11-19,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-19,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-19,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-19,Fortuna Sittard,Rodrigo Guth,rodrigo-guth,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-19,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-19,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Fortuna Sittard,2026-11-22
-2026-11-19,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Telstar,2026-11-21
-2026-11-19,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Telstar,2026-11-21
-2026-11-19,Excelsior,Nesto Groen,nesto-groen,schorsing,2026-11-29,Feyenoord,2026-11-21
-2026-11-19,Telstar,Gerald Alders,gerald-alders,blessure,,PEC Zwolle,2026-11-21
-2026-11-19,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,PEC Zwolle,2026-11-21
-2026-11-19,Willem II,Justin Hoogma,justin-hoogma,blessure,,FC Twente,2026-11-22
-2026-11-19,ADO Den Haag,Alejandro Pozo Pozo,alejandro-pozo-pozo,blessure,,Ajax,2026-11-22
-2026-11-19,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Ajax,2026-11-22
-2026-11-19,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,FC Utrecht,2026-11-21
-2026-11-19,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,FC Utrecht,2026-11-21
-2026-11-19,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,FC Utrecht,2026-11-21
-2026-11-20,PSV,Sami Ouaissa,sami-ouaissa,blessure,,NEC,2026-11-21
-2026-11-20,PSV,Paul Wanner,paul-wanner,blessure,,NEC,2026-11-21
-2026-11-20,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,NEC,2026-11-21
-2026-11-20,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,NEC,2026-11-21
-2026-11-20,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,NEC,2026-11-21
-2026-11-20,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Excelsior,2026-11-21
-2026-11-20,Feyenoord,Jakub Moder,jakub-moder,blessure,,Excelsior,2026-11-21
-2026-11-20,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Excelsior,2026-11-21
-2026-11-20,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Excelsior,2026-11-21
-2026-11-20,Ajax,Julian Brandt,julian-brandt,blessure,,ADO Den Haag,2026-11-22
-2026-11-20,Ajax,Thilo Kehrer,thilo-kehrer,blessure,,ADO Den Haag,2026-11-22
-2026-11-20,Ajax,Anton Gaaei,anton-gaaei,blessure,,ADO Den Haag,2026-11-22
-2026-11-20,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,ADO Den Haag,2026-11-22
-2026-11-20,Ajax,Steven Berghuis,steven-berghuis,blessure,,ADO Den Haag,2026-11-22
-2026-11-20,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,ADO Den Haag,2026-11-22
-2026-11-20,AZ,Jeroen Zoet,jeroen-zoet,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-20,AZ,Lewis Schouten,lewis-schouten,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-20,AZ,Rome-Jayden Owusu-Oduro,rome-jayden-owusu-oduro,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-20,AZ,Kees Smit,kees-smit,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-20,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-20,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Sparta Rotterdam,2026-11-22
-2026-11-20,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Sparta Rotterdam,2026-11-22
-2026-11-20,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Sparta Rotterdam,2026-11-22
-2026-11-20,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Willem II,2026-11-22
-2026-11-20,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Willem II,2026-11-22
-2026-11-20,FC Twente,Max Bruns,max-bruns,blessure,,Willem II,2026-11-22
-2026-11-20,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,SC Cambuur,2026-11-21
-2026-11-20,NEC,Perr Schuurs,p-schuurs,blessure,,PSV,2026-11-21
-2026-11-20,NEC,Dennis Geiger,dennis-geiger,blessure,,PSV,2026-11-21
-2026-11-20,NEC,Bram Nuytinck,bram-nuytinck,blessure,,PSV,2026-11-21
-2026-11-20,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,PSV,2026-11-21
-2026-11-20,NEC,Emre Mor,emre-mor,blessure,,PSV,2026-11-21
-2026-11-20,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,PSV,2026-11-21
-2026-11-20,FC Groningen,Hans Hateboer,hans-hateboer,schorsing,2026-11-22,sc Heerenveen,2026-11-21
-2026-11-20,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,sc Heerenveen,2026-11-21
-2026-11-20,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,sc Heerenveen,2026-11-21
-2026-11-20,FC Groningen,David van der Werff,david-van-der-werff,blessure,,sc Heerenveen,2026-11-21
-2026-11-20,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,sc Heerenveen,2026-11-21
-2026-11-20,FC Groningen,Ryan Metu,ryan-metu,blessure,,sc Heerenveen,2026-11-21
-2026-11-20,FC Groningen,Etienne Vaessen,etienne-vaessen,schorsing,2026-11-22,sc Heerenveen,2026-11-21
-2026-11-20,Sparta Rotterdam,Nick Verschuren,nick-verschuren,blessure,,AZ,2026-11-22
-2026-11-20,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,2027-01-01,AZ,2026-11-22
-2026-11-20,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-20,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-20,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-20,Fortuna Sittard,Rodrigo Guth,rodrigo-guth,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-20,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Go Ahead Eagles,2026-11-22
-2026-11-20,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Fortuna Sittard,2026-11-22
-2026-11-20,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Telstar,2026-11-21
-2026-11-20,Excelsior,Nesto Groen,nesto-groen,schorsing,2026-11-29,Feyenoord,2026-11-21
-2026-11-20,Telstar,Gerald Alders,gerald-alders,blessure,,PEC Zwolle,2026-11-21
-2026-11-20,Telstar,Jelani Seedorf,jelani-seedorf,blessure,,PEC Zwolle,2026-11-21
-2026-11-20,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,PEC Zwolle,2026-11-21
-2026-11-20,Willem II,Justin Hoogma,justin-hoogma,blessure,,FC Twente,2026-11-22
-2026-11-20,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Ajax,2026-11-22
-2026-11-20,ADO Den Haag,Alejandro Pozo Pozo,alejandro-pozo-pozo,blessure,,Ajax,2026-11-22
-2026-11-20,ADO Den Haag,Kilian Basba Geeke Nikièma,kilian-basba-geeke-nikiema,blessure,,Ajax,2026-11-22
-2026-11-20,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,FC Utrecht,2026-11-21
-2026-11-20,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,FC Utrecht,2026-11-21
-2026-11-27,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,Go Ahead Eagles,2026-11-28
-2026-11-27,PSV,Sami Ouaissa,sami-ouaissa,blessure,,Go Ahead Eagles,2026-11-28
-2026-11-27,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,Go Ahead Eagles,2026-11-28
-2026-11-27,PSV,Mauro Jaqueson Júnior Ferreira dos Santos,mauro-jaqueson-junior-ferreira-dos-santos,blessure,2027-01-01,Go Ahead Eagles,2026-11-28
-2026-11-27,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,Go Ahead Eagles,2026-11-28
-2026-11-27,Feyenoord,Jakub Moder,jakub-moder,blessure,,Ajax,2026-11-29
-2026-11-27,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,Ajax,2026-11-29
-2026-11-27,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Ajax,2026-11-29
-2026-11-27,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Ajax,2026-11-29
-2026-11-27,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Ajax,2026-11-29
-2026-11-27,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,Feyenoord,2026-11-29
-2026-11-27,Ajax,Jorthy Mokio,jorthy-mokio,blessure,2027-03-22,Feyenoord,2026-11-29
-2026-11-27,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,Feyenoord,2026-11-29
-2026-11-27,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,Feyenoord,2026-11-29
-2026-11-27,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,PEC Zwolle,2026-11-29
-2026-11-27,AZ,Kees Smit,kees-smit,blessure,,PEC Zwolle,2026-11-29
-2026-11-27,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,PEC Zwolle,2026-11-29
-2026-11-27,AZ,Lewis Schouten,lewis-schouten,blessure,,PEC Zwolle,2026-11-29
-2026-11-27,AZ,Jeroen Zoet,jeroen-zoet,blessure,,PEC Zwolle,2026-11-29
-2026-11-27,AZ,Stije Resink,stije-resink,blessure,2027-01-01,PEC Zwolle,2026-11-29
-2026-11-27,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,PEC Zwolle,2026-11-29
-2026-11-27,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,NEC,2026-11-29
-2026-11-27,FC Twente,Krzysztof Kurowski,krzysztof-kurowski,blessure,,NEC,2026-11-29
-2026-11-27,FC Twente,Max Bruns,max-bruns,blessure,,NEC,2026-11-29
-2026-11-27,FC Twente,Thomas van den Belt,thomas-van-den-belt,blessure,,NEC,2026-11-29
-2026-11-27,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,NEC,2026-11-29
-2026-11-27,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,ADO Den Haag,2026-11-29
-2026-11-27,FC Utrecht,Ángel Alarcón Galiot,angel-alarcon-galiot,blessure,,ADO Den Haag,2026-11-29
-2026-11-27,NEC,Yassin Moslih,yassin-moslih,blessure,,FC Twente,2026-11-29
-2026-11-27,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,FC Twente,2026-11-29
-2026-11-27,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,FC Twente,2026-11-29
-2026-11-27,NEC,Philippe Sandler,philippe-sandler,blessure,,FC Twente,2026-11-29
-2026-11-27,NEC,Emre Mor,emre-mor,blessure,,FC Twente,2026-11-29
-2026-11-27,NEC,Bram Nuytinck,bram-nuytinck,blessure,,FC Twente,2026-11-29
-2026-11-27,NEC,Perr Schuurs,p-schuurs,blessure,,FC Twente,2026-11-29
-2026-11-27,sc Heerenveen,Hristiyan Petrov,hristiyan-petrov,blessure,,Fortuna Sittard,2026-11-29
-2026-11-27,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,Willem II,2026-11-27
-2026-11-27,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Willem II,2026-11-27
-2026-11-27,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Willem II,2026-11-27
-2026-11-27,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,2027-01-01,SC Cambuur,2026-11-28
-2026-11-27,Sparta Rotterdam,Michael Brouwer,michael-brouwer,blessure,,SC Cambuur,2026-11-28
-2026-11-27,Sparta Rotterdam,Nick Verschuren,nick-verschuren,blessure,,SC Cambuur,2026-11-28
-2026-11-27,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,sc Heerenveen,2026-11-29
-2026-11-27,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,sc Heerenveen,2026-11-29
-2026-11-27,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,sc Heerenveen,2026-11-29
-2026-11-27,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,sc Heerenveen,2026-11-29
-2026-11-27,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,sc Heerenveen,2026-11-29
-2026-11-27,Fortuna Sittard,Mattijs Branderhorst,mattijs-branderhorst,blessure,,sc Heerenveen,2026-11-29
-2026-11-27,Go Ahead Eagles,Evert Linthorst,evert-linthorst,blessure,,PSV,2026-11-28
-2026-11-27,Go Ahead Eagles,Dean Ruben James,dean-ruben-james,blessure,,PSV,2026-11-28
-2026-11-27,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,PSV,2026-11-28
-2026-11-27,Go Ahead Eagles,Richonell Margaret,richonell-margaret,blessure,,PSV,2026-11-28
-2026-11-27,PEC Zwolle,Gilles van der Wal,gilles-van-der-wal,blessure,,AZ,2026-11-29
-2026-11-27,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,AZ,2026-11-29
-2026-11-27,Excelsior,Nesto Groen,nesto-groen,schorsing,2026-11-29,Telstar,2026-11-28
-2026-11-27,Telstar,Jelani Seedorf,jelani-seedorf,blessure,,Excelsior,2026-11-28
-2026-11-27,Willem II,Justin Hoogma,justin-hoogma,blessure,,FC Groningen,2026-11-27
-2026-11-27,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,FC Utrecht,2026-11-29
-2026-11-27,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,Sparta Rotterdam,2026-11-28
-2026-11-27,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,Sparta Rotterdam,2026-11-28
-2026-11-27,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,Sparta Rotterdam,2026-11-28
-2026-11-27,SC Cambuur,Jorn Berkhout,jorn-berkhout,blessure,,Sparta Rotterdam,2026-11-28
-2026-11-27,SC Cambuur,Skye Vink,s-vink,blessure,,Sparta Rotterdam,2026-11-28
-2026-12-03,PSV,Sami Ouaissa,sami-ouaissa,blessure,,AZ,2026-12-05
-2026-12-03,PSV,Mauro Jaqueson Júnior Ferreira dos Santos,mauro-jaqueson-junior-ferreira-dos-santos,blessure,2027-01-01,AZ,2026-12-05
-2026-12-03,PSV,Ivan Perišić,ivan-perisic,blessure,,AZ,2026-12-05
-2026-12-03,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,AZ,2026-12-05
-2026-12-03,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,AZ,2026-12-05
-2026-12-03,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,AZ,2026-12-05
-2026-12-03,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Willem II,2026-12-05
-2026-12-03,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,Willem II,2026-12-05
-2026-12-03,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Willem II,2026-12-05
-2026-12-03,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Willem II,2026-12-05
-2026-12-03,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,FC Den Bosch,
-2026-12-03,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,FC Den Bosch,
-2026-12-03,Ajax,Marc-André ter Stegen,marc-ter-stegen,blessure,,FC Den Bosch,
-2026-12-03,Ajax,Jorthy Mokio,jorthy-mokio,blessure,2027-03-22,FC Den Bosch,
-2026-12-03,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,FC Den Bosch,
-2026-12-03,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,PSV,2026-12-05
-2026-12-03,AZ,Kees Smit,kees-smit,blessure,,PSV,2026-12-05
-2026-12-03,AZ,Jeroen Zoet,jeroen-zoet,blessure,,PSV,2026-12-05
-2026-12-03,AZ,Lewis Schouten,lewis-schouten,blessure,,PSV,2026-12-05
-2026-12-03,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,PSV,2026-12-05
-2026-12-03,AZ,Stije Resink,stije-resink,blessure,2027-01-01,PSV,2026-12-05
-2026-12-03,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,PSV,2026-12-05
-2026-12-03,FC Twente,Thomas van den Belt,thomas-van-den-belt,blessure,,Go Ahead Eagles,2026-12-06
-2026-12-03,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Go Ahead Eagles,2026-12-06
-2026-12-03,FC Twente,Krzysztof Kurowski,krzysztof-kurowski,blessure,,Go Ahead Eagles,2026-12-06
-2026-12-03,FC Twente,Max Bruns,max-bruns,blessure,,Go Ahead Eagles,2026-12-06
-2026-12-03,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Go Ahead Eagles,2026-12-06
-2026-12-03,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,FC Emmen,
-2026-12-03,FC Utrecht,Ángel Alarcón Galiot,angel-alarcon-galiot,blessure,,FC Emmen,
-2026-12-03,NEC,Perr Schuurs,p-schuurs,blessure,,Sparta Rotterdam,2026-12-05
-2026-12-03,NEC,Yassin Moslih,yassin-moslih,blessure,,Sparta Rotterdam,2026-12-05
-2026-12-03,NEC,Philippe Sandler,philippe-sandler,blessure,,Sparta Rotterdam,2026-12-05
-2026-12-03,NEC,Emre Mor,emre-mor,blessure,,Sparta Rotterdam,2026-12-05
-2026-12-03,NEC,Ayodele Thomas,ayodele-thomas,schorsing,,Sparta Rotterdam,2026-12-05
-2026-12-03,NEC,Bram Nuytinck,bram-nuytinck,blessure,,Sparta Rotterdam,2026-12-05
-2026-12-03,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,Sparta Rotterdam,2026-12-05
-2026-12-03,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,Sparta Rotterdam,2026-12-05
-2026-12-03,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,Telstar,2026-12-04
-2026-12-03,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Telstar,2026-12-04
-2026-12-03,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Telstar,2026-12-04
-2026-12-03,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,2027-01-01,NEC,2026-12-05
-2026-12-03,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,PEC Zwolle,2026-12-05
-2026-12-03,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,PEC Zwolle,2026-12-05
-2026-12-03,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,PEC Zwolle,2026-12-05
-2026-12-03,Fortuna Sittard,Mattijs Branderhorst,mattijs-branderhorst,blessure,,PEC Zwolle,2026-12-05
-2026-12-03,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,PEC Zwolle,2026-12-05
-2026-12-03,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,PEC Zwolle,2026-12-05
-2026-12-03,Go Ahead Eagles,Richonell Margaret,richonell-margaret,blessure,,FC Twente,2026-12-06
-2026-12-03,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,FC Twente,2026-12-06
-2026-12-03,Go Ahead Eagles,Dean Ruben James,dean-ruben-james,blessure,,FC Twente,2026-12-06
-2026-12-03,Go Ahead Eagles,Evert Linthorst,evert-linthorst,blessure,,FC Twente,2026-12-06
-2026-12-03,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Fortuna Sittard,2026-12-05
-2026-12-03,Telstar,Jelani Seedorf,jelani-seedorf,blessure,,FC Groningen,2026-12-04
-2026-12-03,Willem II,Justin Hoogma,justin-hoogma,blessure,,Feyenoord,2026-12-05
-2026-12-03,Willem II,Jari Schuurman,jari-schuurman,blessure,,Feyenoord,2026-12-05
-2026-12-03,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Excelsior,2026-12-06
-2026-12-03,SC Cambuur,Skye Vink,s-vink,blessure,,sc Heerenveen,2026-12-06
-2026-12-03,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,sc Heerenveen,2026-12-06
-2026-12-03,SC Cambuur,Jorn Berkhout,jorn-berkhout,blessure,,sc Heerenveen,2026-12-06
-2026-12-03,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,sc Heerenveen,2026-12-06
-2026-12-03,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,sc Heerenveen,2026-12-06
-2026-12-04,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,AZ,2026-12-05
-2026-12-04,PSV,Mauro Jaqueson Júnior Ferreira dos Santos,mauro-jaqueson-junior-ferreira-dos-santos,blessure,2027-01-01,AZ,2026-12-05
-2026-12-04,PSV,Ivan Perišić,ivan-perisic,blessure,,AZ,2026-12-05
-2026-12-04,PSV,Sami Ouaissa,sami-ouaissa,blessure,,AZ,2026-12-05
-2026-12-04,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,AZ,2026-12-05
-2026-12-04,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,AZ,2026-12-05
-2026-12-04,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Willem II,2026-12-05
-2026-12-04,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,Willem II,2026-12-05
-2026-12-04,Feyenoord,Jivayno Zinhagel,jivayno-zinhagel,blessure,,Willem II,2026-12-05
-2026-12-04,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Willem II,2026-12-05
-2026-12-04,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Willem II,2026-12-05
-2026-12-04,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,FC Utrecht,2026-12-06
-2026-12-04,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,FC Utrecht,2026-12-06
-2026-12-04,Ajax,Marc-André ter Stegen,marc-ter-stegen,blessure,,FC Utrecht,2026-12-06
-2026-12-04,Ajax,Jorthy Mokio,jorthy-mokio,blessure,2027-03-22,FC Utrecht,2026-12-06
-2026-12-04,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,FC Utrecht,2026-12-06
-2026-12-04,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,PSV,2026-12-05
-2026-12-04,AZ,Kees Smit,kees-smit,blessure,,PSV,2026-12-05
-2026-12-04,AZ,Jeroen Zoet,jeroen-zoet,blessure,,PSV,2026-12-05
-2026-12-04,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,PSV,2026-12-05
-2026-12-04,AZ,Lewis Schouten,lewis-schouten,blessure,,PSV,2026-12-05
-2026-12-04,AZ,Stije Resink,stije-resink,blessure,2027-01-01,PSV,2026-12-05
-2026-12-04,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,PSV,2026-12-05
-2026-12-04,FC Twente,Max Bruns,max-bruns,blessure,,Go Ahead Eagles,2026-12-06
-2026-12-04,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Go Ahead Eagles,2026-12-06
-2026-12-04,FC Twente,Thomas van den Belt,thomas-van-den-belt,blessure,,Go Ahead Eagles,2026-12-06
-2026-12-04,FC Twente,Krzysztof Kurowski,krzysztof-kurowski,blessure,,Go Ahead Eagles,2026-12-06
-2026-12-04,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Go Ahead Eagles,2026-12-06
-2026-12-04,FC Utrecht,Ángel Alarcón Galiot,angel-alarcon-galiot,blessure,,Ajax,2026-12-06
-2026-12-04,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,Ajax,2026-12-06
-2026-12-04,NEC,Bram Nuytinck,bram-nuytinck,blessure,,Sparta Rotterdam,2026-12-05
-2026-12-04,NEC,Perr Schuurs,p-schuurs,blessure,,Sparta Rotterdam,2026-12-05
-2026-12-04,NEC,Yassin Moslih,yassin-moslih,blessure,,Sparta Rotterdam,2026-12-05
-2026-12-04,NEC,Philippe Sandler,philippe-sandler,blessure,,Sparta Rotterdam,2026-12-05
-2026-12-04,NEC,Emre Mor,emre-mor,blessure,,Sparta Rotterdam,2026-12-05
-2026-12-04,NEC,Ayodele Thomas,ayodele-thomas,schorsing,,Sparta Rotterdam,2026-12-05
-2026-12-04,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,Sparta Rotterdam,2026-12-05
-2026-12-04,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,Sparta Rotterdam,2026-12-05
-2026-12-04,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Telstar,2026-12-04
-2026-12-04,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Telstar,2026-12-04
-2026-12-04,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,Telstar,2026-12-04
-2026-12-04,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,2027-01-01,NEC,2026-12-05
-2026-12-04,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,PEC Zwolle,2026-12-05
-2026-12-04,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,PEC Zwolle,2026-12-05
-2026-12-04,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,PEC Zwolle,2026-12-05
-2026-12-04,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,PEC Zwolle,2026-12-05
-2026-12-04,Fortuna Sittard,Mattijs Branderhorst,mattijs-branderhorst,blessure,,PEC Zwolle,2026-12-05
-2026-12-04,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,PEC Zwolle,2026-12-05
-2026-12-04,Go Ahead Eagles,Evert Linthorst,evert-linthorst,blessure,,FC Twente,2026-12-06
-2026-12-04,Go Ahead Eagles,Richonell Margaret,richonell-margaret,blessure,,FC Twente,2026-12-06
-2026-12-04,Go Ahead Eagles,Dean Ruben James,dean-ruben-james,blessure,,FC Twente,2026-12-06
-2026-12-04,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,FC Twente,2026-12-06
-2026-12-04,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Fortuna Sittard,2026-12-05
-2026-12-04,Telstar,Jelani Seedorf,jelani-seedorf,blessure,,FC Groningen,2026-12-04
-2026-12-04,Willem II,Justin Hoogma,justin-hoogma,blessure,,Feyenoord,2026-12-05
-2026-12-04,Willem II,Jari Schuurman,jari-schuurman,blessure,,Feyenoord,2026-12-05
-2026-12-04,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Excelsior,2026-12-06
-2026-12-04,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,sc Heerenveen,2026-12-06
-2026-12-04,SC Cambuur,Jorn Berkhout,jorn-berkhout,blessure,,sc Heerenveen,2026-12-06
-2026-12-04,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,sc Heerenveen,2026-12-06
-2026-12-04,SC Cambuur,Skye Vink,s-vink,blessure,,sc Heerenveen,2026-12-06
-2026-12-04,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,sc Heerenveen,2026-12-06
-2026-12-04,Ajax,Owen Wijndal,owen-wijndal,blessure,2027-07-01,FC Utrecht,2026-12-06
-2026-12-04,Fortuna Sittard,Nick de Groot,nick-de-groot,schorsing,2026-12-06,PEC Zwolle,2026-12-05
-2026-12-04,Willem II,Chidozie Obi-Martin,chidozie-obi-martin,schorsing,,Feyenoord,2026-12-05
-2026-12-07,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,Telstar,2026-12-13
-2026-12-07,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,Telstar,2026-12-13
-2026-12-07,PSV,Mauro Jaqueson Júnior Ferreira dos Santos,mauro-jaqueson-junior-ferreira-dos-santos,blessure,2027-01-01,Telstar,2026-12-13
-2026-12-07,PSV,Sami Ouaissa,sami-ouaissa,blessure,,Telstar,2026-12-13
-2026-12-07,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,Telstar,2026-12-13
-2026-12-07,Feyenoord,Jivayno Zinhagel,jivayno-zinhagel,blessure,,FC Groningen,2026-12-13
-2026-12-07,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,FC Groningen,2026-12-13
-2026-12-07,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,FC Groningen,2026-12-13
-2026-12-07,Feyenoord,Anis Hadj Moussa,anis-hadj-moussa,blessure,,FC Groningen,2026-12-13
-2026-12-07,Feyenoord,Gjivai Zechiël,gjivai-zechiel,blessure,,FC Groningen,2026-12-13
-2026-12-07,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,FC Groningen,2026-12-13
-2026-12-07,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,FC Groningen,2026-12-13
-2026-12-07,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,SC Cambuur,2026-12-13
-2026-12-07,Ajax,Owen Wijndal,owen-wijndal,blessure,2027-07-01,SC Cambuur,2026-12-13
-2026-12-07,Ajax,Marc-André ter Stegen,marc-ter-stegen,blessure,,SC Cambuur,2026-12-13
-2026-12-07,Ajax,Jorthy Mokio,jorthy-mokio,blessure,2027-03-22,SC Cambuur,2026-12-13
-2026-12-07,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,SC Cambuur,2026-12-13
-2026-12-07,AZ,Kees Smit,kees-smit,blessure,,NEC,2026-12-13
-2026-12-07,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,NEC,2026-12-13
-2026-12-07,AZ,Jeroen Zoet,jeroen-zoet,blessure,,NEC,2026-12-13
-2026-12-07,AZ,Lewis Schouten,lewis-schouten,blessure,,NEC,2026-12-13
-2026-12-07,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,NEC,2026-12-13
-2026-12-07,AZ,Stije Resink,stije-resink,blessure,2027-01-01,NEC,2026-12-13
-2026-12-07,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,NEC,2026-12-13
-2026-12-07,FC Twente,Max Bruns,max-bruns,blessure,,Feyenoord,2026-12-20
-2026-12-07,FC Twente,Krzysztof Kurowski,krzysztof-kurowski,blessure,,Feyenoord,2026-12-20
-2026-12-07,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Feyenoord,2026-12-20
-2026-12-07,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Feyenoord,2026-12-20
-2026-12-07,FC Twente,Thomas van den Belt,thomas-van-den-belt,blessure,,Feyenoord,2026-12-20
-2026-12-07,FC Twente,Ruud Nijstad,ruud-nijstad,blessure,2027-03-01,Feyenoord,2026-12-20
-2026-12-07,FC Utrecht,Ángel Alarcón Galiot,angel-alarcon-galiot,blessure,,Fortuna Sittard,2026-12-12
-2026-12-07,NEC,Ayodele Thomas,ayodele-thomas,schorsing,,AZ,2026-12-13
-2026-12-07,NEC,Yassin Moslih,yassin-moslih,blessure,,AZ,2026-12-13
-2026-12-07,NEC,Emre Mor,emre-mor,blessure,,AZ,2026-12-13
-2026-12-07,NEC,Perr Schuurs,p-schuurs,blessure,,AZ,2026-12-13
-2026-12-07,NEC,Bram Nuytinck,bram-nuytinck,blessure,,AZ,2026-12-13
-2026-12-07,NEC,Philippe Sandler,philippe-sandler,blessure,,AZ,2026-12-13
-2026-12-07,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,AZ,2026-12-13
-2026-12-07,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,AZ,2026-12-13
-2026-12-07,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Feyenoord,2026-12-13
-2026-12-07,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Feyenoord,2026-12-13
-2026-12-07,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,Feyenoord,2026-12-13
-2026-12-07,Sparta Rotterdam,Michael Brouwer,michael-brouwer,blessure,,Fortuna Sittard,2026-12-19
-2026-12-07,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,2027-01-01,Fortuna Sittard,2026-12-19
-2026-12-07,Fortuna Sittard,Philip Brittijn,philip-brittijn,blessure,,FC Utrecht,2026-12-12
-2026-12-07,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,FC Utrecht,2026-12-12
-2026-12-07,Fortuna Sittard,Mattijs Branderhorst,mattijs-branderhorst,blessure,,FC Utrecht,2026-12-12
-2026-12-07,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,FC Utrecht,2026-12-12
-2026-12-07,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,FC Utrecht,2026-12-12
-2026-12-07,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,FC Utrecht,2026-12-12
-2026-12-07,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,FC Utrecht,2026-12-12
-2026-12-07,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,sc Heerenveen,2026-12-12
-2026-12-07,Go Ahead Eagles,Richonell Margaret,richonell-margaret,blessure,,sc Heerenveen,2026-12-12
-2026-12-07,Go Ahead Eagles,Dean Ruben James,dean-ruben-james,blessure,,sc Heerenveen,2026-12-12
-2026-12-07,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Excelsior,2026-12-12
-2026-12-07,Telstar,Jelani Seedorf,jelani-seedorf,blessure,,PSV,2026-12-13
-2026-12-07,Willem II,Uriël van Aalst,uriel-van-aalst,blessure,,ADO Den Haag,2026-12-13
-2026-12-07,Willem II,Justin Hoogma,justin-hoogma,blessure,,ADO Den Haag,2026-12-13
-2026-12-07,Willem II,Finn Stam,finn-stam,blessure,,ADO Den Haag,2026-12-13
-2026-12-07,Willem II,Jari Schuurman,jari-schuurman,blessure,,ADO Den Haag,2026-12-13
-2026-12-07,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Willem II,2026-12-13
-2026-12-07,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,Ajax,2026-12-13
-2026-12-07,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,Ajax,2026-12-13
-2026-12-07,SC Cambuur,Skye Vink,s-vink,blessure,,Ajax,2026-12-13
-2026-12-07,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,Ajax,2026-12-13
-2026-12-07,SC Cambuur,Jorn Berkhout,jorn-berkhout,blessure,,Ajax,2026-12-13
-2026-12-11,PSV,Sami Ouaissa,sami-ouaissa,blessure,,Telstar,2026-12-13
-2026-12-11,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,Telstar,2026-12-13
-2026-12-11,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,Telstar,2026-12-13
-2026-12-11,PSV,Mauro Jaqueson Júnior Ferreira dos Santos,mauro-jaqueson-junior-ferreira-dos-santos,blessure,2027-01-01,Telstar,2026-12-13
-2026-12-11,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,Telstar,2026-12-13
-2026-12-11,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,FC Groningen,2026-12-13
-2026-12-11,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,FC Groningen,2026-12-13
-2026-12-11,Feyenoord,Anis Hadj Moussa,anis-hadj-moussa,blessure,,FC Groningen,2026-12-13
-2026-12-11,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,FC Groningen,2026-12-13
-2026-12-11,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,FC Groningen,2026-12-13
-2026-12-11,Ajax,Owen Wijndal,owen-wijndal,blessure,2027-07-01,SC Cambuur,2026-12-13
-2026-12-11,Ajax,Marc-André ter Stegen,marc-ter-stegen,blessure,,SC Cambuur,2026-12-13
-2026-12-11,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,SC Cambuur,2026-12-13
-2026-12-11,Ajax,Jorthy Mokio,jorthy-mokio,blessure,2027-03-22,SC Cambuur,2026-12-13
-2026-12-11,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,SC Cambuur,2026-12-13
-2026-12-11,AZ,Jeroen Zoet,jeroen-zoet,blessure,,NEC,2026-12-13
-2026-12-11,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,NEC,2026-12-13
-2026-12-11,AZ,Kees Smit,kees-smit,blessure,,NEC,2026-12-13
-2026-12-11,AZ,Lewis Schouten,lewis-schouten,blessure,,NEC,2026-12-13
-2026-12-11,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,NEC,2026-12-13
-2026-12-11,AZ,Stije Resink,stije-resink,blessure,2027-01-01,NEC,2026-12-13
-2026-12-11,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,NEC,2026-12-13
-2026-12-11,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Feyenoord,2026-12-20
-2026-12-11,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Feyenoord,2026-12-20
-2026-12-11,FC Twente,Bart van Rooij,bart-van-rooij,blessure,,Feyenoord,2026-12-20
-2026-12-11,FC Twente,Max Bruns,max-bruns,blessure,,Feyenoord,2026-12-20
-2026-12-11,FC Twente,Ruud Nijstad,ruud-nijstad,blessure,2027-03-01,Feyenoord,2026-12-20
-2026-12-11,FC Twente,Aske Adelgaard,aske-adelgaard,blessure,,Feyenoord,2026-12-20
-2026-12-11,FC Twente,Wout Weghorst,wout-weghorst,blessure,,Feyenoord,2026-12-20
-2026-12-11,FC Twente,Thomas van den Belt,thomas-van-den-belt,blessure,,Feyenoord,2026-12-20
-2026-12-11,FC Utrecht,Ángel Alarcón Galiot,angel-alarcon-galiot,blessure,,Fortuna Sittard,2026-12-12
-2026-12-11,NEC,Ayodele Thomas,ayodele-thomas,schorsing,,AZ,2026-12-13
-2026-12-11,NEC,Emre Mor,emre-mor,blessure,,AZ,2026-12-13
-2026-12-11,NEC,Yassin Moslih,yassin-moslih,blessure,,AZ,2026-12-13
-2026-12-11,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,AZ,2026-12-13
-2026-12-11,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,AZ,2026-12-13
-2026-12-11,NEC,Bram Nuytinck,bram-nuytinck,blessure,,AZ,2026-12-13
-2026-12-11,NEC,Perr Schuurs,p-schuurs,blessure,,AZ,2026-12-13
-2026-12-11,NEC,Philippe Sandler,philippe-sandler,blessure,,AZ,2026-12-13
-2026-12-11,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Feyenoord,2026-12-13
-2026-12-11,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Feyenoord,2026-12-13
-2026-12-11,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,Feyenoord,2026-12-13
-2026-12-11,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,2027-01-01,Fortuna Sittard,2026-12-19
-2026-12-11,Sparta Rotterdam,Michael Brouwer,michael-brouwer,blessure,,Fortuna Sittard,2026-12-19
-2026-12-11,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,FC Utrecht,2026-12-12
-2026-12-11,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,FC Utrecht,2026-12-12
-2026-12-11,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,FC Utrecht,2026-12-12
-2026-12-11,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,FC Utrecht,2026-12-12
-2026-12-11,Fortuna Sittard,Mattijs Branderhorst,mattijs-branderhorst,blessure,,FC Utrecht,2026-12-12
-2026-12-11,Fortuna Sittard,Philip Brittijn,philip-brittijn,blessure,,FC Utrecht,2026-12-12
-2026-12-11,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,FC Utrecht,2026-12-12
-2026-12-11,Go Ahead Eagles,Richonell Margaret,richonell-margaret,blessure,,sc Heerenveen,2026-12-12
-2026-12-11,Go Ahead Eagles,Dean Ruben James,dean-ruben-james,blessure,,sc Heerenveen,2026-12-12
-2026-12-11,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,sc Heerenveen,2026-12-12
-2026-12-11,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Excelsior,2026-12-12
-2026-12-11,Telstar,Jelani Seedorf,jelani-seedorf,blessure,,PSV,2026-12-13
-2026-12-11,Willem II,Uriël van Aalst,uriel-van-aalst,blessure,,ADO Den Haag,2026-12-13
-2026-12-11,Willem II,Finn Stam,finn-stam,blessure,,ADO Den Haag,2026-12-13
-2026-12-11,Willem II,Justin Hoogma,justin-hoogma,blessure,,ADO Den Haag,2026-12-13
-2026-12-11,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Willem II,2026-12-13
-2026-12-11,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,Ajax,2026-12-13
-2026-12-11,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,Ajax,2026-12-13
-2026-12-11,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,Ajax,2026-12-13
-2026-12-11,SC Cambuur,Jorn Berkhout,jorn-berkhout,blessure,,Ajax,2026-12-13
-2026-12-11,SC Cambuur,Skye Vink,s-vink,blessure,,Ajax,2026-12-13
+opgehaald,club,speler,speler_id,reden,verwacht_terug,tegenstander,datum,bron
+2026-10-19,PSV,Paul Wanner,paul-wanner,blessure,,Feyenoord,2026-10-25,
+2026-10-19,PSV,Ricardo Pepi,ricardo-pepi,blessure,,Feyenoord,2026-10-25,
+2026-10-19,PSV,Alassane Pléa,alassane-plea,schorsing,,Feyenoord,2026-10-25,
+2026-10-19,PSV,Sami Ouaissa,sami-ouaissa,blessure,,Feyenoord,2026-10-25,
+2026-10-19,PSV,Kiliann Sildillia,kiliann-sildillia,blessure,,Feyenoord,2026-10-25,
+2026-10-19,PSV,Jerdy Schouten,jerdy-schouten,blessure,,Feyenoord,2026-10-25,
+2026-10-19,PSV,Sam Lammers,sam-lammers,blessure,,Feyenoord,2026-10-25,
+2026-10-19,PSV,Adamo Nagalo,adamo-nagalo,schorsing,,Feyenoord,2026-10-25,
+2026-10-19,Feyenoord,Reiss Nelson,reiss-nelson,blessure,,PSV,2026-10-25,
+2026-10-19,Feyenoord,Jordan Bos,jordan-bos,blessure,,PSV,2026-10-25,
+2026-10-19,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,,PSV,2026-10-25,
+2026-10-19,Feyenoord,Gijs Smal,gijs-smal,blessure,,PSV,2026-10-25,
+2026-10-19,Feyenoord,Shaqueel van Persie,shaqueel-van-persie,blessure,,PSV,2026-10-25,
+2026-10-19,Ajax,Steven Berghuis,steven-berghuis,blessure,,Sparta Rotterdam,2026-10-25,
+2026-10-19,Ajax,Anton Gaaei,anton-gaaei,blessure,,Sparta Rotterdam,2026-10-25,
+2026-10-19,Ajax,Kasper Dolberg,kasper-dolberg,blessure,,Sparta Rotterdam,2026-10-25,
+2026-10-19,Ajax,Daley Blind,daley-blind,blessure,,Sparta Rotterdam,2026-10-25,
+2026-10-19,AZ,Kees Smit,kees-smit,blessure,,FC Twente,2026-10-25,
+2026-10-19,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,FC Twente,2026-10-25,
+2026-10-19,AZ,Hobie Verhulst,hobie-verhulst,schorsing,,FC Twente,2026-10-25,
+2026-10-19,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,AZ,2026-10-25,
+2026-10-19,FC Twente,Max Bruns,max-bruns,blessure,,AZ,2026-10-25,
+2026-10-19,FC Utrecht,Artem Stepanov,artem-stepanov,blessure,,PEC Zwolle,2026-10-24,
+2026-10-19,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,PEC Zwolle,2026-10-24,
+2026-10-19,NEC,Dusan Tadic,dusan-tadic,blessure,,FC Groningen,2026-10-25,
+2026-10-19,NEC,Philippe Sandler,philippe-sandler,blessure,,FC Groningen,2026-10-25,
+2026-10-19,NEC,Bram Nuytinck,bram-nuytinck,blessure,,FC Groningen,2026-10-25,
+2026-10-19,NEC,Emre Mor,emre-mor,blessure,,FC Groningen,2026-10-25,
+2026-10-19,NEC,Freek Entius,freek-entius,schorsing,,FC Groningen,2026-10-25,
+2026-10-19,sc Heerenveen,Dirk Proper,dirk-proper,blessure,,ADO Den Haag,2026-10-24,
+2026-10-19,FC Groningen,Tyrique Mercera,tyrique-mercera,blessure,,NEC,2026-10-25,
+2026-10-19,FC Groningen,Rijk Janse,rijk-janse,blessure,,NEC,2026-10-25,
+2026-10-19,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,NEC,2026-10-25,
+2026-10-19,FC Groningen,Malcolm Jeng,malcolm-jeng,blessure,,NEC,2026-10-25,
+2026-10-19,Sparta Rotterdam,Shunsuke Mito,shunsuke-mito,blessure,,Ajax,2026-10-25,
+2026-10-19,Fortuna Sittard,Jasper Dahlhaus,jasper-dahlhaus,blessure,,Excelsior,2026-10-25,
+2026-10-19,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,Excelsior,2026-10-25,
+2026-10-19,Go Ahead Eagles,Julius Dirksen,julius-dirksen,blessure,,Telstar,2026-10-23,
+2026-10-19,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Telstar,2026-10-23,
+2026-10-19,Willem II,Justin Hoogma,justin-hoogma,blessure,,SC Cambuur,2026-10-24,
+2026-10-19,Willem II,Kasper Boogaard,kasper-boogaard,blessure,,SC Cambuur,2026-10-24,
+2026-10-19,Willem II,Wouter van der Steen,wouter-van-der-steen,blessure,,SC Cambuur,2026-10-24,
+2026-10-19,Willem II,Thijs Muller,thijs-muller,blessure,,SC Cambuur,2026-10-24,
+2026-10-19,Willem II,Armin Culum,armin-culum,blessure,,SC Cambuur,2026-10-24,
+2026-10-19,ADO Den Haag,Cameron Peupion,cameron-peupion,blessure,,sc Heerenveen,2026-10-24,
+2026-10-19,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,sc Heerenveen,2026-10-24,
+2026-10-19,ADO Den Haag,Donát Bárány,donat-barany,blessure,,sc Heerenveen,2026-10-24,
+2026-10-19,ADO Den Haag,Sem Eekhout,sem-eekhout,schorsing,,sc Heerenveen,2026-10-24,
+2026-10-19,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,,Willem II,2026-10-24,
+2026-10-19,SC Cambuur,Wout Asselman,wout-asselman,blessure,,Willem II,2026-10-24,
+2026-10-23,PSV,Wessel Kuhn,wessel-kuhn,blessure,2027-03-01,Feyenoord,2026-10-25,
+2026-10-23,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,Feyenoord,2026-10-25,
+2026-10-23,PSV,Sam Lammers,sam-lammers,blessure,,Feyenoord,2026-10-25,
+2026-10-23,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,Feyenoord,2026-10-25,
+2026-10-23,PSV,Paul Wanner,paul-wanner,blessure,,Feyenoord,2026-10-25,
+2026-10-23,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,Feyenoord,2026-10-25,
+2026-10-23,PSV,Ricardo Daniel Pepi,ricardo-daniel-pepi,blessure,,Feyenoord,2026-10-25,
+2026-10-23,Feyenoord,Shaqueel van Persie,shaqueel-van-persie,blessure,,PSV,2026-10-25,
+2026-10-23,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,PSV,2026-10-25,
+2026-10-23,Feyenoord,Reiss Nelson,reiss-nelson,blessure,,PSV,2026-10-25,
+2026-10-23,Feyenoord,Gijs Smal,gijs-smal,blessure,,PSV,2026-10-25,
+2026-10-23,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,PSV,2026-10-25,
+2026-10-23,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,PSV,2026-10-25,
+2026-10-23,Ajax,Anton Gaaei,anton-gaaei,blessure,,Sparta Rotterdam,2026-10-25,
+2026-10-23,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,Sparta Rotterdam,2026-10-25,
+2026-10-23,Ajax,Steven Berghuis,steven-berghuis,blessure,,Sparta Rotterdam,2026-10-25,
+2026-10-23,Ajax,Oliver Valaker Edvardsen,oliver-valaker-edvardsen,blessure,,Sparta Rotterdam,2026-10-25,
+2026-10-23,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,Sparta Rotterdam,2026-10-25,
+2026-10-23,Ajax,Daley Blind,daley-blind,blessure,,Sparta Rotterdam,2026-10-25,
+2026-10-23,AZ,Kees Smit,kees-smit,blessure,,FC Twente,2026-10-25,
+2026-10-23,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,FC Twente,2026-10-25,
+2026-10-23,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,FC Twente,2026-10-25,
+2026-10-23,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,AZ,2026-10-25,
+2026-10-23,FC Twente,Max Bruns,max-bruns,blessure,,AZ,2026-10-25,
+2026-10-23,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,PEC Zwolle,2026-10-24,
+2026-10-23,FC Utrecht,Artem Stepanov,artem-stepanov,blessure,2026-11-02,PEC Zwolle,2026-10-24,
+2026-10-23,NEC,Bram Nuytinck,bram-nuytinck,blessure,,FC Groningen,2026-10-25,
+2026-10-23,NEC,Ayodele Thomas,ayodele-thomas,schorsing,,FC Groningen,2026-10-25,
+2026-10-23,NEC,Dušan Tadić,dusan-tadic,blessure,,FC Groningen,2026-10-25,
+2026-10-23,NEC,Emre Mor,emre-mor,blessure,,FC Groningen,2026-10-25,
+2026-10-23,NEC,Philippe Sandler,philippe-sandler,blessure,,FC Groningen,2026-10-25,
+2026-10-23,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,FC Groningen,2026-10-25,
+2026-10-23,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,FC Groningen,2026-10-25,
+2026-10-23,sc Heerenveen,Dirk Proper,dirk-proper,blessure,,ADO Den Haag,2026-10-24,
+2026-10-23,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,NEC,2026-10-25,
+2026-10-23,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,NEC,2026-10-25,
+2026-10-23,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,NEC,2026-10-25,
+2026-10-23,FC Groningen,Stije Resink,stije-resink,blessure,2027-01-01,NEC,2026-10-25,
+2026-10-23,FC Groningen,Tyrique Mercera,tyrique-mercera,blessure,,NEC,2026-10-25,
+2026-10-23,Sparta Rotterdam,Shunsuke Mito,shunsuke-mito,blessure,,Ajax,2026-10-25,
+2026-10-23,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Excelsior,2026-10-25,
+2026-10-23,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,Excelsior,2026-10-25,
+2026-10-23,Fortuna Sittard,Mohammed Amine Ihattaren,mohammed-amine-ihattaren,blessure,,Excelsior,2026-10-25,
+2026-10-23,Fortuna Sittard,Jasper Dahlhaus,jasper-dahlhaus,blessure,,Excelsior,2026-10-25,
+2026-10-23,Fortuna Sittard,Iván Márquez Álvarez,ivan-marquez-alvarez,blessure,,Excelsior,2026-10-25,
+2026-10-23,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Telstar,2026-10-23,
+2026-10-23,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,Go Ahead Eagles,2026-10-23,
+2026-10-23,Willem II,Armin Culum,armin-culum,blessure,,SC Cambuur,2026-10-24,
+2026-10-23,Willem II,Justin Hoogma,justin-hoogma,blessure,,SC Cambuur,2026-10-24,
+2026-10-23,Willem II,Thomas Didillon,thomas-didillon,blessure,,SC Cambuur,2026-10-24,
+2026-10-23,Willem II,Wouter van der Steen,wouter-van-der-steen,blessure,,SC Cambuur,2026-10-24,
+2026-10-23,Willem II,Thijs Muller,thijs-muller,blessure,,SC Cambuur,2026-10-24,
+2026-10-23,Willem II,Calvin Twigt,calvin-twigt,blessure,,SC Cambuur,2026-10-24,
+2026-10-23,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,sc Heerenveen,2026-10-24,
+2026-10-23,ADO Den Haag,Sem Eekhout,sem-eekhout,schorsing,2026-10-25,sc Heerenveen,2026-10-24,
+2026-10-23,ADO Den Haag,Donát Bárány,donat-barany,blessure,,sc Heerenveen,2026-10-24,
+2026-10-23,SC Cambuur,Wout Asselman,wout-asselman,blessure,,Willem II,2026-10-24,
+2026-10-23,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,Willem II,2026-10-24,
+2026-10-23,SC Cambuur,Devid Eugene Bouah,devid-eugene-bouah,schorsing,2026-10-25,Willem II,2026-10-24,
+2026-10-26,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,Willem II,2026-10-31,
+2026-10-26,PSV,Sam Lammers,sam-lammers,blessure,,Willem II,2026-10-31,
+2026-10-26,PSV,Paul Wanner,paul-wanner,blessure,,Willem II,2026-10-31,
+2026-10-26,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,Willem II,2026-10-31,
+2026-10-26,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,Willem II,2026-10-31,
+2026-10-26,PSV,Ricardo Daniel Pepi,ricardo-daniel-pepi,blessure,,Willem II,2026-10-31,
+2026-10-26,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Fortuna Sittard,2026-10-31,
+2026-10-26,Feyenoord,Shaqueel van Persie,shaqueel-van-persie,blessure,,Fortuna Sittard,2026-10-31,
+2026-10-26,Feyenoord,Gijs Smal,gijs-smal,blessure,,Fortuna Sittard,2026-10-31,
+2026-10-26,Feyenoord,Reiss Nelson,reiss-nelson,blessure,,Fortuna Sittard,2026-10-31,
+2026-10-26,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Fortuna Sittard,2026-10-31,
+2026-10-26,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Fortuna Sittard,2026-10-31,
+2026-10-26,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,AZ,2026-10-31,
+2026-10-26,Ajax,Steven Berghuis,steven-berghuis,blessure,,AZ,2026-10-31,
+2026-10-26,Ajax,Anton Gaaei,anton-gaaei,blessure,,AZ,2026-10-31,
+2026-10-26,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,AZ,2026-10-31,
+2026-10-26,Ajax,Oliver Valaker Edvardsen,oliver-valaker-edvardsen,blessure,,AZ,2026-10-31,
+2026-10-26,AZ,Kees Smit,kees-smit,blessure,,Ajax,2026-10-31,
+2026-10-26,AZ,Wouter Goes,wouter-goes,blessure,,Ajax,2026-10-31,
+2026-10-26,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Ajax,2026-10-31,
+2026-10-26,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Ajax,2026-10-31,
+2026-10-26,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Ajax,2026-10-31,
+2026-10-26,FC Twente,Max Bruns,max-bruns,blessure,,Excelsior,2026-11-01,
+2026-10-26,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Excelsior,2026-11-01,
+2026-10-26,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Excelsior,2026-11-01,
+2026-10-26,FC Utrecht,Vasileios Barkas,vasilios-barkas,blessure,,Telstar,2026-11-01,
+2026-10-26,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,Telstar,2026-11-01,
+2026-10-26,FC Utrecht,Marius Sivertsen Broholm,marius-sivertsen-broholm,blessure,,Telstar,2026-11-01,
+2026-10-26,FC Utrecht,Artem Stepanov,artem-stepanov,blessure,2026-11-01,Telstar,2026-11-01,
+2026-10-26,NEC,Dušan Tadić,dusan-tadic,blessure,,sc Heerenveen,2026-10-31,
+2026-10-26,NEC,Bram Nuytinck,bram-nuytinck,blessure,,sc Heerenveen,2026-10-31,
+2026-10-26,NEC,Emre Mor,emre-mor,blessure,,sc Heerenveen,2026-10-31,
+2026-10-26,NEC,Philippe Sandler,philippe-sandler,blessure,,sc Heerenveen,2026-10-31,
+2026-10-26,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,sc Heerenveen,2026-10-31,
+2026-10-26,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,sc Heerenveen,2026-10-31,
+2026-10-26,sc Heerenveen,Levi Smans,levi-smans,blessure,,NEC,2026-10-31,
+2026-10-26,sc Heerenveen,Dirk Proper,dirk-proper,blessure,,NEC,2026-10-31,
+2026-10-26,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Sparta Rotterdam,2026-11-01,
+2026-10-26,FC Groningen,Ryan Metu,ryan-metu,blessure,,Sparta Rotterdam,2026-11-01,
+2026-10-26,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Sparta Rotterdam,2026-11-01,
+2026-10-26,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,Sparta Rotterdam,2026-11-01,
+2026-10-26,FC Groningen,Tyrique Mercera,tyrique-mercera,blessure,,Sparta Rotterdam,2026-11-01,
+2026-10-26,Sparta Rotterdam,Shunsuke Mito,shunsuke-mito,blessure,,FC Groningen,2026-11-01,
+2026-10-26,Fortuna Sittard,Anthony Descotte,anthony-descotte,blessure,,Feyenoord,2026-10-31,
+2026-10-26,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,Feyenoord,2026-10-31,
+2026-10-26,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,SC Cambuur,2026-10-31,
+2026-10-26,PEC Zwolle,Filip Yavorov Krastev,filip-yavorov-krastev,blessure,2026-11-01,ADO Den Haag,2026-11-01,
+2026-10-26,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,ADO Den Haag,2026-11-01,
+2026-10-26,Willem II,Wouter van der Steen,wouter-van-der-steen,blessure,,PSV,2026-10-31,
+2026-10-26,Willem II,Thijs Muller,thijs-muller,blessure,,PSV,2026-10-31,
+2026-10-26,Willem II,Justin Hoogma,justin-hoogma,blessure,,PSV,2026-10-31,
+2026-10-26,ADO Den Haag,Donát Bárány,donat-barany,blessure,,PEC Zwolle,2026-11-01,
+2026-10-26,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,PEC Zwolle,2026-11-01,
+2026-10-26,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,Go Ahead Eagles,2026-10-31,
+2026-10-26,SC Cambuur,Wout Asselman,wout-asselman,blessure,,Go Ahead Eagles,2026-10-31,
+2026-10-26,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,Go Ahead Eagles,2026-10-31,
+2026-10-30,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,Willem II,2026-10-31,
+2026-10-30,PSV,Paul Wanner,paul-wanner,blessure,,Willem II,2026-10-31,
+2026-10-30,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,Willem II,2026-10-31,
+2026-10-30,PSV,Sam Lammers,sam-lammers,blessure,,Willem II,2026-10-31,
+2026-10-30,PSV,Sami Ouaissa,sami-ouaissa,blessure,,Willem II,2026-10-31,
+2026-10-30,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,Willem II,2026-10-31,
+2026-10-30,PSV,Ricardo Daniel Pepi,ricardo-daniel-pepi,blessure,,Willem II,2026-10-31,
+2026-10-30,Feyenoord,Shaqueel van Persie,shaqueel-van-persie,blessure,,Fortuna Sittard,2026-10-31,
+2026-10-30,Feyenoord,Reiss Nelson,reiss-nelson,blessure,,Fortuna Sittard,2026-10-31,
+2026-10-30,Feyenoord,Gijs Smal,gijs-smal,blessure,,Fortuna Sittard,2026-10-31,
+2026-10-30,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Fortuna Sittard,2026-10-31,
+2026-10-30,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Fortuna Sittard,2026-10-31,
+2026-10-30,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Fortuna Sittard,2026-10-31,
+2026-10-30,Ajax,Anton Gaaei,anton-gaaei,blessure,,AZ,2026-10-31,
+2026-10-30,Ajax,Oliver Valaker Edvardsen,oliver-valaker-edvardsen,blessure,,AZ,2026-10-31,
+2026-10-30,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,AZ,2026-10-31,
+2026-10-30,Ajax,Steven Berghuis,steven-berghuis,blessure,,AZ,2026-10-31,
+2026-10-30,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,AZ,2026-10-31,
+2026-10-30,AZ,Kees Smit,kees-smit,blessure,,Ajax,2026-10-31,
+2026-10-30,AZ,Wouter Goes,wouter-goes,blessure,,Ajax,2026-10-31,
+2026-10-30,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Ajax,2026-10-31,
+2026-10-30,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Ajax,2026-10-31,
+2026-10-30,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Ajax,2026-10-31,
+2026-10-30,FC Twente,Max Bruns,max-bruns,blessure,,Excelsior,2026-11-01,
+2026-10-30,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Excelsior,2026-11-01,
+2026-10-30,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Excelsior,2026-11-01,
+2026-10-30,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,Telstar,2026-11-01,
+2026-10-30,FC Utrecht,Vasileios Barkas,vasilios-barkas,blessure,,Telstar,2026-11-01,
+2026-10-30,FC Utrecht,Marius Sivertsen Broholm,marius-sivertsen-broholm,blessure,,Telstar,2026-11-01,
+2026-10-30,FC Utrecht,Artem Stepanov,artem-stepanov,blessure,2026-11-01,Telstar,2026-11-01,
+2026-10-30,NEC,Bram Nuytinck,bram-nuytinck,blessure,,sc Heerenveen,2026-10-31,
+2026-10-30,NEC,Emre Mor,emre-mor,blessure,,sc Heerenveen,2026-10-31,
+2026-10-30,NEC,Dušan Tadić,dusan-tadic,blessure,,sc Heerenveen,2026-10-31,
+2026-10-30,NEC,Philippe Sandler,philippe-sandler,blessure,,sc Heerenveen,2026-10-31,
+2026-10-30,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,sc Heerenveen,2026-10-31,
+2026-10-30,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,sc Heerenveen,2026-10-31,
+2026-10-30,sc Heerenveen,Levi Smans,levi-smans,blessure,,NEC,2026-10-31,
+2026-10-30,sc Heerenveen,Dirk Proper,dirk-proper,blessure,,NEC,2026-10-31,
+2026-10-30,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,Sparta Rotterdam,2026-11-01,
+2026-10-30,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Sparta Rotterdam,2026-11-01,
+2026-10-30,FC Groningen,Ryan Metu,ryan-metu,blessure,,Sparta Rotterdam,2026-11-01,
+2026-10-30,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Sparta Rotterdam,2026-11-01,
+2026-10-30,FC Groningen,Tyrique Mercera,tyrique-mercera,blessure,,Sparta Rotterdam,2026-11-01,
+2026-10-30,Sparta Rotterdam,Shunsuke Mito,shunsuke-mito,blessure,,FC Groningen,2026-11-01,
+2026-10-30,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Feyenoord,2026-10-31,
+2026-10-30,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,SC Cambuur,2026-10-31,
+2026-10-30,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,ADO Den Haag,2026-11-01,
+2026-10-30,PEC Zwolle,Filip Yavorov Krastev,filip-yavorov-krastev,blessure,2026-11-01,ADO Den Haag,2026-11-01,
+2026-10-30,Telstar,Gerald Alders,gerald-alders,blessure,,FC Utrecht,2026-11-01,
+2026-10-30,Willem II,Thijs Muller,thijs-muller,blessure,,PSV,2026-10-31,
+2026-10-30,Willem II,Justin Hoogma,justin-hoogma,blessure,,PSV,2026-10-31,
+2026-10-30,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,PEC Zwolle,2026-11-01,
+2026-10-30,ADO Den Haag,Donát Bárány,donat-barany,blessure,,PEC Zwolle,2026-11-01,
+2026-10-30,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,Go Ahead Eagles,2026-10-31,
+2026-10-30,SC Cambuur,Wout Asselman,wout-asselman,blessure,,Go Ahead Eagles,2026-10-31,
+2026-10-30,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,Go Ahead Eagles,2026-10-31,
+2026-11-02,PSV,Sam Lammers,sam-lammers,blessure,,SC Cambuur,2026-11-08,
+2026-11-02,PSV,Sami Ouaissa,sami-ouaissa,blessure,,SC Cambuur,2026-11-08,
+2026-11-02,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,SC Cambuur,2026-11-08,
+2026-11-02,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,SC Cambuur,2026-11-08,
+2026-11-02,PSV,Paul Wanner,paul-wanner,blessure,,SC Cambuur,2026-11-08,
+2026-11-02,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,SC Cambuur,2026-11-08,
+2026-11-02,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,sc Heerenveen,2026-11-08,
+2026-11-02,Feyenoord,Jakub Moder,jakub-moder,blessure,,sc Heerenveen,2026-11-08,
+2026-11-02,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,sc Heerenveen,2026-11-08,
+2026-11-02,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,sc Heerenveen,2026-11-08,
+2026-11-02,Ajax,Anton Gaaei,anton-gaaei,blessure,,FC Twente,2026-11-08,
+2026-11-02,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,FC Twente,2026-11-08,
+2026-11-02,Ajax,Oliver Valaker Edvardsen,oliver-valaker-edvardsen,blessure,,FC Twente,2026-11-08,
+2026-11-02,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,FC Twente,2026-11-08,
+2026-11-02,AZ,Jeroen Zoet,jeroen-zoet,blessure,,FC Groningen,2026-11-08,
+2026-11-02,AZ,Kees Smit,kees-smit,blessure,,FC Groningen,2026-11-08,
+2026-11-02,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,FC Groningen,2026-11-08,
+2026-11-02,AZ,Stije Resink,stije-resink,blessure,2027-01-01,FC Groningen,2026-11-08,
+2026-11-02,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,FC Groningen,2026-11-08,
+2026-11-02,FC Twente,Max Bruns,max-bruns,blessure,,Ajax,2026-11-08,
+2026-11-02,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Ajax,2026-11-08,
+2026-11-02,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Ajax,2026-11-08,
+2026-11-02,FC Utrecht,Vasileios Barkas,vasilios-barkas,blessure,,NEC,2026-11-08,
+2026-11-02,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,NEC,2026-11-08,
+2026-11-02,FC Utrecht,Marius Sivertsen Broholm,marius-sivertsen-broholm,blessure,,NEC,2026-11-08,
+2026-11-02,NEC,Emre Mor,emre-mor,blessure,,FC Utrecht,2026-11-08,
+2026-11-02,NEC,Dušan Tadić,dusan-tadic,blessure,,FC Utrecht,2026-11-08,
+2026-11-02,NEC,Bram Nuytinck,bram-nuytinck,blessure,,FC Utrecht,2026-11-08,
+2026-11-02,NEC,Philippe Sandler,philippe-sandler,blessure,,FC Utrecht,2026-11-08,
+2026-11-02,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,FC Utrecht,2026-11-08,
+2026-11-02,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,FC Utrecht,2026-11-08,
+2026-11-02,FC Groningen,Ryan Metu,ryan-metu,blessure,,AZ,2026-11-08,
+2026-11-02,FC Groningen,David van der Werff,david-van-der-werff,blessure,,AZ,2026-11-08,
+2026-11-02,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,AZ,2026-11-08,
+2026-11-02,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,AZ,2026-11-08,
+2026-11-02,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,AZ,2026-11-08,
+2026-11-02,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,AZ,2026-11-08,
+2026-11-02,FC Groningen,Tyrique Mercera,tyrique-mercera,blessure,,AZ,2026-11-08,
+2026-11-02,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Telstar,2026-11-07,
+2026-11-02,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Excelsior,2026-11-07,
+2026-11-02,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Willem II,2026-11-06,
+2026-11-02,Telstar,Gerald Alders,gerald-alders,blessure,,Fortuna Sittard,2026-11-07,
+2026-11-02,Willem II,Justin Hoogma,justin-hoogma,blessure,,PEC Zwolle,2026-11-06,
+2026-11-02,Willem II,Thijs Muller,thijs-muller,blessure,,PEC Zwolle,2026-11-06,
+2026-11-02,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Sparta Rotterdam,2026-11-07,
+2026-11-02,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,PSV,2026-11-08,
+2026-11-02,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,PSV,2026-11-08,
+2026-11-02,SC Cambuur,Wout Asselman,wout-asselman,blessure,,PSV,2026-11-08,
+2026-11-05,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,SC Cambuur,2026-11-08,
+2026-11-05,PSV,Sam Lammers,sam-lammers,blessure,,SC Cambuur,2026-11-08,
+2026-11-05,PSV,Paul Wanner,paul-wanner,blessure,,SC Cambuur,2026-11-08,
+2026-11-05,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,SC Cambuur,2026-11-08,
+2026-11-05,PSV,Sami Ouaissa,sami-ouaissa,blessure,,SC Cambuur,2026-11-08,
+2026-11-05,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,SC Cambuur,2026-11-08,
+2026-11-05,Feyenoord,Jakub Moder,jakub-moder,blessure,,sc Heerenveen,2026-11-08,
+2026-11-05,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,sc Heerenveen,2026-11-08,
+2026-11-05,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,sc Heerenveen,2026-11-08,
+2026-11-05,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,sc Heerenveen,2026-11-08,
+2026-11-05,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,sc Heerenveen,2026-11-08,
+2026-11-05,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,FC Twente,2026-11-08,
+2026-11-05,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,FC Twente,2026-11-08,
+2026-11-05,Ajax,Oliver Valaker Edvardsen,oliver-valaker-edvardsen,blessure,,FC Twente,2026-11-08,
+2026-11-05,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,FC Twente,2026-11-08,
+2026-11-05,Ajax,Anton Gaaei,anton-gaaei,blessure,,FC Twente,2026-11-08,
+2026-11-05,AZ,Kees Smit,kees-smit,blessure,,FC Groningen,2026-11-08,
+2026-11-05,AZ,Jeroen Zoet,jeroen-zoet,blessure,,FC Groningen,2026-11-08,
+2026-11-05,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,FC Groningen,2026-11-08,
+2026-11-05,AZ,Stije Resink,stije-resink,blessure,2027-01-01,FC Groningen,2026-11-08,
+2026-11-05,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,FC Groningen,2026-11-08,
+2026-11-05,FC Twente,Max Bruns,max-bruns,blessure,,Ajax,2026-11-08,
+2026-11-05,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Ajax,2026-11-08,
+2026-11-05,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Ajax,2026-11-08,
+2026-11-05,FC Utrecht,Vasileios Barkas,vasilios-barkas,blessure,,NEC,2026-11-08,
+2026-11-05,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,NEC,2026-11-08,
+2026-11-05,NEC,Philippe Sandler,philippe-sandler,blessure,,FC Utrecht,2026-11-08,
+2026-11-05,NEC,Dušan Tadić,dusan-tadic,blessure,,FC Utrecht,2026-11-08,
+2026-11-05,NEC,Dennis Geiger,dennis-geiger,blessure,,FC Utrecht,2026-11-08,
+2026-11-05,NEC,Bram Nuytinck,bram-nuytinck,blessure,,FC Utrecht,2026-11-08,
+2026-11-05,NEC,Emre Mor,emre-mor,blessure,,FC Utrecht,2026-11-08,
+2026-11-05,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,FC Utrecht,2026-11-08,
+2026-11-05,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,FC Utrecht,2026-11-08,
+2026-11-05,FC Groningen,David van der Werff,david-van-der-werff,blessure,,AZ,2026-11-08,
+2026-11-05,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,AZ,2026-11-08,
+2026-11-05,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,AZ,2026-11-08,
+2026-11-05,FC Groningen,Ryan Metu,ryan-metu,blessure,,AZ,2026-11-08,
+2026-11-05,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,AZ,2026-11-08,
+2026-11-05,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,AZ,2026-11-08,
+2026-11-05,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Telstar,2026-11-07,
+2026-11-05,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Excelsior,2026-11-07,
+2026-11-05,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Willem II,2026-11-06,
+2026-11-05,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Willem II,2026-11-06,
+2026-11-05,Telstar,Gerald Alders,gerald-alders,blessure,,Fortuna Sittard,2026-11-07,
+2026-11-05,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,Fortuna Sittard,2026-11-07,
+2026-11-05,Willem II,Thijs Muller,thijs-muller,blessure,,PEC Zwolle,2026-11-06,
+2026-11-05,Willem II,Justin Hoogma,justin-hoogma,blessure,,PEC Zwolle,2026-11-06,
+2026-11-05,Willem II,Jaden Fernando Slory,jaden-fernando-slory,schorsing,2026-11-07,PEC Zwolle,2026-11-06,
+2026-11-05,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Sparta Rotterdam,2026-11-07,
+2026-11-05,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,PSV,2026-11-08,
+2026-11-05,SC Cambuur,Wout Asselman,wout-asselman,blessure,,PSV,2026-11-08,
+2026-11-05,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,PSV,2026-11-08,
+2026-11-06,PSV,Sam Lammers,sam-lammers,blessure,,SC Cambuur,2026-11-08,
+2026-11-06,PSV,Paul Wanner,paul-wanner,blessure,,SC Cambuur,2026-11-08,
+2026-11-06,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,SC Cambuur,2026-11-08,
+2026-11-06,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,SC Cambuur,2026-11-08,
+2026-11-06,PSV,Sami Ouaissa,sami-ouaissa,blessure,,SC Cambuur,2026-11-08,
+2026-11-06,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,SC Cambuur,2026-11-08,
+2026-11-06,Feyenoord,Jakub Moder,jakub-moder,blessure,,sc Heerenveen,2026-11-08,
+2026-11-06,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,sc Heerenveen,2026-11-08,
+2026-11-06,Feyenoord,Jivayno Zinhagel,jivayno-zinhagel,blessure,,sc Heerenveen,2026-11-08,
+2026-11-06,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,sc Heerenveen,2026-11-08,
+2026-11-06,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,sc Heerenveen,2026-11-08,
+2026-11-06,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,sc Heerenveen,2026-11-08,
+2026-11-06,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,FC Twente,2026-11-08,
+2026-11-06,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,FC Twente,2026-11-08,
+2026-11-06,Ajax,Oliver Valaker Edvardsen,oliver-valaker-edvardsen,blessure,,FC Twente,2026-11-08,
+2026-11-06,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,FC Twente,2026-11-08,
+2026-11-06,Ajax,Anton Gaaei,anton-gaaei,blessure,,FC Twente,2026-11-08,
+2026-11-06,AZ,Kees Smit,kees-smit,blessure,,FC Groningen,2026-11-08,
+2026-11-06,AZ,Jeroen Zoet,jeroen-zoet,blessure,,FC Groningen,2026-11-08,
+2026-11-06,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,FC Groningen,2026-11-08,
+2026-11-06,AZ,Stije Resink,stije-resink,blessure,2027-01-01,FC Groningen,2026-11-08,
+2026-11-06,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,FC Groningen,2026-11-08,
+2026-11-06,FC Twente,Max Bruns,max-bruns,blessure,,Ajax,2026-11-08,
+2026-11-06,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Ajax,2026-11-08,
+2026-11-06,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Ajax,2026-11-08,
+2026-11-06,FC Utrecht,Vasileios Barkas,vasilios-barkas,blessure,,NEC,2026-11-08,
+2026-11-06,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,NEC,2026-11-08,
+2026-11-06,NEC,Philippe Sandler,philippe-sandler,blessure,,FC Utrecht,2026-11-08,
+2026-11-06,NEC,Dennis Geiger,dennis-geiger,blessure,,FC Utrecht,2026-11-08,
+2026-11-06,NEC,Dušan Tadić,dusan-tadic,blessure,,FC Utrecht,2026-11-08,
+2026-11-06,NEC,Bram Nuytinck,bram-nuytinck,blessure,,FC Utrecht,2026-11-08,
+2026-11-06,NEC,Emre Mor,emre-mor,blessure,,FC Utrecht,2026-11-08,
+2026-11-06,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,FC Utrecht,2026-11-08,
+2026-11-06,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,FC Utrecht,2026-11-08,
+2026-11-06,FC Groningen,David van der Werff,david-van-der-werff,blessure,,AZ,2026-11-08,
+2026-11-06,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,AZ,2026-11-08,
+2026-11-06,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,AZ,2026-11-08,
+2026-11-06,FC Groningen,Ryan Metu,ryan-metu,blessure,,AZ,2026-11-08,
+2026-11-06,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,AZ,2026-11-08,
+2026-11-06,FC Groningen,Elvis van der Laan,elvis-van-der-laan,blessure,,AZ,2026-11-08,
+2026-11-06,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Telstar,2026-11-07,
+2026-11-06,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Excelsior,2026-11-07,
+2026-11-06,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Willem II,2026-11-06,
+2026-11-06,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Willem II,2026-11-06,
+2026-11-06,Telstar,Gerald Alders,gerald-alders,blessure,,Fortuna Sittard,2026-11-07,
+2026-11-06,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,Fortuna Sittard,2026-11-07,
+2026-11-06,Willem II,Thijs Muller,thijs-muller,blessure,,PEC Zwolle,2026-11-06,
+2026-11-06,Willem II,Justin Hoogma,justin-hoogma,blessure,,PEC Zwolle,2026-11-06,
+2026-11-06,Willem II,Jaden Fernando Slory,jaden-fernando-slory,schorsing,2026-11-07,PEC Zwolle,2026-11-06,
+2026-11-06,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Sparta Rotterdam,2026-11-07,
+2026-11-06,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,PSV,2026-11-08,
+2026-11-06,SC Cambuur,Wout Asselman,wout-asselman,blessure,,PSV,2026-11-08,
+2026-11-06,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,PSV,2026-11-08,
+2026-11-10,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,NEC,2026-11-21,
+2026-11-10,PSV,Paul Wanner,paul-wanner,blessure,,NEC,2026-11-21,
+2026-11-10,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,NEC,2026-11-21,
+2026-11-10,PSV,Ivan Perišić,ivan-perisic,blessure,,NEC,2026-11-21,
+2026-11-10,PSV,Sami Ouaissa,sami-ouaissa,blessure,,NEC,2026-11-21,
+2026-11-10,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,NEC,2026-11-21,
+2026-11-10,Feyenoord,Jivayno Zinhagel,jivayno-zinhagel,blessure,,Excelsior,2026-11-21,
+2026-11-10,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,Excelsior,2026-11-21,
+2026-11-10,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Excelsior,2026-11-21,
+2026-11-10,Feyenoord,Jakub Moder,jakub-moder,blessure,,Excelsior,2026-11-21,
+2026-11-10,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Excelsior,2026-11-21,
+2026-11-10,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Excelsior,2026-11-21,
+2026-11-10,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,ADO Den Haag,2026-11-22,
+2026-11-10,Ajax,Thilo Kehrer,thilo-kehrer,blessure,,ADO Den Haag,2026-11-22,
+2026-11-10,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,ADO Den Haag,2026-11-22,
+2026-11-10,Ajax,Anton Gaaei,anton-gaaei,blessure,,ADO Den Haag,2026-11-22,
+2026-11-10,Ajax,Steven Berghuis,steven-berghuis,blessure,,ADO Den Haag,2026-11-22,
+2026-11-10,Ajax,Julian Brandt,julian-brandt,blessure,,ADO Den Haag,2026-11-22,
+2026-11-10,AZ,Lewis Schouten,lewis-schouten,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-10,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-10,AZ,Jeroen Zoet,jeroen-zoet,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-10,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Sparta Rotterdam,2026-11-22,
+2026-11-10,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Sparta Rotterdam,2026-11-22,
+2026-11-10,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-10,FC Twente,Max Bruns,max-bruns,blessure,,Willem II,2026-11-22,
+2026-11-10,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Willem II,2026-11-22,
+2026-11-10,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Willem II,2026-11-22,
+2026-11-10,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,SC Cambuur,2026-11-21,
+2026-11-10,NEC,Dennis Geiger,dennis-geiger,blessure,,PSV,2026-11-21,
+2026-11-10,NEC,Perr Schuurs,p-schuurs,blessure,,PSV,2026-11-21,
+2026-11-10,NEC,Bram Nuytinck,bram-nuytinck,blessure,,PSV,2026-11-21,
+2026-11-10,NEC,Emre Mor,emre-mor,blessure,,PSV,2026-11-21,
+2026-11-10,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,PSV,2026-11-21,
+2026-11-10,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,PSV,2026-11-21,
+2026-11-10,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,sc Heerenveen,2026-11-21,
+2026-11-10,FC Groningen,Ryan Metu,ryan-metu,blessure,,sc Heerenveen,2026-11-21,
+2026-11-10,FC Groningen,David van der Werff,david-van-der-werff,blessure,,sc Heerenveen,2026-11-21,
+2026-11-10,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,sc Heerenveen,2026-11-21,
+2026-11-10,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,sc Heerenveen,2026-11-21,
+2026-11-10,Sparta Rotterdam,Michael Brouwer,michael-brouwer,blessure,,AZ,2026-11-22,
+2026-11-10,Sparta Rotterdam,Julian Baas,julian-baas,blessure,,AZ,2026-11-22,
+2026-11-10,Sparta Rotterdam,Nick Verschuren,nick-verschuren,blessure,,AZ,2026-11-22,
+2026-11-10,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-10,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-10,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-10,Fortuna Sittard,Rodrigo Guth,rodrigo-guth,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-10,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-10,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Fortuna Sittard,2026-11-22,
+2026-11-10,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Telstar,2026-11-21,
+2026-11-10,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Telstar,2026-11-21,
+2026-11-10,Excelsior,Nesto Groen,nesto-groen,schorsing,2026-11-29,Feyenoord,2026-11-21,
+2026-11-10,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,PEC Zwolle,2026-11-21,
+2026-11-10,Telstar,Gerald Alders,gerald-alders,blessure,,PEC Zwolle,2026-11-21,
+2026-11-10,Willem II,Justin Hoogma,justin-hoogma,blessure,,FC Twente,2026-11-22,
+2026-11-10,ADO Den Haag,Alejandro Pozo Pozo,alejandro-pozo-pozo,blessure,,Ajax,2026-11-22,
+2026-11-10,ADO Den Haag,Yannick Fereira Eduardo,yannick-eduardo,blessure,,Ajax,2026-11-22,
+2026-11-10,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Ajax,2026-11-22,
+2026-11-10,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,FC Utrecht,2026-11-21,
+2026-11-10,SC Cambuur,Wout Asselman,wout-asselman,blessure,,FC Utrecht,2026-11-21,
+2026-11-10,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,FC Utrecht,2026-11-21,
+2026-11-10,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,FC Utrecht,2026-11-21,
+2026-11-14,PSV,Sami Ouaissa,sami-ouaissa,blessure,,NEC,2026-11-21,
+2026-11-14,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,NEC,2026-11-21,
+2026-11-14,PSV,Ivan Perišić,ivan-perisic,blessure,,NEC,2026-11-21,
+2026-11-14,PSV,Paul Wanner,paul-wanner,blessure,,NEC,2026-11-21,
+2026-11-14,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,NEC,2026-11-21,
+2026-11-14,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,NEC,2026-11-21,
+2026-11-14,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,Excelsior,2026-11-21,
+2026-11-14,Feyenoord,Jivayno Zinhagel,jivayno-zinhagel,blessure,,Excelsior,2026-11-21,
+2026-11-14,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Excelsior,2026-11-21,
+2026-11-14,Feyenoord,Jakub Moder,jakub-moder,blessure,,Excelsior,2026-11-21,
+2026-11-14,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Excelsior,2026-11-21,
+2026-11-14,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Excelsior,2026-11-21,
+2026-11-14,Ajax,Steven Berghuis,steven-berghuis,blessure,,ADO Den Haag,2026-11-22,
+2026-11-14,Ajax,Thilo Kehrer,thilo-kehrer,blessure,,ADO Den Haag,2026-11-22,
+2026-11-14,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,ADO Den Haag,2026-11-22,
+2026-11-14,Ajax,Anton Gaaei,anton-gaaei,blessure,,ADO Den Haag,2026-11-22,
+2026-11-14,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,ADO Den Haag,2026-11-22,
+2026-11-14,Ajax,Julian Brandt,julian-brandt,blessure,,ADO Den Haag,2026-11-22,
+2026-11-14,AZ,Lewis Schouten,lewis-schouten,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-14,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-14,AZ,Jeroen Zoet,jeroen-zoet,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-14,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Sparta Rotterdam,2026-11-22,
+2026-11-14,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Sparta Rotterdam,2026-11-22,
+2026-11-14,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-14,FC Twente,Max Bruns,max-bruns,blessure,,Willem II,2026-11-22,
+2026-11-14,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Willem II,2026-11-22,
+2026-11-14,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Willem II,2026-11-22,
+2026-11-14,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,SC Cambuur,2026-11-21,
+2026-11-14,NEC,Bram Nuytinck,bram-nuytinck,blessure,,PSV,2026-11-21,
+2026-11-14,NEC,Perr Schuurs,p-schuurs,blessure,,PSV,2026-11-21,
+2026-11-14,NEC,Dennis Geiger,dennis-geiger,blessure,,PSV,2026-11-21,
+2026-11-14,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,PSV,2026-11-21,
+2026-11-14,NEC,Emre Mor,emre-mor,blessure,,PSV,2026-11-21,
+2026-11-14,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,PSV,2026-11-21,
+2026-11-14,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,sc Heerenveen,2026-11-21,
+2026-11-14,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,sc Heerenveen,2026-11-21,
+2026-11-14,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,sc Heerenveen,2026-11-21,
+2026-11-14,FC Groningen,Ryan Metu,ryan-metu,blessure,,sc Heerenveen,2026-11-21,
+2026-11-14,FC Groningen,Etienne Vaessen,etienne-vaessen,schorsing,2026-11-22,sc Heerenveen,2026-11-21,
+2026-11-14,FC Groningen,Hans Hateboer,hans-hateboer,schorsing,2026-11-22,sc Heerenveen,2026-11-21,
+2026-11-14,FC Groningen,David van der Werff,david-van-der-werff,blessure,,sc Heerenveen,2026-11-21,
+2026-11-14,Sparta Rotterdam,Nick Verschuren,nick-verschuren,blessure,,AZ,2026-11-22,
+2026-11-14,Sparta Rotterdam,Julian Baas,julian-baas,blessure,,AZ,2026-11-22,
+2026-11-14,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-14,Fortuna Sittard,Rodrigo Guth,rodrigo-guth,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-14,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-14,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-14,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-14,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Fortuna Sittard,2026-11-22,
+2026-11-14,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Telstar,2026-11-21,
+2026-11-14,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Telstar,2026-11-21,
+2026-11-14,Excelsior,Nesto Groen,nesto-groen,schorsing,2026-11-29,Feyenoord,2026-11-21,
+2026-11-14,Telstar,Gerald Alders,gerald-alders,blessure,,PEC Zwolle,2026-11-21,
+2026-11-14,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,PEC Zwolle,2026-11-21,
+2026-11-14,Willem II,Justin Hoogma,justin-hoogma,blessure,,FC Twente,2026-11-22,
+2026-11-14,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Ajax,2026-11-22,
+2026-11-14,ADO Den Haag,Alejandro Pozo Pozo,alejandro-pozo-pozo,blessure,,Ajax,2026-11-22,
+2026-11-14,ADO Den Haag,Yannick Fereira Eduardo,yannick-eduardo,blessure,,Ajax,2026-11-22,
+2026-11-14,SC Cambuur,Wout Asselman,wout-asselman,blessure,,FC Utrecht,2026-11-21,
+2026-11-14,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,FC Utrecht,2026-11-21,
+2026-11-14,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,FC Utrecht,2026-11-21,
+2026-11-14,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,FC Utrecht,2026-11-21,
+2026-11-16,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,NEC,2026-11-21,
+2026-11-16,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,NEC,2026-11-21,
+2026-11-16,PSV,Sami Ouaissa,sami-ouaissa,blessure,,NEC,2026-11-21,
+2026-11-16,PSV,Paul Wanner,paul-wanner,blessure,,NEC,2026-11-21,
+2026-11-16,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,NEC,2026-11-21,
+2026-11-16,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Excelsior,2026-11-21,
+2026-11-16,Feyenoord,Jakub Moder,jakub-moder,blessure,,Excelsior,2026-11-21,
+2026-11-16,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Excelsior,2026-11-21,
+2026-11-16,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Excelsior,2026-11-21,
+2026-11-16,Ajax,Steven Berghuis,steven-berghuis,blessure,,ADO Den Haag,2026-11-22,
+2026-11-16,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,ADO Den Haag,2026-11-22,
+2026-11-16,Ajax,Julian Brandt,julian-brandt,blessure,,ADO Den Haag,2026-11-22,
+2026-11-16,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,ADO Den Haag,2026-11-22,
+2026-11-16,Ajax,Thilo Kehrer,thilo-kehrer,blessure,,ADO Den Haag,2026-11-22,
+2026-11-16,Ajax,Anton Gaaei,anton-gaaei,blessure,,ADO Den Haag,2026-11-22,
+2026-11-16,AZ,Kees Smit,kees-smit,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-16,AZ,Lewis Schouten,lewis-schouten,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-16,AZ,Rome-Jayden Owusu-Oduro,rome-jayden-owusu-oduro,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-16,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-16,AZ,Jeroen Zoet,jeroen-zoet,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-16,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Sparta Rotterdam,2026-11-22,
+2026-11-16,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Sparta Rotterdam,2026-11-22,
+2026-11-16,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-16,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Willem II,2026-11-22,
+2026-11-16,FC Twente,Max Bruns,max-bruns,blessure,,Willem II,2026-11-22,
+2026-11-16,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Willem II,2026-11-22,
+2026-11-16,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,SC Cambuur,2026-11-21,
+2026-11-16,NEC,Perr Schuurs,p-schuurs,blessure,,PSV,2026-11-21,
+2026-11-16,NEC,Bram Nuytinck,bram-nuytinck,blessure,,PSV,2026-11-21,
+2026-11-16,NEC,Emre Mor,emre-mor,blessure,,PSV,2026-11-21,
+2026-11-16,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,PSV,2026-11-21,
+2026-11-16,NEC,Dennis Geiger,dennis-geiger,blessure,,PSV,2026-11-21,
+2026-11-16,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,PSV,2026-11-21,
+2026-11-16,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,sc Heerenveen,2026-11-21,
+2026-11-16,FC Groningen,Ryan Metu,ryan-metu,blessure,,sc Heerenveen,2026-11-21,
+2026-11-16,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,sc Heerenveen,2026-11-21,
+2026-11-16,FC Groningen,David van der Werff,david-van-der-werff,blessure,,sc Heerenveen,2026-11-21,
+2026-11-16,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,sc Heerenveen,2026-11-21,
+2026-11-16,FC Groningen,Etienne Vaessen,etienne-vaessen,schorsing,2026-11-22,sc Heerenveen,2026-11-21,
+2026-11-16,FC Groningen,Hans Hateboer,hans-hateboer,schorsing,2026-11-22,sc Heerenveen,2026-11-21,
+2026-11-16,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,,AZ,2026-11-22,
+2026-11-16,Sparta Rotterdam,Nick Verschuren,nick-verschuren,blessure,,AZ,2026-11-22,
+2026-11-16,Sparta Rotterdam,Julian Baas,julian-baas,blessure,,AZ,2026-11-22,
+2026-11-16,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-16,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-16,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-16,Fortuna Sittard,Rodrigo Guth,rodrigo-guth,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-16,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-16,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Fortuna Sittard,2026-11-22,
+2026-11-16,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Telstar,2026-11-21,
+2026-11-16,Excelsior,Nesto Groen,nesto-groen,schorsing,2026-11-29,Feyenoord,2026-11-21,
+2026-11-16,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,PEC Zwolle,2026-11-21,
+2026-11-16,Telstar,Gerald Alders,gerald-alders,blessure,,PEC Zwolle,2026-11-21,
+2026-11-16,Willem II,Justin Hoogma,justin-hoogma,blessure,,FC Twente,2026-11-22,
+2026-11-16,ADO Den Haag,Yannick Fereira Eduardo,yannick-eduardo,blessure,,Ajax,2026-11-22,
+2026-11-16,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Ajax,2026-11-22,
+2026-11-16,ADO Den Haag,Alejandro Pozo Pozo,alejandro-pozo-pozo,blessure,,Ajax,2026-11-22,
+2026-11-16,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,FC Utrecht,2026-11-21,
+2026-11-16,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,FC Utrecht,2026-11-21,
+2026-11-16,SC Cambuur,Wout Asselman,wout-asselman,blessure,,FC Utrecht,2026-11-21,
+2026-11-19,PSV,Paul Wanner,paul-wanner,blessure,,NEC,2026-11-21,
+2026-11-19,PSV,Sami Ouaissa,sami-ouaissa,blessure,,NEC,2026-11-21,
+2026-11-19,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,NEC,2026-11-21,
+2026-11-19,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,NEC,2026-11-21,
+2026-11-19,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,NEC,2026-11-21,
+2026-11-19,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Excelsior,2026-11-21,
+2026-11-19,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,Excelsior,2026-11-21,
+2026-11-19,Feyenoord,Jivayno Zinhagel,jivayno-zinhagel,blessure,,Excelsior,2026-11-21,
+2026-11-19,Feyenoord,Jakub Moder,jakub-moder,blessure,,Excelsior,2026-11-21,
+2026-11-19,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Excelsior,2026-11-21,
+2026-11-19,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Excelsior,2026-11-21,
+2026-11-19,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,ADO Den Haag,2026-11-22,
+2026-11-19,Ajax,Thilo Kehrer,thilo-kehrer,blessure,,ADO Den Haag,2026-11-22,
+2026-11-19,Ajax,Anton Gaaei,anton-gaaei,blessure,,ADO Den Haag,2026-11-22,
+2026-11-19,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,ADO Den Haag,2026-11-22,
+2026-11-19,Ajax,Julian Brandt,julian-brandt,blessure,,ADO Den Haag,2026-11-22,
+2026-11-19,Ajax,Steven Berghuis,steven-berghuis,blessure,,ADO Den Haag,2026-11-22,
+2026-11-19,AZ,Rome-Jayden Owusu-Oduro,rome-jayden-owusu-oduro,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-19,AZ,Lewis Schouten,lewis-schouten,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-19,AZ,Jeroen Zoet,jeroen-zoet,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-19,AZ,Kees Smit,kees-smit,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-19,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-19,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Sparta Rotterdam,2026-11-22,
+2026-11-19,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Sparta Rotterdam,2026-11-22,
+2026-11-19,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-19,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Willem II,2026-11-22,
+2026-11-19,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Willem II,2026-11-22,
+2026-11-19,FC Twente,Max Bruns,max-bruns,blessure,,Willem II,2026-11-22,
+2026-11-19,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,SC Cambuur,2026-11-21,
+2026-11-19,NEC,Bram Nuytinck,bram-nuytinck,blessure,,PSV,2026-11-21,
+2026-11-19,NEC,Perr Schuurs,p-schuurs,blessure,,PSV,2026-11-21,
+2026-11-19,NEC,Dennis Geiger,dennis-geiger,blessure,,PSV,2026-11-21,
+2026-11-19,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,PSV,2026-11-21,
+2026-11-19,NEC,Emre Mor,emre-mor,blessure,,PSV,2026-11-21,
+2026-11-19,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,PSV,2026-11-21,
+2026-11-19,FC Groningen,Hans Hateboer,hans-hateboer,schorsing,2026-11-22,sc Heerenveen,2026-11-21,
+2026-11-19,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,sc Heerenveen,2026-11-21,
+2026-11-19,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,sc Heerenveen,2026-11-21,
+2026-11-19,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,sc Heerenveen,2026-11-21,
+2026-11-19,FC Groningen,Ryan Metu,ryan-metu,blessure,,sc Heerenveen,2026-11-21,
+2026-11-19,FC Groningen,Etienne Vaessen,etienne-vaessen,schorsing,2026-11-22,sc Heerenveen,2026-11-21,
+2026-11-19,FC Groningen,David van der Werff,david-van-der-werff,blessure,,sc Heerenveen,2026-11-21,
+2026-11-19,Sparta Rotterdam,Nick Verschuren,nick-verschuren,blessure,,AZ,2026-11-22,
+2026-11-19,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,,AZ,2026-11-22,
+2026-11-19,Sparta Rotterdam,Julian Baas,julian-baas,blessure,,AZ,2026-11-22,
+2026-11-19,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-19,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-19,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-19,Fortuna Sittard,Rodrigo Guth,rodrigo-guth,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-19,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-19,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Fortuna Sittard,2026-11-22,
+2026-11-19,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Telstar,2026-11-21,
+2026-11-19,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Telstar,2026-11-21,
+2026-11-19,Excelsior,Nesto Groen,nesto-groen,schorsing,2026-11-29,Feyenoord,2026-11-21,
+2026-11-19,Telstar,Gerald Alders,gerald-alders,blessure,,PEC Zwolle,2026-11-21,
+2026-11-19,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,PEC Zwolle,2026-11-21,
+2026-11-19,Willem II,Justin Hoogma,justin-hoogma,blessure,,FC Twente,2026-11-22,
+2026-11-19,ADO Den Haag,Alejandro Pozo Pozo,alejandro-pozo-pozo,blessure,,Ajax,2026-11-22,
+2026-11-19,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Ajax,2026-11-22,
+2026-11-19,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,FC Utrecht,2026-11-21,
+2026-11-19,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,FC Utrecht,2026-11-21,
+2026-11-19,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,FC Utrecht,2026-11-21,
+2026-11-20,PSV,Sami Ouaissa,sami-ouaissa,blessure,,NEC,2026-11-21,
+2026-11-20,PSV,Paul Wanner,paul-wanner,blessure,,NEC,2026-11-21,
+2026-11-20,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,NEC,2026-11-21,
+2026-11-20,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,NEC,2026-11-21,
+2026-11-20,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,NEC,2026-11-21,
+2026-11-20,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Excelsior,2026-11-21,
+2026-11-20,Feyenoord,Jakub Moder,jakub-moder,blessure,,Excelsior,2026-11-21,
+2026-11-20,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Excelsior,2026-11-21,
+2026-11-20,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Excelsior,2026-11-21,
+2026-11-20,Ajax,Julian Brandt,julian-brandt,blessure,,ADO Den Haag,2026-11-22,
+2026-11-20,Ajax,Thilo Kehrer,thilo-kehrer,blessure,,ADO Den Haag,2026-11-22,
+2026-11-20,Ajax,Anton Gaaei,anton-gaaei,blessure,,ADO Den Haag,2026-11-22,
+2026-11-20,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,ADO Den Haag,2026-11-22,
+2026-11-20,Ajax,Steven Berghuis,steven-berghuis,blessure,,ADO Den Haag,2026-11-22,
+2026-11-20,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,ADO Den Haag,2026-11-22,
+2026-11-20,AZ,Jeroen Zoet,jeroen-zoet,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-20,AZ,Lewis Schouten,lewis-schouten,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-20,AZ,Rome-Jayden Owusu-Oduro,rome-jayden-owusu-oduro,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-20,AZ,Kees Smit,kees-smit,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-20,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-20,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,Sparta Rotterdam,2026-11-22,
+2026-11-20,AZ,Stije Resink,stije-resink,blessure,2027-01-01,Sparta Rotterdam,2026-11-22,
+2026-11-20,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,Sparta Rotterdam,2026-11-22,
+2026-11-20,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Willem II,2026-11-22,
+2026-11-20,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Willem II,2026-11-22,
+2026-11-20,FC Twente,Max Bruns,max-bruns,blessure,,Willem II,2026-11-22,
+2026-11-20,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,SC Cambuur,2026-11-21,
+2026-11-20,NEC,Perr Schuurs,p-schuurs,blessure,,PSV,2026-11-21,
+2026-11-20,NEC,Dennis Geiger,dennis-geiger,blessure,,PSV,2026-11-21,
+2026-11-20,NEC,Bram Nuytinck,bram-nuytinck,blessure,,PSV,2026-11-21,
+2026-11-20,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,PSV,2026-11-21,
+2026-11-20,NEC,Emre Mor,emre-mor,blessure,,PSV,2026-11-21,
+2026-11-20,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,PSV,2026-11-21,
+2026-11-20,FC Groningen,Hans Hateboer,hans-hateboer,schorsing,2026-11-22,sc Heerenveen,2026-11-21,
+2026-11-20,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,sc Heerenveen,2026-11-21,
+2026-11-20,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,sc Heerenveen,2026-11-21,
+2026-11-20,FC Groningen,David van der Werff,david-van-der-werff,blessure,,sc Heerenveen,2026-11-21,
+2026-11-20,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,sc Heerenveen,2026-11-21,
+2026-11-20,FC Groningen,Ryan Metu,ryan-metu,blessure,,sc Heerenveen,2026-11-21,
+2026-11-20,FC Groningen,Etienne Vaessen,etienne-vaessen,schorsing,2026-11-22,sc Heerenveen,2026-11-21,
+2026-11-20,Sparta Rotterdam,Nick Verschuren,nick-verschuren,blessure,,AZ,2026-11-22,
+2026-11-20,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,2027-01-01,AZ,2026-11-22,
+2026-11-20,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-20,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-20,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-20,Fortuna Sittard,Rodrigo Guth,rodrigo-guth,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-20,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,Go Ahead Eagles,2026-11-22,
+2026-11-20,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,Fortuna Sittard,2026-11-22,
+2026-11-20,PEC Zwolle,Sherel Floranus,sherel-floranus,blessure,,Telstar,2026-11-21,
+2026-11-20,Excelsior,Nesto Groen,nesto-groen,schorsing,2026-11-29,Feyenoord,2026-11-21,
+2026-11-20,Telstar,Gerald Alders,gerald-alders,blessure,,PEC Zwolle,2026-11-21,
+2026-11-20,Telstar,Jelani Seedorf,jelani-seedorf,blessure,,PEC Zwolle,2026-11-21,
+2026-11-20,Telstar,Rui-Jorge Monteiro Mendes,rui-jorge-monteiro-mendes,blessure,,PEC Zwolle,2026-11-21,
+2026-11-20,Willem II,Justin Hoogma,justin-hoogma,blessure,,FC Twente,2026-11-22,
+2026-11-20,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Ajax,2026-11-22,
+2026-11-20,ADO Den Haag,Alejandro Pozo Pozo,alejandro-pozo-pozo,blessure,,Ajax,2026-11-22,
+2026-11-20,ADO Den Haag,Kilian Basba Geeke Nikièma,kilian-basba-geeke-nikiema,blessure,,Ajax,2026-11-22,
+2026-11-20,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,FC Utrecht,2026-11-21,
+2026-11-20,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,FC Utrecht,2026-11-21,
+2026-11-27,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,Go Ahead Eagles,2026-11-28,
+2026-11-27,PSV,Sami Ouaissa,sami-ouaissa,blessure,,Go Ahead Eagles,2026-11-28,
+2026-11-27,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,Go Ahead Eagles,2026-11-28,
+2026-11-27,PSV,Mauro Jaqueson Júnior Ferreira dos Santos,mauro-jaqueson-junior-ferreira-dos-santos,blessure,2027-01-01,Go Ahead Eagles,2026-11-28,
+2026-11-27,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,Go Ahead Eagles,2026-11-28,
+2026-11-27,Feyenoord,Jakub Moder,jakub-moder,blessure,,Ajax,2026-11-29,
+2026-11-27,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,Ajax,2026-11-29,
+2026-11-27,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Ajax,2026-11-29,
+2026-11-27,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Ajax,2026-11-29,
+2026-11-27,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Ajax,2026-11-29,
+2026-11-27,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,Feyenoord,2026-11-29,
+2026-11-27,Ajax,Jorthy Mokio,jorthy-mokio,blessure,2027-03-22,Feyenoord,2026-11-29,
+2026-11-27,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,Feyenoord,2026-11-29,
+2026-11-27,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,Feyenoord,2026-11-29,
+2026-11-27,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,PEC Zwolle,2026-11-29,
+2026-11-27,AZ,Kees Smit,kees-smit,blessure,,PEC Zwolle,2026-11-29,
+2026-11-27,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,PEC Zwolle,2026-11-29,
+2026-11-27,AZ,Lewis Schouten,lewis-schouten,blessure,,PEC Zwolle,2026-11-29,
+2026-11-27,AZ,Jeroen Zoet,jeroen-zoet,blessure,,PEC Zwolle,2026-11-29,
+2026-11-27,AZ,Stije Resink,stije-resink,blessure,2027-01-01,PEC Zwolle,2026-11-29,
+2026-11-27,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,PEC Zwolle,2026-11-29,
+2026-11-27,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,NEC,2026-11-29,
+2026-11-27,FC Twente,Krzysztof Kurowski,krzysztof-kurowski,blessure,,NEC,2026-11-29,
+2026-11-27,FC Twente,Max Bruns,max-bruns,blessure,,NEC,2026-11-29,
+2026-11-27,FC Twente,Thomas van den Belt,thomas-van-den-belt,blessure,,NEC,2026-11-29,
+2026-11-27,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,NEC,2026-11-29,
+2026-11-27,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,ADO Den Haag,2026-11-29,
+2026-11-27,FC Utrecht,Ángel Alarcón Galiot,angel-alarcon-galiot,blessure,,ADO Den Haag,2026-11-29,
+2026-11-27,NEC,Yassin Moslih,yassin-moslih,blessure,,FC Twente,2026-11-29,
+2026-11-27,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,FC Twente,2026-11-29,
+2026-11-27,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,FC Twente,2026-11-29,
+2026-11-27,NEC,Philippe Sandler,philippe-sandler,blessure,,FC Twente,2026-11-29,
+2026-11-27,NEC,Emre Mor,emre-mor,blessure,,FC Twente,2026-11-29,
+2026-11-27,NEC,Bram Nuytinck,bram-nuytinck,blessure,,FC Twente,2026-11-29,
+2026-11-27,NEC,Perr Schuurs,p-schuurs,blessure,,FC Twente,2026-11-29,
+2026-11-27,sc Heerenveen,Hristiyan Petrov,hristiyan-petrov,blessure,,Fortuna Sittard,2026-11-29,
+2026-11-27,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,Willem II,2026-11-27,
+2026-11-27,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Willem II,2026-11-27,
+2026-11-27,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Willem II,2026-11-27,
+2026-11-27,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,2027-01-01,SC Cambuur,2026-11-28,
+2026-11-27,Sparta Rotterdam,Michael Brouwer,michael-brouwer,blessure,,SC Cambuur,2026-11-28,
+2026-11-27,Sparta Rotterdam,Nick Verschuren,nick-verschuren,blessure,,SC Cambuur,2026-11-28,
+2026-11-27,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,sc Heerenveen,2026-11-29,
+2026-11-27,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,sc Heerenveen,2026-11-29,
+2026-11-27,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,sc Heerenveen,2026-11-29,
+2026-11-27,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,sc Heerenveen,2026-11-29,
+2026-11-27,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,sc Heerenveen,2026-11-29,
+2026-11-27,Fortuna Sittard,Mattijs Branderhorst,mattijs-branderhorst,blessure,,sc Heerenveen,2026-11-29,
+2026-11-27,Go Ahead Eagles,Evert Linthorst,evert-linthorst,blessure,,PSV,2026-11-28,
+2026-11-27,Go Ahead Eagles,Dean Ruben James,dean-ruben-james,blessure,,PSV,2026-11-28,
+2026-11-27,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,PSV,2026-11-28,
+2026-11-27,Go Ahead Eagles,Richonell Margaret,richonell-margaret,blessure,,PSV,2026-11-28,
+2026-11-27,PEC Zwolle,Gilles van der Wal,gilles-van-der-wal,blessure,,AZ,2026-11-29,
+2026-11-27,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,AZ,2026-11-29,
+2026-11-27,Excelsior,Nesto Groen,nesto-groen,schorsing,2026-11-29,Telstar,2026-11-28,
+2026-11-27,Telstar,Jelani Seedorf,jelani-seedorf,blessure,,Excelsior,2026-11-28,
+2026-11-27,Willem II,Justin Hoogma,justin-hoogma,blessure,,FC Groningen,2026-11-27,
+2026-11-27,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,FC Utrecht,2026-11-29,
+2026-11-27,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,Sparta Rotterdam,2026-11-28,
+2026-11-27,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,Sparta Rotterdam,2026-11-28,
+2026-11-27,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,Sparta Rotterdam,2026-11-28,
+2026-11-27,SC Cambuur,Jorn Berkhout,jorn-berkhout,blessure,,Sparta Rotterdam,2026-11-28,
+2026-11-27,SC Cambuur,Skye Vink,s-vink,blessure,,Sparta Rotterdam,2026-11-28,
+2026-12-03,PSV,Sami Ouaissa,sami-ouaissa,blessure,,AZ,2026-12-05,
+2026-12-03,PSV,Mauro Jaqueson Júnior Ferreira dos Santos,mauro-jaqueson-junior-ferreira-dos-santos,blessure,2027-01-01,AZ,2026-12-05,
+2026-12-03,PSV,Ivan Perišić,ivan-perisic,blessure,,AZ,2026-12-05,
+2026-12-03,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,AZ,2026-12-05,
+2026-12-03,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,AZ,2026-12-05,
+2026-12-03,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,AZ,2026-12-05,
+2026-12-03,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Willem II,2026-12-05,
+2026-12-03,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,Willem II,2026-12-05,
+2026-12-03,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Willem II,2026-12-05,
+2026-12-03,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Willem II,2026-12-05,
+2026-12-03,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,FC Den Bosch,,
+2026-12-03,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,FC Den Bosch,,
+2026-12-03,Ajax,Marc-André ter Stegen,marc-ter-stegen,blessure,,FC Den Bosch,,
+2026-12-03,Ajax,Jorthy Mokio,jorthy-mokio,blessure,2027-03-22,FC Den Bosch,,
+2026-12-03,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,FC Den Bosch,,
+2026-12-03,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,PSV,2026-12-05,
+2026-12-03,AZ,Kees Smit,kees-smit,blessure,,PSV,2026-12-05,
+2026-12-03,AZ,Jeroen Zoet,jeroen-zoet,blessure,,PSV,2026-12-05,
+2026-12-03,AZ,Lewis Schouten,lewis-schouten,blessure,,PSV,2026-12-05,
+2026-12-03,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,PSV,2026-12-05,
+2026-12-03,AZ,Stije Resink,stije-resink,blessure,2027-01-01,PSV,2026-12-05,
+2026-12-03,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,PSV,2026-12-05,
+2026-12-03,FC Twente,Thomas van den Belt,thomas-van-den-belt,blessure,,Go Ahead Eagles,2026-12-06,
+2026-12-03,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Go Ahead Eagles,2026-12-06,
+2026-12-03,FC Twente,Krzysztof Kurowski,krzysztof-kurowski,blessure,,Go Ahead Eagles,2026-12-06,
+2026-12-03,FC Twente,Max Bruns,max-bruns,blessure,,Go Ahead Eagles,2026-12-06,
+2026-12-03,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Go Ahead Eagles,2026-12-06,
+2026-12-03,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,FC Emmen,,
+2026-12-03,FC Utrecht,Ángel Alarcón Galiot,angel-alarcon-galiot,blessure,,FC Emmen,,
+2026-12-03,NEC,Perr Schuurs,p-schuurs,blessure,,Sparta Rotterdam,2026-12-05,
+2026-12-03,NEC,Yassin Moslih,yassin-moslih,blessure,,Sparta Rotterdam,2026-12-05,
+2026-12-03,NEC,Philippe Sandler,philippe-sandler,blessure,,Sparta Rotterdam,2026-12-05,
+2026-12-03,NEC,Emre Mor,emre-mor,blessure,,Sparta Rotterdam,2026-12-05,
+2026-12-03,NEC,Ayodele Thomas,ayodele-thomas,schorsing,,Sparta Rotterdam,2026-12-05,
+2026-12-03,NEC,Bram Nuytinck,bram-nuytinck,blessure,,Sparta Rotterdam,2026-12-05,
+2026-12-03,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,Sparta Rotterdam,2026-12-05,
+2026-12-03,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,Sparta Rotterdam,2026-12-05,
+2026-12-03,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,Telstar,2026-12-04,
+2026-12-03,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Telstar,2026-12-04,
+2026-12-03,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Telstar,2026-12-04,
+2026-12-03,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,2027-01-01,NEC,2026-12-05,
+2026-12-03,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,PEC Zwolle,2026-12-05,
+2026-12-03,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,PEC Zwolle,2026-12-05,
+2026-12-03,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,PEC Zwolle,2026-12-05,
+2026-12-03,Fortuna Sittard,Mattijs Branderhorst,mattijs-branderhorst,blessure,,PEC Zwolle,2026-12-05,
+2026-12-03,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,PEC Zwolle,2026-12-05,
+2026-12-03,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,PEC Zwolle,2026-12-05,
+2026-12-03,Go Ahead Eagles,Richonell Margaret,richonell-margaret,blessure,,FC Twente,2026-12-06,
+2026-12-03,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,FC Twente,2026-12-06,
+2026-12-03,Go Ahead Eagles,Dean Ruben James,dean-ruben-james,blessure,,FC Twente,2026-12-06,
+2026-12-03,Go Ahead Eagles,Evert Linthorst,evert-linthorst,blessure,,FC Twente,2026-12-06,
+2026-12-03,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Fortuna Sittard,2026-12-05,
+2026-12-03,Telstar,Jelani Seedorf,jelani-seedorf,blessure,,FC Groningen,2026-12-04,
+2026-12-03,Willem II,Justin Hoogma,justin-hoogma,blessure,,Feyenoord,2026-12-05,
+2026-12-03,Willem II,Jari Schuurman,jari-schuurman,blessure,,Feyenoord,2026-12-05,
+2026-12-03,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Excelsior,2026-12-06,
+2026-12-03,SC Cambuur,Skye Vink,s-vink,blessure,,sc Heerenveen,2026-12-06,
+2026-12-03,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,sc Heerenveen,2026-12-06,
+2026-12-03,SC Cambuur,Jorn Berkhout,jorn-berkhout,blessure,,sc Heerenveen,2026-12-06,
+2026-12-03,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,sc Heerenveen,2026-12-06,
+2026-12-03,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,sc Heerenveen,2026-12-06,
+2026-12-04,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,AZ,2026-12-05,
+2026-12-04,PSV,Mauro Jaqueson Júnior Ferreira dos Santos,mauro-jaqueson-junior-ferreira-dos-santos,blessure,2027-01-01,AZ,2026-12-05,
+2026-12-04,PSV,Ivan Perišić,ivan-perisic,blessure,,AZ,2026-12-05,
+2026-12-04,PSV,Sami Ouaissa,sami-ouaissa,blessure,,AZ,2026-12-05,
+2026-12-04,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,AZ,2026-12-05,
+2026-12-04,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,AZ,2026-12-05,
+2026-12-04,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,Willem II,2026-12-05,
+2026-12-04,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,Willem II,2026-12-05,
+2026-12-04,Feyenoord,Jivayno Zinhagel,jivayno-zinhagel,blessure,,Willem II,2026-12-05,
+2026-12-04,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,Willem II,2026-12-05,
+2026-12-04,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,Willem II,2026-12-05,
+2026-12-04,Ajax,Viktor Tsygankov,viktor-tsygankov,blessure,,FC Utrecht,2026-12-06,
+2026-12-04,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,FC Utrecht,2026-12-06,
+2026-12-04,Ajax,Marc-André ter Stegen,marc-ter-stegen,blessure,,FC Utrecht,2026-12-06,
+2026-12-04,Ajax,Jorthy Mokio,jorthy-mokio,blessure,2027-03-22,FC Utrecht,2026-12-06,
+2026-12-04,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,FC Utrecht,2026-12-06,
+2026-12-04,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,PSV,2026-12-05,
+2026-12-04,AZ,Kees Smit,kees-smit,blessure,,PSV,2026-12-05,
+2026-12-04,AZ,Jeroen Zoet,jeroen-zoet,blessure,,PSV,2026-12-05,
+2026-12-04,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,PSV,2026-12-05,
+2026-12-04,AZ,Lewis Schouten,lewis-schouten,blessure,,PSV,2026-12-05,
+2026-12-04,AZ,Stije Resink,stije-resink,blessure,2027-01-01,PSV,2026-12-05,
+2026-12-04,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,PSV,2026-12-05,
+2026-12-04,FC Twente,Max Bruns,max-bruns,blessure,,Go Ahead Eagles,2026-12-06,
+2026-12-04,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Go Ahead Eagles,2026-12-06,
+2026-12-04,FC Twente,Thomas van den Belt,thomas-van-den-belt,blessure,,Go Ahead Eagles,2026-12-06,
+2026-12-04,FC Twente,Krzysztof Kurowski,krzysztof-kurowski,blessure,,Go Ahead Eagles,2026-12-06,
+2026-12-04,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Go Ahead Eagles,2026-12-06,
+2026-12-04,FC Utrecht,Ángel Alarcón Galiot,angel-alarcon-galiot,blessure,,Ajax,2026-12-06,
+2026-12-04,FC Utrecht,Kevin Paredes,kevin-paredes,blessure,,Ajax,2026-12-06,
+2026-12-04,NEC,Bram Nuytinck,bram-nuytinck,blessure,,Sparta Rotterdam,2026-12-05,
+2026-12-04,NEC,Perr Schuurs,p-schuurs,blessure,,Sparta Rotterdam,2026-12-05,
+2026-12-04,NEC,Yassin Moslih,yassin-moslih,blessure,,Sparta Rotterdam,2026-12-05,
+2026-12-04,NEC,Philippe Sandler,philippe-sandler,blessure,,Sparta Rotterdam,2026-12-05,
+2026-12-04,NEC,Emre Mor,emre-mor,blessure,,Sparta Rotterdam,2026-12-05,
+2026-12-04,NEC,Ayodele Thomas,ayodele-thomas,schorsing,,Sparta Rotterdam,2026-12-05,
+2026-12-04,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,Sparta Rotterdam,2026-12-05,
+2026-12-04,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,Sparta Rotterdam,2026-12-05,
+2026-12-04,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Telstar,2026-12-04,
+2026-12-04,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Telstar,2026-12-04,
+2026-12-04,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,Telstar,2026-12-04,
+2026-12-04,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,2027-01-01,NEC,2026-12-05,
+2026-12-04,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,PEC Zwolle,2026-12-05,
+2026-12-04,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,PEC Zwolle,2026-12-05,
+2026-12-04,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,PEC Zwolle,2026-12-05,
+2026-12-04,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,PEC Zwolle,2026-12-05,
+2026-12-04,Fortuna Sittard,Mattijs Branderhorst,mattijs-branderhorst,blessure,,PEC Zwolle,2026-12-05,
+2026-12-04,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,PEC Zwolle,2026-12-05,
+2026-12-04,Go Ahead Eagles,Evert Linthorst,evert-linthorst,blessure,,FC Twente,2026-12-06,
+2026-12-04,Go Ahead Eagles,Richonell Margaret,richonell-margaret,blessure,,FC Twente,2026-12-06,
+2026-12-04,Go Ahead Eagles,Dean Ruben James,dean-ruben-james,blessure,,FC Twente,2026-12-06,
+2026-12-04,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,FC Twente,2026-12-06,
+2026-12-04,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Fortuna Sittard,2026-12-05,
+2026-12-04,Telstar,Jelani Seedorf,jelani-seedorf,blessure,,FC Groningen,2026-12-04,
+2026-12-04,Willem II,Justin Hoogma,justin-hoogma,blessure,,Feyenoord,2026-12-05,
+2026-12-04,Willem II,Jari Schuurman,jari-schuurman,blessure,,Feyenoord,2026-12-05,
+2026-12-04,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Excelsior,2026-12-06,
+2026-12-04,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,sc Heerenveen,2026-12-06,
+2026-12-04,SC Cambuur,Jorn Berkhout,jorn-berkhout,blessure,,sc Heerenveen,2026-12-06,
+2026-12-04,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,sc Heerenveen,2026-12-06,
+2026-12-04,SC Cambuur,Skye Vink,s-vink,blessure,,sc Heerenveen,2026-12-06,
+2026-12-04,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,sc Heerenveen,2026-12-06,
+2026-12-04,Ajax,Owen Wijndal,owen-wijndal,blessure,2027-07-01,FC Utrecht,2026-12-06,
+2026-12-04,Fortuna Sittard,Nick de Groot,nick-de-groot,schorsing,2026-12-06,PEC Zwolle,2026-12-05,
+2026-12-04,Willem II,Chidozie Obi-Martin,chidozie-obi-martin,schorsing,,Feyenoord,2026-12-05,
+2026-12-07,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,Telstar,2026-12-13,
+2026-12-07,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,Telstar,2026-12-13,
+2026-12-07,PSV,Mauro Jaqueson Júnior Ferreira dos Santos,mauro-jaqueson-junior-ferreira-dos-santos,blessure,2027-01-01,Telstar,2026-12-13,
+2026-12-07,PSV,Sami Ouaissa,sami-ouaissa,blessure,,Telstar,2026-12-13,
+2026-12-07,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,Telstar,2026-12-13,
+2026-12-07,Feyenoord,Jivayno Zinhagel,jivayno-zinhagel,blessure,,FC Groningen,2026-12-13,
+2026-12-07,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,FC Groningen,2026-12-13,
+2026-12-07,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,FC Groningen,2026-12-13,
+2026-12-07,Feyenoord,Anis Hadj Moussa,anis-hadj-moussa,blessure,,FC Groningen,2026-12-13,
+2026-12-07,Feyenoord,Gjivai Zechiël,gjivai-zechiel,blessure,,FC Groningen,2026-12-13,
+2026-12-07,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,FC Groningen,2026-12-13,
+2026-12-07,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,FC Groningen,2026-12-13,
+2026-12-07,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,SC Cambuur,2026-12-13,
+2026-12-07,Ajax,Owen Wijndal,owen-wijndal,blessure,2027-07-01,SC Cambuur,2026-12-13,
+2026-12-07,Ajax,Marc-André ter Stegen,marc-ter-stegen,blessure,,SC Cambuur,2026-12-13,
+2026-12-07,Ajax,Jorthy Mokio,jorthy-mokio,blessure,2027-03-22,SC Cambuur,2026-12-13,
+2026-12-07,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,SC Cambuur,2026-12-13,
+2026-12-07,AZ,Kees Smit,kees-smit,blessure,,NEC,2026-12-13,
+2026-12-07,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,NEC,2026-12-13,
+2026-12-07,AZ,Jeroen Zoet,jeroen-zoet,blessure,,NEC,2026-12-13,
+2026-12-07,AZ,Lewis Schouten,lewis-schouten,blessure,,NEC,2026-12-13,
+2026-12-07,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,NEC,2026-12-13,
+2026-12-07,AZ,Stije Resink,stije-resink,blessure,2027-01-01,NEC,2026-12-13,
+2026-12-07,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,NEC,2026-12-13,
+2026-12-07,FC Twente,Max Bruns,max-bruns,blessure,,Feyenoord,2026-12-20,
+2026-12-07,FC Twente,Krzysztof Kurowski,krzysztof-kurowski,blessure,,Feyenoord,2026-12-20,
+2026-12-07,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Feyenoord,2026-12-20,
+2026-12-07,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Feyenoord,2026-12-20,
+2026-12-07,FC Twente,Thomas van den Belt,thomas-van-den-belt,blessure,,Feyenoord,2026-12-20,
+2026-12-07,FC Twente,Ruud Nijstad,ruud-nijstad,blessure,2027-03-01,Feyenoord,2026-12-20,
+2026-12-07,FC Utrecht,Ángel Alarcón Galiot,angel-alarcon-galiot,blessure,,Fortuna Sittard,2026-12-12,
+2026-12-07,NEC,Ayodele Thomas,ayodele-thomas,schorsing,,AZ,2026-12-13,
+2026-12-07,NEC,Yassin Moslih,yassin-moslih,blessure,,AZ,2026-12-13,
+2026-12-07,NEC,Emre Mor,emre-mor,blessure,,AZ,2026-12-13,
+2026-12-07,NEC,Perr Schuurs,p-schuurs,blessure,,AZ,2026-12-13,
+2026-12-07,NEC,Bram Nuytinck,bram-nuytinck,blessure,,AZ,2026-12-13,
+2026-12-07,NEC,Philippe Sandler,philippe-sandler,blessure,,AZ,2026-12-13,
+2026-12-07,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,AZ,2026-12-13,
+2026-12-07,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,AZ,2026-12-13,
+2026-12-07,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Feyenoord,2026-12-13,
+2026-12-07,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Feyenoord,2026-12-13,
+2026-12-07,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,Feyenoord,2026-12-13,
+2026-12-07,Sparta Rotterdam,Michael Brouwer,michael-brouwer,blessure,,Fortuna Sittard,2026-12-19,
+2026-12-07,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,2027-01-01,Fortuna Sittard,2026-12-19,
+2026-12-07,Fortuna Sittard,Philip Brittijn,philip-brittijn,blessure,,FC Utrecht,2026-12-12,
+2026-12-07,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,FC Utrecht,2026-12-12,
+2026-12-07,Fortuna Sittard,Mattijs Branderhorst,mattijs-branderhorst,blessure,,FC Utrecht,2026-12-12,
+2026-12-07,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,FC Utrecht,2026-12-12,
+2026-12-07,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,FC Utrecht,2026-12-12,
+2026-12-07,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,FC Utrecht,2026-12-12,
+2026-12-07,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,FC Utrecht,2026-12-12,
+2026-12-07,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,sc Heerenveen,2026-12-12,
+2026-12-07,Go Ahead Eagles,Richonell Margaret,richonell-margaret,blessure,,sc Heerenveen,2026-12-12,
+2026-12-07,Go Ahead Eagles,Dean Ruben James,dean-ruben-james,blessure,,sc Heerenveen,2026-12-12,
+2026-12-07,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Excelsior,2026-12-12,
+2026-12-07,Telstar,Jelani Seedorf,jelani-seedorf,blessure,,PSV,2026-12-13,
+2026-12-07,Willem II,Uriël van Aalst,uriel-van-aalst,blessure,,ADO Den Haag,2026-12-13,
+2026-12-07,Willem II,Justin Hoogma,justin-hoogma,blessure,,ADO Den Haag,2026-12-13,
+2026-12-07,Willem II,Finn Stam,finn-stam,blessure,,ADO Den Haag,2026-12-13,
+2026-12-07,Willem II,Jari Schuurman,jari-schuurman,blessure,,ADO Den Haag,2026-12-13,
+2026-12-07,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Willem II,2026-12-13,
+2026-12-07,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,Ajax,2026-12-13,
+2026-12-07,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,Ajax,2026-12-13,
+2026-12-07,SC Cambuur,Skye Vink,s-vink,blessure,,Ajax,2026-12-13,
+2026-12-07,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,Ajax,2026-12-13,
+2026-12-07,SC Cambuur,Jorn Berkhout,jorn-berkhout,blessure,,Ajax,2026-12-13,
+2026-12-11,PSV,Sami Ouaissa,sami-ouaissa,blessure,,Telstar,2026-12-13,
+2026-12-11,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,Telstar,2026-12-13,
+2026-12-11,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,Telstar,2026-12-13,
+2026-12-11,PSV,Mauro Jaqueson Júnior Ferreira dos Santos,mauro-jaqueson-junior-ferreira-dos-santos,blessure,2027-01-01,Telstar,2026-12-13,
+2026-12-11,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,Telstar,2026-12-13,
+2026-12-11,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,FC Groningen,2026-12-13,
+2026-12-11,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,FC Groningen,2026-12-13,
+2026-12-11,Feyenoord,Anis Hadj Moussa,anis-hadj-moussa,blessure,,FC Groningen,2026-12-13,
+2026-12-11,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,FC Groningen,2026-12-13,
+2026-12-11,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,FC Groningen,2026-12-13,
+2026-12-11,Ajax,Owen Wijndal,owen-wijndal,blessure,2027-07-01,SC Cambuur,2026-12-13,
+2026-12-11,Ajax,Marc-André ter Stegen,marc-ter-stegen,blessure,,SC Cambuur,2026-12-13,
+2026-12-11,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,SC Cambuur,2026-12-13,
+2026-12-11,Ajax,Jorthy Mokio,jorthy-mokio,blessure,2027-03-22,SC Cambuur,2026-12-13,
+2026-12-11,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,SC Cambuur,2026-12-13,
+2026-12-11,AZ,Jeroen Zoet,jeroen-zoet,blessure,,NEC,2026-12-13,
+2026-12-11,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,NEC,2026-12-13,
+2026-12-11,AZ,Kees Smit,kees-smit,blessure,,NEC,2026-12-13,
+2026-12-11,AZ,Lewis Schouten,lewis-schouten,blessure,,NEC,2026-12-13,
+2026-12-11,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,NEC,2026-12-13,
+2026-12-11,AZ,Stije Resink,stije-resink,blessure,2027-01-01,NEC,2026-12-13,
+2026-12-11,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,NEC,2026-12-13,
+2026-12-11,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Feyenoord,2026-12-20,
+2026-12-11,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Feyenoord,2026-12-20,
+2026-12-11,FC Twente,Bart van Rooij,bart-van-rooij,blessure,,Feyenoord,2026-12-20,
+2026-12-11,FC Twente,Max Bruns,max-bruns,blessure,,Feyenoord,2026-12-20,
+2026-12-11,FC Twente,Ruud Nijstad,ruud-nijstad,blessure,2027-03-01,Feyenoord,2026-12-20,
+2026-12-11,FC Twente,Aske Adelgaard,aske-adelgaard,blessure,,Feyenoord,2026-12-20,
+2026-12-11,FC Twente,Wout Weghorst,wout-weghorst,blessure,,Feyenoord,2026-12-20,
+2026-12-11,FC Twente,Thomas van den Belt,thomas-van-den-belt,blessure,,Feyenoord,2026-12-20,
+2026-12-11,FC Utrecht,Ángel Alarcón Galiot,angel-alarcon-galiot,blessure,,Fortuna Sittard,2026-12-12,
+2026-12-11,NEC,Ayodele Thomas,ayodele-thomas,schorsing,,AZ,2026-12-13,
+2026-12-11,NEC,Emre Mor,emre-mor,blessure,,AZ,2026-12-13,
+2026-12-11,NEC,Yassin Moslih,yassin-moslih,blessure,,AZ,2026-12-13,
+2026-12-11,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,AZ,2026-12-13,
+2026-12-11,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,AZ,2026-12-13,
+2026-12-11,NEC,Bram Nuytinck,bram-nuytinck,blessure,,AZ,2026-12-13,
+2026-12-11,NEC,Perr Schuurs,p-schuurs,blessure,,AZ,2026-12-13,
+2026-12-11,NEC,Philippe Sandler,philippe-sandler,blessure,,AZ,2026-12-13,
+2026-12-11,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Feyenoord,2026-12-13,
+2026-12-11,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Feyenoord,2026-12-13,
+2026-12-11,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,Feyenoord,2026-12-13,
+2026-12-11,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,2027-01-01,Fortuna Sittard,2026-12-19,
+2026-12-11,Sparta Rotterdam,Michael Brouwer,michael-brouwer,blessure,,Fortuna Sittard,2026-12-19,
+2026-12-11,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,FC Utrecht,2026-12-12,
+2026-12-11,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,FC Utrecht,2026-12-12,
+2026-12-11,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,FC Utrecht,2026-12-12,
+2026-12-11,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,FC Utrecht,2026-12-12,
+2026-12-11,Fortuna Sittard,Mattijs Branderhorst,mattijs-branderhorst,blessure,,FC Utrecht,2026-12-12,
+2026-12-11,Fortuna Sittard,Philip Brittijn,philip-brittijn,blessure,,FC Utrecht,2026-12-12,
+2026-12-11,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,FC Utrecht,2026-12-12,
+2026-12-11,Go Ahead Eagles,Richonell Margaret,richonell-margaret,blessure,,sc Heerenveen,2026-12-12,
+2026-12-11,Go Ahead Eagles,Dean Ruben James,dean-ruben-james,blessure,,sc Heerenveen,2026-12-12,
+2026-12-11,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,sc Heerenveen,2026-12-12,
+2026-12-11,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Excelsior,2026-12-12,
+2026-12-11,Telstar,Jelani Seedorf,jelani-seedorf,blessure,,PSV,2026-12-13,
+2026-12-11,Willem II,Uriël van Aalst,uriel-van-aalst,blessure,,ADO Den Haag,2026-12-13,
+2026-12-11,Willem II,Finn Stam,finn-stam,blessure,,ADO Den Haag,2026-12-13,
+2026-12-11,Willem II,Justin Hoogma,justin-hoogma,blessure,,ADO Den Haag,2026-12-13,
+2026-12-11,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Willem II,2026-12-13,
+2026-12-11,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,Ajax,2026-12-13,
+2026-12-11,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,Ajax,2026-12-13,
+2026-12-11,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,Ajax,2026-12-13,
+2026-12-11,SC Cambuur,Jorn Berkhout,jorn-berkhout,blessure,,Ajax,2026-12-13,
+2026-12-11,SC Cambuur,Skye Vink,s-vink,blessure,,Ajax,2026-12-13,
+2026-12-12,ADO Den Haag,Luka Reischl,luka-reischl,blessure,,Willem II,2026-12-13,pouletips
+2026-12-12,AZ,Lewis Schouten,lewis-schouten,blessure,,NEC,2026-12-13,pouletips
+2026-12-12,AZ,Kees Smit,kees-smit,blessure,,NEC,2026-12-13,pouletips
+2026-12-12,AZ,Jeroen Zoet,jeroen-zoet,blessure,,NEC,2026-12-13,pouletips-tegengesproken
+2026-12-12,AZ,Hobie Verhulst,hobie-verhulst,schorsing,2027-01-29,NEC,2026-12-13,pouletips-tegengesproken
+2026-12-12,AZ,Weslley Pinto Batista,weslley-pinto-batista,blessure,,NEC,2026-12-13,pouletips
+2026-12-12,AZ,Stije Resink,stije-resink,blessure,2027-01-01,NEC,2026-12-13,pouletips
+2026-12-12,AZ,Jizz Hornkamp,jizz-hornkamp,blessure,,NEC,2026-12-13,pouletips
+2026-12-12,Ajax,Kasper Dolberg,kasper-dolberg,blessure,2027-07-01,SC Cambuur,2026-12-13,pouletips
+2026-12-12,Ajax,Owen Wijndal,owen-wijndal,blessure,2027-07-01,SC Cambuur,2026-12-13,pouletips
+2026-12-12,Ajax,Marc-André ter Stegen,marc-ter-stegen,blessure,,SC Cambuur,2026-12-13,pouletips
+2026-12-12,Ajax,Jorthy Mokio,jorthy-mokio,blessure,2027-03-22,SC Cambuur,2026-12-13,pouletips
+2026-12-12,Ajax,Caio Henrique Oliveira Silva,caio-henrique-oliveira-silva,blessure,,SC Cambuur,2026-12-13,pouletips
+2026-12-12,FC Groningen,Rijk Janse,rijk-janse,blessure,2027-07-01,Feyenoord,2026-12-13,pouletips
+2026-12-12,FC Groningen,Malcolm John Matarr Jeng,malcolm-john-matarr-jeng,blessure,2027-05-01,Feyenoord,2026-12-13,pouletips
+2026-12-12,FC Groningen,Travis Hearnes,travis-hearnes,blessure,,Feyenoord,2026-12-13,pouletips
+2026-12-12,FC Twente,Max Bruns,max-bruns,blessure,,Feyenoord,2026-12-20,pouletips
+2026-12-12,FC Twente,Wout Weghorst,wout-weghorst,blessure,,Feyenoord,2026-12-20,pouletips
+2026-12-12,FC Twente,Thomas van den Belt,thomas-van-den-belt,blessure,,Feyenoord,2026-12-20,pouletips
+2026-12-12,FC Twente,Aske Adelgaard,aske-adelgaard,blessure,,Feyenoord,2026-12-20,pouletips
+2026-12-12,FC Twente,Filip Erik Thorvaldsen,filip-erik-thorvaldsen,blessure,,Feyenoord,2026-12-20,pouletips
+2026-12-12,FC Twente,Lars Unnerstall,lars-unnerstall,blessure,,Feyenoord,2026-12-20,pouletips
+2026-12-12,FC Twente,Ruud Nijstad,ruud-nijstad,blessure,2027-03-01,Feyenoord,2026-12-20,pouletips
+2026-12-12,FC Twente,Bart van Rooij,bart-van-rooij,blessure,,Feyenoord,2026-12-20,pouletips
+2026-12-12,FC Utrecht,Ángel Alarcón Galiot,angel-alarcon-galiot,blessure,,Fortuna Sittard,2026-12-12,pouletips
+2026-12-12,Feyenoord,Jivayno Zinhagel,jivayno-zinhagel,blessure,,FC Groningen,2026-12-13,pouletips
+2026-12-12,Feyenoord,Tijme Wessels,tijme-wessels,blessure,,FC Groningen,2026-12-13,pouletips
+2026-12-12,Feyenoord,Thomas Beelen,thomas-beelen,schorsing,2027-01-29,FC Groningen,2026-12-13,pouletips
+2026-12-12,Feyenoord,Anis Hadj Moussa,anis-hadj-moussa,blessure,,FC Groningen,2026-12-13,pouletips
+2026-12-12,Feyenoord,Jordan Bos,jordan-bos,blessure,2027-01-01,FC Groningen,2026-12-13,pouletips
+2026-12-12,Feyenoord,Ayase Ueda,ayase-ueda,vertrokken,2027-06-30,FC Groningen,2026-12-13,pouletips
+2026-12-12,Fortuna Sittard,Edouard Michut,edouard-michut,blessure,,FC Utrecht,2026-12-12,pouletips
+2026-12-12,Fortuna Sittard,Yassin Oukili,yassin-oukili,blessure,,FC Utrecht,2026-12-12,pouletips
+2026-12-12,Fortuna Sittard,Mattijs Branderhorst,mattijs-branderhorst,blessure,,FC Utrecht,2026-12-12,pouletips
+2026-12-12,Fortuna Sittard,Philip Brittijn,philip-brittijn,blessure,,FC Utrecht,2026-12-12,pouletips
+2026-12-12,Fortuna Sittard,Daley Sinkgraven,daley-sinkgraven,blessure,,FC Utrecht,2026-12-12,pouletips
+2026-12-12,Fortuna Sittard,Ole ter Haar Romeny,ole-ter-haar-romeny,blessure,,FC Utrecht,2026-12-12,pouletips
+2026-12-12,Fortuna Sittard,Lequincio Zeefuik,lequincio-zeefuik,blessure,,FC Utrecht,2026-12-12,pouletips
+2026-12-12,Go Ahead Eagles,Dean Ruben James,dean-ruben-james,blessure,,sc Heerenveen,2026-12-12,pouletips
+2026-12-12,Go Ahead Eagles,Nick Marsman,sasha-panah,blessure,,sc Heerenveen,2026-12-12,pouletips
+2026-12-12,Go Ahead Eagles,Richonell Margaret,richonell-margaret,blessure,,sc Heerenveen,2026-12-12,pouletips
+2026-12-12,NEC,Tjaronn Chery,tjaronn-chery,blessure,,AZ,2026-12-13,pouletips
+2026-12-12,NEC,Philippe Sandler,philippe-sandler,blessure,,AZ,2026-12-13,pouletips
+2026-12-12,NEC,Bram Nuytinck,bram-nuytinck,blessure,,AZ,2026-12-13,pouletips
+2026-12-12,NEC,Emre Mor,emre-mor,blessure,,AZ,2026-12-13,pouletips
+2026-12-12,NEC,Perr Schuurs,p-schuurs,blessure,,AZ,2026-12-13,pouletips
+2026-12-12,NEC,Isak Hansen-Aaröen,isak-hansen-aaroen,schorsing,2027-01-29,AZ,2026-12-13,pouletips-tegengesproken
+2026-12-12,NEC,Freek Entius,freek-entius,schorsing,2027-01-29,AZ,2026-12-13,pouletips-tegengesproken
+2026-12-12,NEC,Ayodele Thomas,ayodele-thomas,schorsing,,AZ,2026-12-13,pouletips
+2026-12-12,PEC Zwolle,Givaro Renwarin,givaro-renwarin,blessure,,Excelsior,2026-12-12,pouletips
+2026-12-12,PSV,Mauro Jaqueson Júnior Ferreira dos Santos,mauro-jaqueson-junior-ferreira-dos-santos,blessure,2027-01-01,Telstar,2026-12-13,pouletips
+2026-12-12,PSV,Sami Ouaissa,sami-ouaissa,blessure,,Telstar,2026-12-13,pouletips
+2026-12-12,PSV,Adamo Nagalo,adamo-nagalo,schorsing,2027-01-28,Telstar,2026-12-13,pouletips
+2026-12-12,PSV,Jerdy Schouten,jerdy-schouten,blessure,2027-05-01,Telstar,2026-12-13,pouletips
+2026-12-12,PSV,Alassane Pléa,alassane-plea,schorsing,2027-01-28,Telstar,2026-12-13,pouletips
+2026-12-12,SC Cambuur,Jamal Amofa,jamal-amofa,blessure,2027-10-12,Ajax,2026-12-13,pouletips
+2026-12-12,SC Cambuur,Jasper Meijster,jasper-meijster,blessure,,Ajax,2026-12-13,pouletips
+2026-12-12,SC Cambuur,Damian Westerhof,damian-westerhof,blessure,,Ajax,2026-12-13,pouletips-tegengesproken
+2026-12-12,SC Cambuur,Skye Vink,s-vink,blessure,,Ajax,2026-12-13,pouletips
+2026-12-12,SC Cambuur,Jorn Berkhout,jorn-berkhout,blessure,,Ajax,2026-12-13,pouletips-tegengesproken
+2026-12-12,Sparta Rotterdam,Michael Brouwer,michael-brouwer,blessure,,Fortuna Sittard,2026-12-19,pouletips
+2026-12-12,Sparta Rotterdam,Teo Quintero León,teo-quintero-leon,blessure,2027-01-01,Fortuna Sittard,2026-12-19,pouletips
+2026-12-12,Telstar,Jelani Seedorf,jelani-seedorf,blessure,,PSV,2026-12-13,pouletips
+2026-12-12,Willem II,Justin Hoogma,justin-hoogma,blessure,,ADO Den Haag,2026-12-13,pouletips
+2026-12-12,Willem II,Finn Stam,finn-stam,blessure,,ADO Den Haag,2026-12-13,pouletips
+2026-12-12,Willem II,Uriël van Aalst,uriel-van-aalst,blessure,,ADO Den Haag,2026-12-13,pouletips

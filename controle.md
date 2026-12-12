@@ -1,12 +1,12 @@
 # Controle scrape — MET WAARSCHUWINGEN
 
-Uitgevoerd 2026-12-11. 0 fout(en), 2 waarschuwing(en), 34 controles.
+Uitgevoerd 2026-12-12. 0 fout(en), 2 waarschuwing(en), 34 controles.
 
 ## Waarschuwingen
 
 - **clubs.csv** — ronde 15: 16/18 clubs met uitslag  
   uitgesteld duel of een gemiste wedstrijd
-- **versheid** — spelers_seizoen.csv loopt achter (2026-12-07 tegen 2026-12-11)  
+- **versheid** — spelers_seizoen.csv loopt achter (2026-12-07 tegen 2026-12-12)  
   normaal bij een lichte run, verdacht na een volledige
 
 ## Metingen
@@ -14,7 +14,7 @@ Uitgevoerd 2026-12-11. 0 fout(en), 2 waarschuwing(en), 34 controles.
 | Meting | Waarde |
 |---|---|
 | afwezigen_clubs | 16 |
-| afwezigen_laatste | 65 |
+| afwezigen_laatste | 66 |
 | clubs_eerstvolgende_met_xg | 2 van 2 |
 | clubs_eerstvolgende_ronde | 15 |
 | clubs_gespeeld_met_xg | 106 van 268 |
@@ -27,7 +27,7 @@ Uitgevoerd 2026-12-11. 0 fout(en), 2 waarschuwing(en), 34 controles.
 | clubs_volledige_ronden | 14 |
 | dagen_oud | 0 |
 | minuten_onzichtbaar_voor_model | 0 |
-| nieuwste_ophaaldatum | 2026-12-11 |
+| nieuwste_ophaaldatum | 2026-12-12 |
 | opstellingen_clubs | 18 |
 | opstellingen_kansen_gevuld | 22 |
 | opstellingen_kansen_verschillend | 19 |
@@ -35,9 +35,9 @@ Uitgevoerd 2026-12-11. 0 fout(en), 2 waarschuwing(en), 34 controles.
 | prijzen_goedkoopste15 | 15.0 |
 | prijzen_koppelgraad | 477 van 508 (94%) |
 | prijzen_spelers | 508 |
-| rijen_afwezigen.csv | 998 |
+| rijen_afwezigen.csv | 1064 |
 | rijen_clubs.csv | 612 |
-| rijen_opstellingen.csv | 3366 |
+| rijen_opstellingen.csv | 3564 |
 | rijen_prijzen.csv | 508 |
 | rijen_spelers.csv | 5655 |
 | rijen_spelers_seizoen.csv | 6608 |
@@ -86,4 +86,4 @@ Uitgevoerd 2026-12-11. 0 fout(en), 2 waarschuwing(en), 34 controles.
 | OK | prijzen.csv | vijftien goedkoopste spelers kosten 15.00 |
 | OK | prijzen.csv | 477 van de 508 prijsrijen koppelt aan een gescrapete speler (94%) |
 | OK | versheid | nieuwste gegevens zijn 0 dag(en) oud |
-| WAARSCHUWING | versheid | spelers_seizoen.csv loopt achter (2026-12-07 tegen 2026-12-11) |
+| WAARSCHUWING | versheid | spelers_seizoen.csv loopt achter (2026-12-07 tegen 2026-12-12) |
