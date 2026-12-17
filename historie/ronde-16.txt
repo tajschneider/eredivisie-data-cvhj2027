@@ -10,25 +10,23 @@ Clubratings uit 162 wedstrijden met marktnotering (thuisvoordeel x1.21)
   Mattijs Branderhorst (Fortuna Sittard): pouletips zegt blessure, tweede bron zegt fit -> telt als beschikbaar
   Isak Hansen-Aaröen (NEC): pouletips zegt schorsing, tweede bron zegt fit -> telt als beschikbaar
   Freek Entius (NEC): pouletips zegt schorsing, tweede bron zegt fit -> telt als beschikbaar
-  4 speler(s) met voldoende speeltijd uitgesloten op afwezigen.csv (waren anders koopbaar):
-    Aske Adelgaard            FC Twente        blessure
-    Bart van Rooij            FC Twente        blessure
+  1 speler(s) met voldoende speeltijd uitgesloten op afwezigen.csv (waren anders koopbaar):
     Oussama Targhalline       Feyenoord        blessure
-    Wout Weghorst             FC Twente        blessure
-283 spelers met voldoende speeltijd in de pool
-  spelerstats gekoppeld: 271/283 spelers uit de pool (spelerstats.csv bevat 387 spelers)
+266 spelers met voldoende speeltijd in de pool
+  spelerstats gekoppeld: 255/266 spelers uit de pool (spelerstats.csv bevat 387 spelers)
+Zonder recente speeltijd (E=0): Tyrone Owusu
 
 AFWEZIG IN JE SELECTIE (E=0, de zoeker wil ze er dus uit):
     Ruud Nijstad (blessure, terug 2027-03-01)
 
 GEBLESSEERD IN JE SELECTIE (vlag in prijzen.csv):
     Ruud Nijstad (tot en met 1 maart)
+    Tyrone Owusu (duur onbekend)
 
 UIT DE VERMOEDELIJKE ELF, IN JOUW SELECTIE (de verwachting hieronder rekent hier NIET mee):
     Gjivai Zechiël            Feyenoord        begon 5/5 recent, staat nu niet in de vermoedelijke elf
-    Tyrone Owusu              Telstar          begon 4/4 recent, staat nu niet in de vermoedelijke elf
 
-OPSTELLING NU (zonder transfers)  3-4-3   verwacht 5.3 punten   kosten EUR 30.30
+OPSTELLING NU (zonder transfers)  3-4-3   verwacht 5.3 punten   kosten EUR 30.35
   Keeper       Stijn van Gassel          Excelsior        EUR 1.80  E  2.41
   Verdediging  Sekou Sylla               ADO Den Haag     EUR 1.50  E  1.64
   Verdediging  Marvin Young              Sparta Rotterdam EUR 1.80  E  1.20
@@ -36,7 +34,7 @@ OPSTELLING NU (zonder transfers)  3-4-3   verwacht 5.3 punten   kosten EUR 30.30
   Middenveld   Julian Brandt             Ajax             EUR 2.80  E  0.00
   Middenveld   Gjivai Zechiël            Feyenoord        EUR 2.00  E  0.00
   Middenveld   Mohamed Ihattaren         Fortuna Sittard  EUR 2.00  E  0.00
-  Middenveld   Tyrone Owusu              Telstar          EUR 1.20  E  0.00
+  Middenveld   Tyrone Owusu              Telstar          EUR 1.25  E  0.00
   Aanval       Brynjólfur Willumsson     FC Groningen     EUR 1.80  E  0.00
   Aanval       Ruben van Bommel          PSV              EUR 3.20  E  0.00
   Aanval       Jacob Trenskow            sc Heerenveen    EUR 2.20  E  0.00
@@ -68,7 +66,7 @@ BESTE 1 TRANSFER(S)
     UIT  Brynjólfur Willumsson     FC Groningen     EUR 1.80  E  0.00
     IN   Marco Rente               FC Groningen     EUR 2.20  E  0.00  << niet in de vermoedelijke elf
 
-OPSTELLING NA DE GEADVISEERDE TRANSFERS (dit opstellen)  3-4-3   verwacht 8.5 punten   kosten EUR 30.30
+OPSTELLING NA DE GEADVISEERDE TRANSFERS (dit opstellen)  3-4-3   verwacht 8.5 punten   kosten EUR 30.35
   Keeper       Stijn van Gassel          Excelsior        EUR 1.80  E  2.41
   Verdediging  Robin Pröpper             FC Twente        EUR 2.00  E  3.21
   Verdediging  Sekou Sylla               ADO Den Haag     EUR 1.50  E  1.64
@@ -76,7 +74,7 @@ OPSTELLING NA DE GEADVISEERDE TRANSFERS (dit opstellen)  3-4-3   verwacht 8.5 pu
   Middenveld   Julian Brandt             Ajax             EUR 2.80  E  0.00
   Middenveld   Gjivai Zechiël            Feyenoord        EUR 2.00  E  0.00
   Middenveld   Mohamed Ihattaren         Fortuna Sittard  EUR 2.00  E  0.00
-  Middenveld   Tyrone Owusu              Telstar          EUR 1.20  E  0.00
+  Middenveld   Tyrone Owusu              Telstar          EUR 1.25  E  0.00
   Aanval       Brynjólfur Willumsson     FC Groningen     EUR 1.80  E  0.00
   Aanval       Ruben van Bommel          PSV              EUR 3.20  E  0.00
   Aanval       Jacob Trenskow            sc Heerenveen    EUR 2.20  E  0.00

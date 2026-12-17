@@ -19,7 +19,7 @@ ADO Den Haag,Luka Reischl,Forward,1.50,luka-reischl,,0,duur onbekend,0.0
 ADO Den Haag,Nigel Thomas,Forward,1.20,nigel-thomas,,1,,
 ADO Den Haag,Yannick Eduardo,Forward,1.50,yannick-eduardo,,0,,32.0
 ADO Den Haag,Caleb Kramer,Goalkeeper,1.00,caleb-kramer,,1,,0.0
-ADO Den Haag,Kilian Nikièma,Goalkeeper,1.50,kilian-nikiema,bank,0,,15.0
+ADO Den Haag,Kilian Nikièma,Goalkeeper,1.50,kilian-nikiema,,0,,15.0
 ADO Den Haag,Niclas Thiede,Goalkeeper,1.20,niclas-thiede,,1,,0.0
 ADO Den Haag,Sem Eekhout,Goalkeeper,1.00,sem-eekhout,,1,,0.0
 ADO Den Haag,Finn de Bruin,Midfielder,1.20,finn-de-bruin,,0,,0.0
@@ -36,7 +36,7 @@ AZ,Rion Ichihara,Defender,1.80,rion-ichihara,,0,,3.0
 AZ,Seiya Maikuma,Defender,2.00,seiya-maikuma,,0,,34.0
 AZ,Wesley Hoedt,Defender,2.00,wesley-hoedt,,1,,4.0
 AZ,Wouter Goes,Defender,2.20,wouter-goes,,0,,31.0
-AZ,Ayoub Oufkir,Forward,1.80,ayoub-oufkir,,0,,33.0
+AZ,Ayoub Oufkir,Forward,1.80,ayoub-oufkir,,0,duur onbekend,33.0
 AZ,Bendegúz Kovács,Forward,1.20,bendeguz-kovacs,,0,,8.0
 AZ,Jizz Hornkamp,Forward,2.00,jizz-hornkamp,,0,duur onbekend,19.0
 AZ,Julian Oerip,Forward,1.20,julian-oerip,,1,,
@@ -44,7 +44,7 @@ AZ,Mexx Meerdink,Forward,2.50,mexx-meerdink,,0,,69.0
 AZ,Ro-Zangelo Daal,Forward,2.00,ro-zangelo-daal,,0,,60.0
 AZ,Wassim Bouziane,Forward,1.20,wassim-bouziane,,0,,5.0
 AZ,Weslley Patati,Forward,2.00,weslley-patati,,0,,19.0
-AZ,Hobie Verhulst,Goalkeeper,1.80,hobie-verhulst,,0,geschorst tot en met 29 januari,0.0
+AZ,Hobie Verhulst,Goalkeeper,1.80,hobie-verhulst,,0,,0.0
 AZ,Ismail Ka,Goalkeeper,1.50,ismail-ka,,1,,
 AZ,Jari De Busser,Goalkeeper,2.20,jari-de-busser,,0,,42.0
 AZ,Jeroen Zoet,Goalkeeper,2.00,jeroen-zoet,,0,duur onbekend,
@@ -61,8 +61,8 @@ AZ,Valdemar Byskov,Midfielder,2.00,valdemar-byskov,,1,,21.0
 Ajax,Aaron Bouwman,Defender,2.50,aaron-bouwman,,0,,44.0
 Ajax,Anton Gaaei,Defender,2.50,anton-gaaei,,0,,13.0
 Ajax,Caio Henrique,Defender,2.50,caio-henrique,,1,,21.0
-Ajax,Daley Blind,Defender,2.50,daley-blind,,1,,7.0
-Ajax,Dies Janse,Defender,2.00,dies-janse,,0,,24.0
+Ajax,Daley Blind,Defender,2.50,daley-blind,,1,duur onbekend,7.0
+Ajax,Dies Janse,Defender,2.00,dies-janse,,0,duur onbekend,24.0
 Ajax,Jofre Torrents,Defender,2.20,jofre-torrents,,1,,12.0
 Ajax,Lucas Rosa,Defender,2.20,lucas-rosa,,0,,36.0
 Ajax,Owen Wijndal,Defender,2.00,owen-wijndal,,0,tot en met 1 juli,26.0
@@ -83,8 +83,8 @@ Ajax,Julian Brandt,Midfielder,2.80,julian-brandt,basis,0,,112.0
 Ajax,Oscar Gloukh,Midfielder,2.80,oscar-gloukh,,0,,61.0
 Ajax,Rayane Bounida,Midfielder,2.00,rayane-bounida,,0,,30.0
 Ajax,Sofyan Amrabat,Midfielder,2.20,sofyan-amrabat,,1,,25.0
-Ajax,Steven Berghuis,Midfielder,2.50,steven-berghuis,,0,,37.0
-Excelsior,Casper Widell,Defender,1.50,casper-widell,basis,0,,46.0
+Ajax,Steven Berghuis,Midfielder,2.50,steven-berghuis,,0,duur onbekend,37.0
+Excelsior,Casper Widell,Defender,1.50,casper-widell,,0,duur onbekend,46.0
 Excelsior,Eric da Silva Moreira,Defender,1.20,eric-da-silva-moreira,,1,,23.0
 Excelsior,Guilliano Cairo,Defender,1.00,giulliano-cairo,,0,,12.0
 Excelsior,Jan Plug,Defender,1.50,jan-plug,,0,,26.0
@@ -95,18 +95,18 @@ Excelsior,Rick Meissen,Defender,1.50,rick-meissen,,0,,39.0
 Excelsior,Simon Janssen,Defender,1.20,simon-janssen,,0,,26.0
 Excelsior,Alireza Jahanbakhsh,Forward,1.80,alireza-jahanbakhsh,,1,,8.0
 Excelsior,Aymen Sliti,Forward,1.50,aymen-sliti,,0,,54.0
-Excelsior,David Garden,Forward,1.20,david-garden,,0,,32.0
+Excelsior,David Garden,Forward,1.20,david-garden,,0,duur onbekend,32.0
 Excelsior,Mario Domínguez,Forward,1.50,mario-dominguez,,1,,19.0
 Excelsior,Nesto Groen,Forward,1.00,nesto-groen,,0,,11.0
 Excelsior,Ágúst Orri Thorsteinsson,Forward,1.50,agust-orri-thorsteinsson,,1,,17.0
 Excelsior,Celton Biai,Goalkeeper,1.20,celton-biai,,0,,0.0
-Excelsior,Stijn van Gassel,Goalkeeper,1.80,stijn-van-gassel,,0,,45.0
+Excelsior,Stijn van Gassel,Goalkeeper,1.80,stijn-van-gassel,bank,0,,45.0
 Excelsior,Tijmen Holla,Goalkeeper,1.00,tijmen-holla,,0,,0.0
 Excelsior,Daniel van Vianen,Midfielder,1.20,daniel-van-vianen,,0,,9.0
 Excelsior,Ilano Silva Timas,Midfielder,1.50,ilano-silva-timas,,0,,20.0
 Excelsior,Irakli Yegoian,Midfielder,1.80,irakli-yegoian,,0,,56.0
 Excelsior,Lennard Hartjes,Midfielder,1.20,lennard-hartjes,,0,,22.0
-Excelsior,Noah Naujoks,Midfielder,1.80,noah-naujoks,,0,,25.0
+Excelsior,Noah Naujoks,Midfielder,1.80,noah-naujoks,,0,duur onbekend,25.0
 Excelsior,Valentin Sulzbacher,Midfielder,1.20,valentin-sulzbacher,,1,,3.0
 Excelsior,Yacqub Finey,Midfielder,1.50,y-finey,,1,,0.0
 FC Groningen,Elvis van der Laan,Defender,1.00,elvis-van-der-laan,,1,,7.0
@@ -137,8 +137,8 @@ FC Groningen,Pelle Clement,Midfielder,1.80,pelle-clement,,0,,29.0
 FC Groningen,Tika de Jonge,Midfielder,1.80,tika-de-jonge,,0,,20.0
 FC Groningen,Travis Hernes,Midfielder,1.20,travis-hernes,,0,,5.0
 FC Groningen,Tygo Land,Midfielder,1.80,tygo-land,,0,,36.0
-FC Twente,Aske Adelgaard,Defender,1.50,aske-adelgaard,,0,,39.0
-FC Twente,Bart van Rooij,Defender,2.50,bart-van-rooij,,0,,46.0
+FC Twente,Aske Adelgaard,Defender,1.50,aske-adelgaard,,0,duur onbekend,39.0
+FC Twente,Bart van Rooij,Defender,2.50,bart-van-rooij,,0,duur onbekend,46.0
 FC Twente,Björn Titulaer,Defender,1.00,bjorn-titulaer,,1,,
 FC Twente,Jip Meilink,Defender,1.00,jip-meilink,,1,,
 FC Twente,Juliën Mesbahi,Defender,1.00,julien-mesbahi,,0,,
@@ -154,7 +154,7 @@ FC Twente,Marko Pjaca,Forward,2.00,marko-pjaca,,0,,54.0
 FC Twente,Naci Ünüvar,Forward,1.80,naci-unuvar,,0,,0.0
 FC Twente,Nigel Groenewald,Forward,1.20,nigel-groenewald,,1,,
 FC Twente,Sondre Ørjasæter,Forward,2.20,sondre-rjaster,,0,,58.0
-FC Twente,Wout Weghorst,Forward,2.80,wout-weghorst,basis,0,,73.0
+FC Twente,Wout Weghorst,Forward,2.80,wout-weghorst,,0,duur onbekend,73.0
 FC Twente,Issam El Maach,Goalkeeper,1.20,issam-el-maach,,1,,
 FC Twente,Joël Drommel,Goalkeeper,2.00,joel-drommel,,0,,42.0
 FC Twente,Lars Unnerstall,Goalkeeper,2.50,lars-unnerstall,,0,duur onbekend,23.0
@@ -164,7 +164,7 @@ FC Twente,Benjamin Nagel,Midfielder,1.00,benjamin-nagel,,1,,0.0
 FC Twente,Daouda Weidmann,Midfielder,1.80,daouda-weidmann,,0,,48.0
 FC Twente,Gijs Besselink,Midfielder,1.20,gijs-besselink,,0,,0.0
 FC Twente,Jordy Bawuah,Midfielder,1.50,jordy-bawuah,,0,,17.0
-FC Twente,Kristian Hlynsson,Midfielder,2.80,kristian-hlynsson,,0,,16.0
+FC Twente,Kristian Hlynsson,Midfielder,2.80,kristian-hlynsson,basis,0,,16.0
 FC Twente,Ramiz Zerrouki,Midfielder,2.00,ramiz-zerrouki,,0,,44.0
 FC Twente,Thomas van den Belt,Midfielder,2.00,thomas-van-den-belt,,0,duur onbekend,35.0
 FC Twente,Younes Taha,Midfielder,2.00,younes-taha,,0,,49.0
@@ -174,10 +174,10 @@ FC Utrecht,Guus Offerhaus,Defender,1.80,guus-offerhaus,,0,,-4.0
 FC Utrecht,Jakov Medic,Defender,1.80,jakov-medic,,1,,7.0
 FC Utrecht,Jamie Schuldes,Defender,1.20,jamie-schuldes,,1,,
 FC Utrecht,Kevin Paredes,Defender,1.80,kevin-paredes,,0,,7.0
-FC Utrecht,Matisse Didden,Defender,1.80,matisse-didden,,0,,35.0
+FC Utrecht,Matisse Didden,Defender,1.80,matisse-didden,bank,0,,35.0
 FC Utrecht,Neville Ogidi Nwankwo,Defender,1.50,neville-ogidi-nwankwo,,0,,1.0
 FC Utrecht,Niklas Vesterlund,Defender,1.80,niklas-vesterlund,,0,,22.0
-FC Utrecht,Per Kloosterboer,Defender,1.00,per-kloosterboer,,0,,8.0
+FC Utrecht,Per Kloosterboer,Defender,1.00,per-kloosterboer,,0,duur onbekend,8.0
 FC Utrecht,Siebe Horemans,Defender,2.00,siebe-horemans,,0,,15.0
 FC Utrecht,Viggo Plantinga,Defender,1.00,viggo-plantinga,,1,,
 FC Utrecht,Adrian Blake,Forward,1.80,adrian-blake,,0,,28.0
@@ -207,13 +207,13 @@ Feyenoord,Jeremiah St. Juste,Defender,2.00,jeremiah-st-juste,,0,,32.0
 Feyenoord,Jordan Bos,Defender,3.20,jordan-bos,,0,,
 Feyenoord,Mats Deijl,Defender,2.20,mats-deijl,,0,,9.0
 Feyenoord,Mika Mármol,Defender,2.50,mika-marmol,,1,,56.0
-Feyenoord,Thomas Beelen,Defender,1.80,thomas-beelen,,1,geschorst tot en met 29 januari,
+Feyenoord,Thomas Beelen,Defender,1.80,thomas-beelen,,1,,
 Feyenoord,Tijme Wessels,Defender,1.50,tijme-wessels,,1,duur onbekend,6.0
 Feyenoord,Tsuyoshi Watanabe,Defender,2.80,tsuyoshi-watanabe,,0,,23.0
 Feyenoord,Anis Hadj Moussa,Forward,3.00,anis-hadj-moussa,,0,,69.0
 Feyenoord,Gaoussou Diarra,Forward,2.00,gaoussou-diarra,,0,,32.0
 Feyenoord,Gonçalo Borges,Forward,2.00,goncalo-borges,,0,,1.0
-Feyenoord,Jivayno Zinhagel,Forward,1.50,jivayno-zinhagel,,0,duur onbekend,12.0
+Feyenoord,Jivayno Zinhagel,Forward,1.50,jivayno-zinhagel,,0,,12.0
 Feyenoord,Nacho Ferri,Forward,2.50,nacho-ferri,,1,,60.0
 Feyenoord,Shaqueel van Persie,Forward,2.00,shaqueel-van-persie,,0,,15.0
 Feyenoord,Florian Kastenmeier,Goalkeeper,2.00,florian-kastenmeier,,1,,1.0
@@ -231,7 +231,7 @@ Feyenoord,Tobias van den Elshout,Midfielder,1.80,tobias-van-den-elshout,,0,,14.0
 Fortuna Sittard,Ivo Pinto,Defender,1.80,ivo-pinto,,0,,37.0
 Fortuna Sittard,Iván Márquez,Defender,1.80,ivan-marquez,,0,,12.0
 Fortuna Sittard,Jasper Dahlhaus,Defender,1.50,jasper-dahlhaus,,0,,35.0
-Fortuna Sittard,Justin Hubner,Defender,1.50,justin-hubner,,0,,37.0
+Fortuna Sittard,Justin Hubner,Defender,1.50,justin-hubner,,0,duur onbekend,37.0
 Fortuna Sittard,Kevin van Burgsteden,Defender,1.20,kevin-van-burgsteden,,1,,0.0
 Fortuna Sittard,Rodrigo Guth,Defender,1.80,rodrigo-guth,,1,,39.0
 Fortuna Sittard,Siebe Wylin,Defender,1.20,siebe-wylin,,1,,13.0
@@ -239,16 +239,16 @@ Fortuna Sittard,Syb van Ottele,Defender,1.50,syb-van-ottele,,0,,30.0
 Fortuna Sittard,Anthony Descotte,Forward,1.80,anthony-descotte,,0,,54.0
 Fortuna Sittard,David Stockbrink,Forward,1.00,david-stockbrink,,1,,
 Fortuna Sittard,Kristoffer Peterson,Forward,1.80,kristoffer-peterson,,0,,13.0
-Fortuna Sittard,Lequincio Zeefuik,Forward,1.80,lequincio-zeefuik,,0,duur onbekend,30.0
+Fortuna Sittard,Lequincio Zeefuik,Forward,1.80,lequincio-zeefuik,,0,,30.0
 Fortuna Sittard,Ole Romeny,Forward,1.50,ole-romeny,,1,,8.0
 Fortuna Sittard,Kaylen Reitmaier,Goalkeeper,1.20,kaylen,,1,,0.0
 Fortuna Sittard,Luuk Koopmans,Goalkeeper,1.50,luuk-koopmans,,0,,14.0
-Fortuna Sittard,Mattijs Branderhorst,Goalkeeper,1.80,mattijs-branderhorst,,0,duur onbekend,30.0
+Fortuna Sittard,Mattijs Branderhorst,Goalkeeper,1.80,mattijs-branderhorst,,0,,30.0
 Fortuna Sittard,Ramazan Bayram,Goalkeeper,1.00,ramazan-bayram,,1,,
 Fortuna Sittard,Alhaji Bah,Midfielder,1.00,alhaji-bah,,1,,
 Fortuna Sittard,Edouard Michut,Midfielder,1.50,edouard-michut,,0,,29.0
 Fortuna Sittard,Gani Buyukhan,Midfielder,1.20,gani-buyukhan,,0,,1.0
-Fortuna Sittard,Mohamed Ihattaren,Midfielder,2.00,mohamed-ihattaren,basis,0,,60.0
+Fortuna Sittard,Mohamed Ihattaren,Midfielder,2.00,mohamed-ihattaren,bank,0,,60.0
 Fortuna Sittard,Moussa Gbemou,Midfielder,1.00,moussa-gbemou,,0,,-1.0
 Fortuna Sittard,Nick de Groot,Midfielder,1.20,nick-de-groot,,0,,24.0
 Fortuna Sittard,Philip Brittijn,Midfielder,1.50,philip-brittijn,,0,duur onbekend,36.0
@@ -272,8 +272,8 @@ Go Ahead Eagles,Mathis Suray,Forward,2.20,mathis-suray,,0,,67.0
 Go Ahead Eagles,Ofosu Boakye,Forward,1.00,ofosu-boakye,,0,,0.0
 Go Ahead Eagles,Oskar Sivertsen,Forward,1.20,oskar-sivertsen,,0,,15.0
 Go Ahead Eagles,Richonell Margaret,Forward,1.50,richonell-margaret,,0,duur onbekend,4.0
-Go Ahead Eagles,Stefán Ingi Sigurdarson,Forward,1.80,stefan-ingi-sigurdarson,,0,,43.0
-Go Ahead Eagles,Søren Tengstedt,Forward,1.80,sren-tengstedt,bank,0,,98.0
+Go Ahead Eagles,Stefán Ingi Sigurdarson,Forward,1.80,stefan-ingi-sigurdarson,,0,duur onbekend,43.0
+Go Ahead Eagles,Søren Tengstedt,Forward,1.80,sren-tengstedt,basis,0,,98.0
 Go Ahead Eagles,Thibo Baeten,Forward,1.50,thibo-baeten,,0,,11.0
 Go Ahead Eagles,Victor Edvardsen,Forward,2.00,victor-edvardsen,,0,,58.0
 Go Ahead Eagles,Kjetil Haug,Goalkeeper,1.50,kjetil-haug,,1,,14.0
@@ -291,7 +291,7 @@ NEC,Deveron Fonville,Defender,2.00,deveron-fonville,,0,,28.0
 NEC,Gabriel Brás,Defender,1.80,gabriel-bras,,1,,3.0
 NEC,Perr Schuurs,Defender,2.00,p-schuurs,,1,duur onbekend,36.0
 NEC,Philippe Sandler,Defender,2.00,philippe-sandler,,0,duur onbekend,1.0
-NEC,Tobias Storm,Defender,1.80,t-storm,,1,,8.0
+NEC,Tobias Storm,Defender,1.80,t-storm,,1,duur onbekend,8.0
 NEC,Ayodele Thomas,Forward,1.80,ayodele-thomas,,0,,-1.0
 NEC,Bryan Linssen,Forward,2.50,bryan-linssen,,0,,19.0
 NEC,Clement Bischoff,Forward,2.00,clement-bischoff,,1,,33.0
@@ -299,7 +299,7 @@ NEC,Dusan Tadic,Forward,2.50,dusan-tadic,,1,,37.0
 NEC,Emre Mor,Forward,2.20,emre-mor,,1,duur onbekend,
 NEC,Kaj Sierhuis,Forward,2.00,kaj-sierhuis,,0,,20.0
 NEC,Kevin Kers,Forward,1.00,kevin-kers,,0,,30.0
-NEC,Freek Entius,Goalkeeper,1.00,freek-entius,,1,geschorst tot en met 29 januari,0.0
+NEC,Freek Entius,Goalkeeper,1.00,freek-entius,,1,,0.0
 NEC,Gonzalo Crettaz,Goalkeeper,2.20,gonzalo-crettaz,basis,0,,28.0
 NEC,Joep Geneste,Goalkeeper,1.20,joep-geneste,,1,,0.0
 NEC,Nikolas Polster,Goalkeeper,1.80,nikolas-polster,,1,,2.0
@@ -335,10 +335,10 @@ PEC Zwolle,Gabriël Reiziger,Midfielder,1.20,gabriel-reiziger,,0,,1.0
 PEC Zwolle,Gilles van der Wal,Midfielder,1.20,gilles-van-der-wal,,1,,4.0
 PEC Zwolle,Givaro Rahajaän,Midfielder,1.00,givaro-rahajaan,,1,,
 PEC Zwolle,Jadiel Pereira da Gama,Midfielder,1.20,jadiel-pereira-da-gama,,0,,0.0
-PEC Zwolle,Nick Fichtinger,Midfielder,1.50,nick-fichtinger,,0,,6.0
+PEC Zwolle,Nick Fichtinger,Midfielder,1.50,nick-fichtinger,,0,duur onbekend,6.0
 PEC Zwolle,Odysseus Velanas,Midfielder,1.80,odysseus-velanas,,0,,4.0
-PEC Zwolle,Ryan Thomas,Midfielder,1.50,ryan-thomas,,0,,13.0
-PEC Zwolle,Thijs Oosting,Midfielder,2.00,thijs-oosting,bank,0,,38.0
+PEC Zwolle,Ryan Thomas,Midfielder,1.50,ryan-thomas,,0,duur onbekend,13.0
+PEC Zwolle,Thijs Oosting,Midfielder,2.00,thijs-oosting,,0,,38.0
 PEC Zwolle,Tobias Sommer,Midfielder,1.50,t-sommer,,1,,11.0
 PSV,Adamo Nagalo,Defender,1.80,adamo-nagalo,,1,duur onbekend,
 PSV,Armando Obispo,Defender,2.50,armando-obispo,,0,,33.0
@@ -380,8 +380,8 @@ SC Cambuur,Lucas Jetten,Defender,1.20,lucas-jetten,,0,,1.0
 SC Cambuur,Morgan Costarelli,Defender,1.20,morgan-costarelli,,1,,48.0
 SC Cambuur,Danyello Look,Forward,1.20,danyello-look,,0,,
 SC Cambuur,Fabian Kvam,Forward,1.20,f-kvam,,0,,16.0
-SC Cambuur,Ilyes Hamache,Forward,1.50,ilyes-hamache,,1,,64.0
-SC Cambuur,Nicolas Binder,Forward,1.20,nicolas-binder,,0,,55.0
+SC Cambuur,Ilyes Hamache,Forward,1.50,ilyes-hamache,,1,duur onbekend,64.0
+SC Cambuur,Nicolas Binder,Forward,1.20,nicolas-binder,bank,0,,55.0
 SC Cambuur,Sami Bouhoudane,Forward,1.20,sami-bouhoudane,,0,,14.0
 SC Cambuur,Skye Vink,Forward,1.50,s-vink,,0,duur onbekend,7.0
 SC Cambuur,Wiebe Kooistra,Forward,1.20,wiebe-kooistra,,0,,4.0
@@ -394,7 +394,7 @@ SC Cambuur,Damian Westerhof,Midfielder,1.00,damian-westerhof,,1,,0.0
 SC Cambuur,Ethan Apkakou,Midfielder,1.20,ethan-apkakou,,0,,4.0
 SC Cambuur,Iwan Henstra,Midfielder,1.20,iwan-henstra,,0,,21.0
 SC Cambuur,Mathieu Maertens,Midfielder,1.80,mathieu-maertens,,1,,4.0
-SC Cambuur,Nicky Souren,Midfielder,1.50,nicky-souren,,0,,21.0
+SC Cambuur,Nicky Souren,Midfielder,1.50,nicky-souren,,0,duur onbekend,21.0
 SC Cambuur,Rafik El Arguioui,Midfielder,1.50,rafik-el-arguioui,,0,,78.0
 SC Cambuur,Rik Mulders,Midfielder,1.50,rik-mulders,,0,,11.0
 SC Cambuur,Wiebe van der Heide,Midfielder,1.00,wiebe-van-der-heide,,0,,0.0
@@ -423,7 +423,7 @@ Sparta Rotterdam,Jens Toornstra,Midfielder,1.80,jens-toornstra,,0,,28.0
 Sparta Rotterdam,Julian Baas,Midfielder,1.50,julian-baas,,0,,6.0
 Sparta Rotterdam,Robin van Cruijsen,Midfielder,1.80,robin-van-cruijsen,,0,,19.0
 Sparta Rotterdam,Shunsuke Mito,Midfielder,2.00,shunsuke-mito,,0,,18.0
-Telstar,Abdelnour Soualhia,Defender,1.20,abdelnour-soualhia,bank,1,,43.0
+Telstar,Abdelnour Soualhia,Defender,1.20,abdelnour-soualhia,basis,1,,43.0
 Telstar,Abdelraffie Benzzine,Defender,1.00,abdelraffie-benzzine,,1,,
 Telstar,Gerald Alders,Defender,1.50,gerald-alders,,0,,4.0
 Telstar,Jeff Hardeveld,Defender,2.00,jeff-hardeveld,,0,,12.0
@@ -432,7 +432,7 @@ Telstar,Nigel Ogidi Nwankwo,Defender,1.20,nigel-ogidi-nwankwo,,0,,0.0
 Telstar,Prince Aning,Defender,1.20,prince-aning,,1,,10.0
 Telstar,Sem Valk,Defender,1.50,sem-valk,,0,,22.0
 Telstar,Yamano Olfers,Defender,1.00,yamano-olfers,,1,,
-Telstar,Emirhan Demircan,Forward,1.50,emirhan-demircan,,0,,5.0
+Telstar,Emirhan Demircan,Forward,1.50,emirhan-demircan,,0,duur onbekend,5.0
 Telstar,Fabiano Rust,Forward,1.00,fabiano-rust,,1,,3.0
 Telstar,Fofin Turay,Forward,1.20,fofin-turay,,0,,3.0
 Telstar,Jelani Seedorf,Forward,1.20,jelani-seedorf,,0,duur onbekend,4.0
@@ -442,13 +442,13 @@ Telstar,Rui Mendes,Forward,1.50,rui-mendes,,0,,22.0
 Telstar,Daan Reiziger,Goalkeeper,1.20,daan-reiziger,,0,,0.0
 Telstar,Finn Mulder,Goalkeeper,1.00,finn-mulder,,1,,0.0
 Telstar,Ronald Koeman,Goalkeeper,1.80,ronald-koeman-jr,,0,,21.0
-Telstar,Gabi Caschili,Midfielder,1.20,gabi-caschili,,1,,7.0
+Telstar,Gabi Caschili,Midfielder,1.20,gabi-caschili,,1,duur onbekend,7.0
 Telstar,Harrie Kuster,Midfielder,1.50,harrie-kuster,,0,,0.0
 Telstar,Isaiah Ahmed,Midfielder,1.20,isaiah-ahmed,,0,,0.0
 Telstar,Nils Rossen,Midfielder,1.50,nils-rossen,,0,,11.0
 Telstar,Noach Shenkman,Midfielder,1.00,noach-shenkman,,0,,20.0
 Telstar,Rojendro Oudsten,Midfielder,1.20,rojendro-oudsten,,0,,5.0
-Telstar,Tyrone Owusu,Midfielder,1.20,tyrone-owusu,,0,,50.0
+Telstar,Tyrone Owusu,Midfielder,1.20,tyrone-owusu,,0,duur onbekend,50.0
 Willem II,Alessandro Ciranni,Defender,1.20,alessandro-ciranni,,0,,12.0
 Willem II,Amine Et-Taïbi,Defender,1.20,amine-et-taibi,,0,,2.0
 Willem II,Finn Stam,Defender,1.20,finn-stam,,0,duur onbekend,-2.0
@@ -466,7 +466,7 @@ Willem II,Jaden Slory,Forward,1.50,jaden-slory,,0,,7.0
 Willem II,Luca Maal,Forward,1.00,luca-maal,,1,,
 Willem II,Thomas Verheydt,Forward,1.50,thomas-verheydt,,0,,9.0
 Willem II,Karst de Leeuw,Goalkeeper,1.00,karst-de-leeuw,,0,,15.0
-Willem II,Maxime Delanghe,Goalkeeper,1.20,maxime-delanghe,,1,,3.0
+Willem II,Maxime Delanghe,Goalkeeper,1.20,maxime-delanghe,,1,duur onbekend,3.0
 Willem II,Thomas Didillon-Hödl,Goalkeeper,1.50,thomas-didillon-hodl,,0,,0.0
 Willem II,Wouter van der Steen,Goalkeeper,1.20,wouter-van-der-steen,,1,,0.0
 Willem II,Amine Lachkar,Midfielder,1.20,amine-lachkar,,1,,

@@ -19,12 +19,6 @@
       "club": "Feyenoord",
       "basis": 5,
       "duels": 5
-    },
-    {
-      "speler": "Tyrone Owusu",
-      "club": "Telstar",
-      "basis": 4,
-      "duels": 4
     }
   ],
   "stats_bron": {
@@ -33,14 +27,14 @@
     "soort": "spelerstats",
     "spelers": 387
   },
-  "gegenereerd": "2026-12-15T03:11:26",
+  "gegenereerd": "2026-12-17T15:33:24",
   "transfers_toegestaan": 1,
   "periode": 4,
   "periodestart": false,
   "ronden_tot_volgende_periode": 2,
   "huidig": {
     "verwacht": 5.26,
-    "kosten": 30.3,
+    "kosten": 30.35,
     "basis": [
       {
         "speler": "Stijn van Gassel",
@@ -136,7 +130,9 @@
       }
     ]
   },
-  "zonder_speeltijd": [],
+  "zonder_speeltijd": [
+    "Tyrone Owusu"
+  ],
   "afwezig_in_selectie": [
     {
       "speler": "Ruud Nijstad",
@@ -149,6 +145,10 @@
     {
       "speler": "Ruud Nijstad",
       "duur": "tot en met 1 maart"
+    },
+    {
+      "speler": "Tyrone Owusu",
+      "duur": "duur onbekend"
     }
   ],
   "programma": [
@@ -161,7 +161,7 @@
     "ADO Den Haag",
     "Excelsior"
   ],
-  "pool_grootte": 283,
+  "pool_grootte": 266,
   "opties": [
     {
       "verwacht": 8.47,
@@ -326,7 +326,7 @@
           "speler": "Tyrone Owusu",
           "club": "Telstar",
           "pos": "M",
-          "prijs": 1.2
+          "prijs": 1.25
         },
         {
           "speler": "Stijn van Gassel",
@@ -541,7 +541,7 @@
           "speler": "Tyrone Owusu",
           "club": "Telstar",
           "pos": "M",
-          "prijs": 1.2
+          "prijs": 1.25
         },
         {
           "speler": "Stijn van Gassel",
@@ -750,7 +750,7 @@
           "speler": "Tyrone Owusu",
           "club": "Telstar",
           "pos": "M",
-          "prijs": 1.2
+          "prijs": 1.25
         },
         {
           "speler": "Stijn van Gassel",
@@ -953,7 +953,7 @@
           "speler": "Tyrone Owusu",
           "club": "Telstar",
           "pos": "M",
-          "prijs": 1.2
+          "prijs": 1.25
         },
         {
           "speler": "Stijn van Gassel",
@@ -1162,7 +1162,7 @@
           "speler": "Tyrone Owusu",
           "club": "Telstar",
           "pos": "M",
-          "prijs": 1.2
+          "prijs": 1.25
         },
         {
           "speler": "Stijn van Gassel",
@@ -1372,7 +1372,7 @@
         "speler": "Tyrone Owusu",
         "club": "Telstar",
         "pos": "M",
-        "prijs": 1.2
+        "prijs": 1.25
       },
       {
         "speler": "Stijn van Gassel",
