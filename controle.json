@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-17",
+  "datum": "2026-12-18",
   "fouten": 0,
   "waarschuwingen": 4,
   "controles": 35,
@@ -27,10 +27,10 @@
     "spelers_met_twee_slugs": 18,
     "minuten_onzichtbaar_voor_model": 0,
     "ronderijen_ronden": 16,
-    "rijen_afwezigen.csv": 1209,
+    "rijen_afwezigen.csv": 1290,
     "afwezigen_laatste": 81,
     "afwezigen_clubs": 17,
-    "rijen_opstellingen.csv": 3960,
+    "rijen_opstellingen.csv": 4158,
     "opstellingen_clubs": 18,
     "opstellingen_kansen_verschillend": 0,
     "opstellingen_kansen_gevuld": 0,
@@ -38,7 +38,7 @@
     "prijzen_clubs": 18,
     "prijzen_goedkoopste15": 15.0,
     "prijzen_koppelgraad": "477 van 508 (94%)",
-    "nieuwste_ophaaldatum": "2026-12-17",
+    "nieuwste_ophaaldatum": "2026-12-18",
     "dagen_oud": 0
   },
   "blokken": {},

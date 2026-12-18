@@ -1,6 +1,6 @@
 # Controle scrape — MET WAARSCHUWINGEN
 
-Uitgevoerd 2026-12-17. 0 fout(en), 4 waarschuwing(en), 35 controles.
+Uitgevoerd 2026-12-18. 0 fout(en), 4 waarschuwing(en), 35 controles.
 
 ## Waarschuwingen
 
@@ -10,7 +10,7 @@ Uitgevoerd 2026-12-17. 0 fout(en), 4 waarschuwing(en), 35 controles.
   uitgesteld duel of een gemiste wedstrijd
 - **opstellingen.csv** — geen basiskansen (0 van 198 rijen gevuld)  
   de bron publiceert ze met tussenpozen, dus dit kan volgende run weer goed zijn. Blokkeert niet, maar het model rekent dan zonder speeltijdkans: draai scrape_eredivisie.py --debug op een opstellingspagina als het blijft staan
-- **versheid** — spelers_seizoen.csv loopt achter (2026-12-15 tegen 2026-12-17)  
+- **versheid** — spelers_seizoen.csv loopt achter (2026-12-15 tegen 2026-12-18)  
   normaal bij een lichte run, verdacht na een volledige
 
 ## Metingen
@@ -31,7 +31,7 @@ Uitgevoerd 2026-12-17. 0 fout(en), 4 waarschuwing(en), 35 controles.
 | clubs_volledige_ronden | 14 |
 | dagen_oud | 0 |
 | minuten_onzichtbaar_voor_model | 0 |
-| nieuwste_ophaaldatum | 2026-12-17 |
+| nieuwste_ophaaldatum | 2026-12-18 |
 | opstellingen_clubs | 18 |
 | opstellingen_kansen_gevuld | 0 |
 | opstellingen_kansen_verschillend | 0 |
@@ -39,9 +39,9 @@ Uitgevoerd 2026-12-17. 0 fout(en), 4 waarschuwing(en), 35 controles.
 | prijzen_goedkoopste15 | 15.0 |
 | prijzen_koppelgraad | 477 van 508 (94%) |
 | prijzen_spelers | 508 |
-| rijen_afwezigen.csv | 1209 |
+| rijen_afwezigen.csv | 1290 |
 | rijen_clubs.csv | 612 |
-| rijen_opstellingen.csv | 3960 |
+| rijen_opstellingen.csv | 4158 |
 | rijen_prijzen.csv | 508 |
 | rijen_spelers.csv | 5898 |
 | rijen_spelers_seizoen.csv | 7117 |
@@ -91,4 +91,4 @@ Uitgevoerd 2026-12-17. 0 fout(en), 4 waarschuwing(en), 35 controles.
 | OK | prijzen.csv | vijftien goedkoopste spelers kosten 15.00 |
 | OK | prijzen.csv | 477 van de 508 prijsrijen koppelt aan een gescrapete speler (94%) |
 | OK | versheid | nieuwste gegevens zijn 0 dag(en) oud |
-| WAARSCHUWING | versheid | spelers_seizoen.csv loopt achter (2026-12-15 tegen 2026-12-17) |
+| WAARSCHUWING | versheid | spelers_seizoen.csv loopt achter (2026-12-15 tegen 2026-12-18) |
