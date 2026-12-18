@@ -217,22 +217,36 @@ def volgende_ronde(namen, max_ronde, nu=None):
     de huidige ronde nog, maar de deadline lag vrijdag bij de aftrap van de
     eerste wedstrijd. Adviseren over die ronde is zinloos -- je kunt niets meer
     wijzigen. Bepalend is dus of de eerste wedstrijd nog moet beginnen.
+
+    Een ronde waarin al een wedstrijd een uitslag heeft, is per definitie
+    begonnen, ook als alle overgebleven duels in de toekomst liggen. Dat is
+    het geval bij een verplaatst duel: in december 2026 stond Twente-Sparta
+    (ronde 16) op februari, de andere acht waren gespeeld. Alleen naar de
+    onspeelde duels kijken gaf dan "deadline ligt in februari, dus nog open",
+    en het weekadvies rekende twee keer op ronde 16 in plaats van 17. Zo'n
+    duel hoort bij de inhaalduels (zoek_inhaal), niet bij de startronde.
     """
     nu = nu or datetime.now()
     for ronde in range(max(1, max_ronde), LAATSTE_RONDE + 1):
         data = []
+        gespeeld = 0
         for url in match_urls(ronde):
             soup = get(url)
             plat = re.sub(r"[ \t]+", " ", soup.get_text("\n", strip=True))
             h1 = soup.find("h1")
             kop = h1.get_text(" ", strip=True) if h1 else ""
             if re.search(r"uitslag:\s*\d+\s*-\s*\d+", kop):
+                gespeeld += 1
                 continue
             dt = datum_naar_dt(parse_datum(plat))
             if dt:
                 data.append(dt)
         if not data:
             continue                      # ronde volledig gespeeld
+        if gespeeld:
+            print(f"  ronde {ronde} is al begonnen ({gespeeld} gespeeld, "
+                  f"{len(data)} open -- die tellen als inhaalduel), doorschuiven")
+            continue
         if min(data) > nu:
             return ronde                  # deadline nog niet verstreken
         print(f"  ronde {ronde} is al begonnen (deadline verstreken), doorschuiven")
