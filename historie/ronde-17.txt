@@ -1,0 +1,80 @@
+--transfers auto -> 1
+--horizon auto -> 1
+
+LET OP: volgende ronde start een nieuwe periode met 3 transfers. Een transfer nu bewaren kan lonen.
+  verwachte goals: 81 duels uit de bron zelf, 81 teruggerekend uit de marktkansen
+Clubratings uit 162 wedstrijden (thuisvoordeel x1.21)
+spelerstats geladen: 387 spelers uit spelerstats.csv
+  Jeroen Zoet (AZ): pouletips zegt blessure, tweede bron zegt fit -> telt als beschikbaar
+  Hobie Verhulst (AZ): pouletips zegt schorsing, tweede bron zegt fit -> telt als beschikbaar
+  Lovro Štubljar (FC Groningen): pouletips zegt blessure, tweede bron zegt fit -> telt als beschikbaar
+  Isak Hansen-Aaröen (NEC): pouletips zegt schorsing, tweede bron zegt fit -> telt als beschikbaar
+  Freek Entius (NEC): pouletips zegt schorsing, tweede bron zegt fit -> telt als beschikbaar
+afwezigen geladen: 76 spelers uit afwezigen.csv (opgehaald 2026-12-18)
+opstellingen geladen: vermoedelijke elf van 18 clubs voor ronde 17 (opgehaald 2026-12-18)
+  4 speler(s) met voldoende speeltijd uitgesloten op afwezigen.csv (waren anders koopbaar):
+    Ismaël Baouf              SC Cambuur       schorsing, terug 2026-12-21
+    Ivan Perisic              PSV              blessure, terug 2027-01-01
+    Shiloh 't Zand            Fortuna Sittard  schorsing, terug 2026-12-20
+    Sven Mijnans              PSV              blessure, terug 2027-01-01
+Horizon: ronde [17] (decay 0.84)
+
+UIT DE VERMOEDELIJKE ELF, IN JOUW SELECTIE (de verwachting hieronder rekent hier NIET mee):
+    Deveron Fonville          NEC              begon 4/5 recent, staat nu niet in de vermoedelijke elf
+
+OPSTELLING NU (zonder transfers)  3-4-3   verwacht 40.8 punten   kosten EUR 30.35
+  Keeper       Stijn van Gassel          Excelsior        EUR 1.80  E  2.56
+  Verdediging  Deveron Fonville          NEC              EUR 2.00  E  2.86
+  Verdediging  Marvin Young              Sparta Rotterdam EUR 1.80  E  2.16
+  Verdediging  Sekou Sylla               ADO Den Haag     EUR 1.50  E  1.29
+  Middenveld   Julian Brandt             Ajax             EUR 2.80  E  5.30
+  Middenveld   Gjivai Zechiël            Feyenoord        EUR 2.00  E  4.46
+  Middenveld   Mohamed Ihattaren         Fortuna Sittard  EUR 2.00  E  3.42
+  Middenveld   Thijs Oosting             PEC Zwolle       EUR 2.00  E  1.00
+  Aanval       Ruben van Bommel          PSV              EUR 3.20  E  6.52
+  Aanval       Brynjólfur Willumsson     FC Groningen     EUR 1.80  E  5.26
+  Aanval       Mexx Meerdink             AZ               EUR 2.50  E  4.15
+  ---- bank (50%) ----
+  A            Jacob Trenskow            sc Heerenveen    EUR 2.20  E  3.60
+  K            Kjetil Haug               Go Ahead Eagles  EUR 1.50  E  0.00
+  V            Ruud Nijstad              FC Twente        EUR 2.00  E  0.00
+  M            Tyrone Owusu              Telstar          EUR 1.25  E  0.00
+
+GEBLESSEERD IN JE SELECTIE:
+    Ruud Nijstad (tot en met 1 maart)
+    Tyrone Owusu (duur onbekend)
+Zonder recente speeltijd (E=0): Kjetil Haug
+
+AFWEZIG IN JE SELECTIE (E=0, de zoeker wil ze er dus uit):
+    Ruud Nijstad (blessure, terug 2027-03-01)
+    Tyrone Owusu (blessure)
+
+WAT LEVERT ELKE TRANSFER OP (gedecayde som over de horizon)
+  0 transfer(s):   40.79
+  1 transfer(s):   43.92   +3.14 t.o.v. 0
+
+MULTI-RONDE ADVIES (horizon 1, decay 0.84, 1 transfer(s))
+  ronde 17: verwacht 43.9 punten  (3-4-3)  winst +3.1
+  gedecayde som over de horizon: 43.92  (huidig team: 40.79)
+    UIT  Tyrone Owusu              Telstar          EUR 1.25  E  0.00
+    IN   Rafik El Arguioui         SC Cambuur       EUR 1.50  E  3.64  E(horizon)  3.64
+
+OPSTELLING NA DE GEADVISEERDE TRANSFERS (dit opstellen)  3-4-3   verwacht 43.9 punten   kosten EUR 30.60
+  Keeper       Stijn van Gassel          Excelsior        EUR 1.80  E  2.56
+  Verdediging  Deveron Fonville          NEC              EUR 2.00  E  2.86
+  Verdediging  Marvin Young              Sparta Rotterdam EUR 1.80  E  2.16
+  Verdediging  Sekou Sylla               ADO Den Haag     EUR 1.50  E  1.29
+  Middenveld   Julian Brandt             Ajax             EUR 2.80  E  5.30
+  Middenveld   Gjivai Zechiël            Feyenoord        EUR 2.00  E  4.46
+  Middenveld   Rafik El Arguioui         SC Cambuur       EUR 1.50  E  3.64
+  Middenveld   Mohamed Ihattaren         Fortuna Sittard  EUR 2.00  E  3.42
+  Aanval       Ruben van Bommel          PSV              EUR 3.20  E  6.52
+  Aanval       Brynjólfur Willumsson     FC Groningen     EUR 1.80  E  5.26
+  Aanval       Mexx Meerdink             AZ               EUR 2.50  E  4.15
+  ---- bank (50%) ----
+  A            Jacob Trenskow            sc Heerenveen    EUR 2.20  E  3.60
+  M            Thijs Oosting             PEC Zwolle       EUR 2.00  E  1.00
+  K            Kjetil Haug               Go Ahead Eagles  EUR 1.50  E  0.00
+  V            Ruud Nijstad              FC Twente        EUR 2.00  E  0.00
+
+besluit -> besluit.json

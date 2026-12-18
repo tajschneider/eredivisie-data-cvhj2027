@@ -1,6 +1,4 @@
 ronde,datum,thuis,uit,kans_thuis,kans_gelijk,kans_uit,verwacht_thuis,verwacht_uit,soort
-16,weekend van vrijdag 5 tot en met zondag 7 februari 2027,FC Twente,Sparta Rotterdam,60,22,18,2,1,regulier
-15,Uitgesteld,ADO Den Haag,Excelsior,40,25,35,1,1,inhaal
 17,"zaterdag 19 december 2026, 16:30",Excelsior,AZ,25,22,53,1,1,regulier
 17,"zaterdag 19 december 2026, 21:00",FC Utrecht,sc Heerenveen,33,23,44,1,1,regulier
 17,"zondag 20 december 2026, 14:30",Feyenoord,FC Twente,44,23,33,1,1,regulier
@@ -9,7 +7,9 @@ ronde,datum,thuis,uit,kans_thuis,kans_gelijk,kans_uit,verwacht_thuis,verwacht_ui
 17,"zondag 20 december 2026, 12:15",NEC,ADO Den Haag,63,18,19,2,1,regulier
 17,"zondag 20 december 2026, 20:00",PSV,PEC Zwolle,82,10,8,3,0,regulier
 17,"zondag 20 december 2026, 14:30",SC Cambuur,FC Groningen,37,23,40,1,1,regulier
-17,"vrijdag 18 december 2026, 20:00",Telstar,Willem II,54,22,24,1,1,regulier
+17,"vrijdag 18 december 2026, 20:00",Telstar,Willem II,95,4,1,1,1,regulier
+15,Uitgesteld,ADO Den Haag,Excelsior,40,25,35,1,1,inhaal
+16,weekend van vrijdag 5 tot en met zondag 7 februari 2027,FC Twente,Sparta Rotterdam,60,22,18,2,1,inhaal_later
 18,"zondag 10 januari 2027, 14:30",ADO Den Haag,Telstar,43,25,32,1,1,regulier
 18,"zaterdag 9 januari 2027, 21:00",AZ,sc Heerenveen,55,23,22,1,1,regulier
 18,"zondag 10 januari 2027, 16:45",FC Groningen,Go Ahead Eagles,52,24,24,1,1,regulier
@@ -46,3 +46,12 @@ ronde,datum,thuis,uit,kans_thuis,kans_gelijk,kans_uit,verwacht_thuis,verwacht_ui
 21,"zondag 31 januari 2027, 12:15",sc Heerenveen,Ajax,24,24,52,1,1,regulier
 21,"zaterdag 30 januari 2027, 16:30",Sparta Rotterdam,Telstar,46,25,29,1,1,regulier
 21,"zaterdag 30 januari 2027, 20:00",Willem II,PSV,16,20,64,1,2,regulier
+22,weekend van vrijdag 12 tot en met zondag 14 februari 2027,Excelsior,Ajax,22,23,55,1,1,regulier
+22,weekend van vrijdag 12 tot en met zondag 14 februari 2027,FC Groningen,AZ,38,25,37,1,1,regulier
+22,weekend van vrijdag 12 tot en met zondag 14 februari 2027,Feyenoord,NEC,55,23,22,1,1,regulier
+22,weekend van vrijdag 12 tot en met zondag 14 februari 2027,Fortuna Sittard,ADO Den Haag,44,25,31,1,1,regulier
+22,weekend van vrijdag 12 tot en met zondag 14 februari 2027,Go Ahead Eagles,PEC Zwolle,43,25,32,1,1,regulier
+22,weekend van vrijdag 12 tot en met zondag 14 februari 2027,PSV,FC Twente,57,22,21,1,1,regulier
+22,weekend van vrijdag 12 tot en met zondag 14 februari 2027,SC Cambuur,FC Utrecht,31,25,44,1,1,regulier
+22,weekend van vrijdag 12 tot en met zondag 14 februari 2027,Telstar,sc Heerenveen,41,25,34,1,1,regulier
+22,weekend van vrijdag 12 tot en met zondag 14 februari 2027,Willem II,Sparta Rotterdam,40,25,35,1,1,regulier
