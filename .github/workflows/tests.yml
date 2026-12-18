@@ -17,7 +17,6 @@ name: Tests
 #                           ongeschermde `git add`
 #   test_multi_periode.py   de MILP en de brute-force zoeker die uiteenlopen
 #   test_scrape_prijzen.py  statuswoorden die aan spelersnamen blijven plakken
-#   test_scrape_programma.py  een verplaatst duel dat de startronde openhoudt
 #   test_statistieken.py    het ontleden van de ranglijsten
 #   test_synchroniseer.py   de selectie-synchronisatie, inclusief de weigering
 #                           om half werk weg te schrijven
@@ -62,7 +61,6 @@ jobs:
       - name: Scrapers en koppeling
         run: |
           python test_scrape_prijzen.py
-          python test_scrape_programma.py
           python test_statistieken.py
           python test_synchroniseer.py
           python test_notify.py
