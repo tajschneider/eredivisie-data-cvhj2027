@@ -749,6 +749,61 @@ def test_wedstrijd_buiten_zijn_ronde():
     return ok and g
 
 
+def test_clubkrimp_schaalt_mee_met_wedstrijden():
+    """De prior van vorig seizoen mag niet onder de data verdwijnen.
+
+    schat_clubratings() schat 37 parameters. Met een VASTE ridge-krimp van 1.0
+    woog de lopende markt na twee ronden al voor de helft en na zestien ronden
+    voor ~91% -- de prior telde dan praktisch niet meer. Gemeten op top15_gevangen
+    (valideer.py, ronden 2 t/m 17) kiest een krimp die meegroeit met het aantal
+    wedstrijden in alle zes geteste opzetten een betere vijftien (0.229-0.249
+    -> 0.258-0.260). Zie KRIMP_CLUB_PER_WEDSTRIJD.
+
+    Synthetisch en zonder CSV's: achttien clubs die precies hun prior spelen,
+    behalve EEN club wiens verwachte goals in de markt het dubbele zijn. Het
+    aandeel van die afwijking dat in de rating terechtkomt, moet
+    (a) na zestien ronden ruim onder de helft blijven, en
+    (b) tussen ronde 2 en ronde 16 nauwelijks verschuiven.
+    Met de oude, vaste krimp is het 0.52 na twee en 0.91 na zestien ronden;
+    nu 0.14 en 0.16.
+    """
+    import math
+    import cvhj_model as m
+
+    clubs = sorted(m.PRIOR_AANVAL)[:18]
+    afwijker = clubs[0]
+
+    def lam(aanvaller, verdediger, thuis):
+        a = m.PRIOR_AANVAL[aanvaller] * (2.0 if aanvaller == afwijker else 1.0)
+        d = m.PRIOR_TEGEN[verdediger]
+        return a * d / m.GEM_DOELPUNTEN * (1.14 if thuis else 1.0)
+
+    def aandeel(n_ronden):
+        rijen = []
+        for ronde in range(1, n_ronden + 1):
+            # Cirkelschema: elke ronde negen duels, elke club precies een keer.
+            vast, rest = clubs[0], clubs[1:]
+            draai = rest[ronde % 17:] + rest[:ronde % 17]
+            paren = [(vast, draai[0])] + [(draai[i], draai[17 - i]) for i in range(1, 9)]
+            for thuis, uit in paren:
+                rijen.append({"ronde": str(ronde), "club": thuis, "tegenstander": uit,
+                              "thuis_uit": "thuis", "kans_winst": "40",
+                              "xg_voor": str(lam(thuis, uit, True)),
+                              "xg_tegen": str(lam(uit, thuis, False))})
+        aanval, _, _, _ = m.schat_clubratings(rijen)
+        prior = math.log(m.PRIOR_AANVAL[afwijker] / m.GEM_DOELPUNTEN)
+        return (aanval[afwijker] - prior) / math.log(2.0)
+
+    vroeg, laat = aandeel(2), aandeel(16)
+    ok = laat < 0.5 and abs(laat - vroeg) < 0.15
+    print(f"  {'OK' if ok else 'FOUT'}  aandeel marktafwijking in de rating: "
+          f"{vroeg:.2f} na 2 ronden, {laat:.2f} na 16 ronden "
+          f"(verwacht: onder 0.50 en minder dan 0.15 verschil)")
+    if ok:
+        GEDRAAID.append("clubkrimp schaalt mee")
+    return ok
+
+
 def main():
     m = laad_model()
     clubrijen = m.lees("clubs.csv")
@@ -760,6 +815,9 @@ def main():
 
     print("\nIJking: hoogte omlaag, volgorde gelijk\n")
     alles_ok = test_ijking_verlaagt_maar_verandert_de_volgorde_niet() and alles_ok
+
+    print("\nClubkrimp: de prior verdwijnt niet onder de data\n")
+    alles_ok = test_clubkrimp_schaalt_mee_met_wedstrijden() and alles_ok
 
     print("\nDekking van de ronde (weigeren bij een half gedraaide ronde)\n")
     alles_ok = test_dekking_van_ronde() and alles_ok
