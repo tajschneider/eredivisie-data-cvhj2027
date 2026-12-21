@@ -1,0 +1,378 @@
+{
+  "ronde": 18,
+  "model": "multi_periode",
+  "bron_programma": "bestand",
+  "bron_selectie": "bestand",
+  "bron_afwezigen": {
+    "status": "bestand",
+    "opgehaald": "2026-12-21",
+    "aantal": 54
+  },
+  "bron_opstellingen": {
+    "status": "bestand",
+    "opgehaald": "2026-12-21",
+    "clubs": 18
+  },
+  "buiten_vermoedelijke_elf": [],
+  "afwezig_in_selectie": [
+    {
+      "speler": "Ruud Nijstad",
+      "reden": "blessure",
+      "terug": "2027-03-01"
+    },
+    {
+      "speler": "Tyrone Owusu",
+      "reden": "blessure",
+      "terug": ""
+    }
+  ],
+  "stats_bron": {
+    "bestand": "spelerstats.csv",
+    "leeftijd_dagen": 0.0,
+    "soort": "spelerstats",
+    "spelers": 393
+  },
+  "gegenereerd": "2026-12-21T16:38:20",
+  "transfers_toegestaan": 3,
+  "transfers_beschikbaar": 3,
+  "transfer_drempel": 0.0,
+  "transferladder": [
+    {
+      "transfers": 0,
+      "score": 125.586,
+      "marginale_winst": 0.0
+    },
+    {
+      "transfers": 1,
+      "score": 133.835,
+      "marginale_winst": 8.249
+    },
+    {
+      "transfers": 2,
+      "score": 145.643,
+      "marginale_winst": 11.808
+    },
+    {
+      "transfers": 3,
+      "score": 150.467,
+      "marginale_winst": 4.824
+    }
+  ],
+  "periode": 5,
+  "periodestart": true,
+  "ronden_tot_volgende_periode": 4,
+  "huidig": {
+    "verwacht": 39.13,
+    "kosten": 30.35,
+    "basis": [
+      {
+        "speler": "Stijn van Gassel",
+        "club": "Excelsior",
+        "pos": "K",
+        "E": 2.748
+      },
+      {
+        "speler": "Deveron Fonville",
+        "club": "NEC",
+        "pos": "V",
+        "E": 3.048
+      },
+      {
+        "speler": "Marvin Young",
+        "club": "Sparta Rotterdam",
+        "pos": "V",
+        "E": 2.518
+      },
+      {
+        "speler": "Sekou Sylla",
+        "club": "ADO Den Haag",
+        "pos": "V",
+        "E": 2.095
+      },
+      {
+        "speler": "Julian Brandt",
+        "club": "Ajax",
+        "pos": "M",
+        "E": 6.661
+      },
+      {
+        "speler": "Gjivai Zechiël",
+        "club": "Feyenoord",
+        "pos": "M",
+        "E": 4.515
+      },
+      {
+        "speler": "Mohamed Ihattaren",
+        "club": "Fortuna Sittard",
+        "pos": "M",
+        "E": 1.83
+      },
+      {
+        "speler": "Thijs Oosting",
+        "club": "PEC Zwolle",
+        "pos": "M",
+        "E": 1.781
+      },
+      {
+        "speler": "Brynjólfur Willumsson",
+        "club": "FC Groningen",
+        "pos": "A",
+        "E": 4.867
+      },
+      {
+        "speler": "Mexx Meerdink",
+        "club": "AZ",
+        "pos": "A",
+        "E": 4.177
+      },
+      {
+        "speler": "Ruben van Bommel",
+        "club": "PSV",
+        "pos": "A",
+        "E": 3.532
+      }
+    ],
+    "bank": [
+      {
+        "speler": "Kjetil Haug",
+        "club": "Go Ahead Eagles",
+        "pos": "K",
+        "E": 0.0
+      },
+      {
+        "speler": "Ruud Nijstad",
+        "club": "FC Twente",
+        "pos": "V",
+        "E": 0.0
+      },
+      {
+        "speler": "Tyrone Owusu",
+        "club": "Telstar",
+        "pos": "M",
+        "E": 0.0
+      },
+      {
+        "speler": "Jacob Trenskow",
+        "club": "sc Heerenveen",
+        "pos": "A",
+        "E": 2.716
+      }
+    ]
+  },
+  "zonder_speeltijd": [
+    "Kjetil Haug"
+  ],
+  "bijna_match": [],
+  "geblesseerd_in_selectie": [
+    {
+      "speler": "Ruud Nijstad",
+      "duur": "tot en met 1 maart"
+    },
+    {
+      "speler": "Tyrone Owusu",
+      "duur": "duur onbekend"
+    }
+  ],
+  "programma": [
+    {
+      "thuis": "ADO Den Haag",
+      "uit": "Telstar"
+    },
+    {
+      "thuis": "AZ",
+      "uit": "sc Heerenveen"
+    },
+    {
+      "thuis": "FC Groningen",
+      "uit": "Go Ahead Eagles"
+    },
+    {
+      "thuis": "FC Twente",
+      "uit": "Fortuna Sittard"
+    },
+    {
+      "thuis": "Feyenoord",
+      "uit": "PSV"
+    },
+    {
+      "thuis": "NEC",
+      "uit": "SC Cambuur"
+    },
+    {
+      "thuis": "PEC Zwolle",
+      "uit": "FC Utrecht"
+    },
+    {
+      "thuis": "Sparta Rotterdam",
+      "uit": "Excelsior"
+    },
+    {
+      "thuis": "Willem II",
+      "uit": "Ajax"
+    }
+  ],
+  "inhaal": [],
+  "pool_grootte": 277,
+  "ronde_gedekt": {
+    "wedstrijden": 9,
+    "verwacht": 9,
+    "eigen_spelers_zonder_wedstrijd": [],
+    "verplaatst": {},
+    "eigen_spelers_verplaatst": []
+  },
+  "advies": {
+    "verwacht": 46.99,
+    "winst": 7.86,
+    "formatie": "3-4-3",
+    "uit": [
+      {
+        "speler": "Kjetil Haug",
+        "club": "Go Ahead Eagles",
+        "pos": "K",
+        "prijs": 1.5,
+        "E": 0.0
+      },
+      {
+        "speler": "Tyrone Owusu",
+        "club": "Telstar",
+        "pos": "M",
+        "prijs": 1.25,
+        "E": 0.0
+      },
+      {
+        "speler": "Ruud Nijstad",
+        "club": "FC Twente",
+        "pos": "V",
+        "prijs": 2.0,
+        "E": 0.0
+      }
+    ],
+    "in": [
+      {
+        "speler": "Daouda Weidmann",
+        "club": "FC Twente",
+        "pos": "M",
+        "prijs": 1.8,
+        "E": 6.018
+      },
+      {
+        "speler": "Vasilis Barkas",
+        "club": "FC Utrecht",
+        "pos": "K",
+        "prijs": 2.5,
+        "E": 3.023
+      },
+      {
+        "speler": "Morgan Costarelli",
+        "club": "SC Cambuur",
+        "pos": "V",
+        "prijs": 1.2,
+        "E": 2.129
+      }
+    ],
+    "basis": [
+      {
+        "speler": "Vasilis Barkas",
+        "club": "FC Utrecht",
+        "pos": "K",
+        "E": 3.023
+      },
+      {
+        "speler": "Deveron Fonville",
+        "club": "NEC",
+        "pos": "V",
+        "E": 3.048
+      },
+      {
+        "speler": "Marvin Young",
+        "club": "Sparta Rotterdam",
+        "pos": "V",
+        "E": 2.518
+      },
+      {
+        "speler": "Morgan Costarelli",
+        "club": "SC Cambuur",
+        "pos": "V",
+        "E": 2.129
+      },
+      {
+        "speler": "Julian Brandt",
+        "club": "Ajax",
+        "pos": "M",
+        "E": 6.661
+      },
+      {
+        "speler": "Daouda Weidmann",
+        "club": "FC Twente",
+        "pos": "M",
+        "E": 6.018
+      },
+      {
+        "speler": "Gjivai Zechiël",
+        "club": "Feyenoord",
+        "pos": "M",
+        "E": 4.515
+      },
+      {
+        "speler": "Mohamed Ihattaren",
+        "club": "Fortuna Sittard",
+        "pos": "M",
+        "E": 1.83
+      },
+      {
+        "speler": "Brynjólfur Willumsson",
+        "club": "FC Groningen",
+        "pos": "A",
+        "E": 4.867
+      },
+      {
+        "speler": "Mexx Meerdink",
+        "club": "AZ",
+        "pos": "A",
+        "E": 4.177
+      },
+      {
+        "speler": "Ruben van Bommel",
+        "club": "PSV",
+        "pos": "A",
+        "E": 3.532
+      }
+    ],
+    "bank": [
+      {
+        "speler": "Stijn van Gassel",
+        "club": "Excelsior",
+        "pos": "K",
+        "E": 2.748
+      },
+      {
+        "speler": "Sekou Sylla",
+        "club": "ADO Den Haag",
+        "pos": "V",
+        "E": 2.095
+      },
+      {
+        "speler": "Thijs Oosting",
+        "club": "PEC Zwolle",
+        "pos": "M",
+        "E": 1.781
+      },
+      {
+        "speler": "Jacob Trenskow",
+        "club": "sc Heerenveen",
+        "pos": "A",
+        "E": 2.716
+      }
+    ]
+  },
+  "multi_ronde": true,
+  "horizon": 4,
+  "horizon_rondes": [
+    18,
+    19,
+    20,
+    21
+  ],
+  "decay": 0.84,
+  "verwacht_horizon": 150.47
+}
