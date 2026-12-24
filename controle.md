@@ -1,6 +1,6 @@
 # Controle scrape — MET WAARSCHUWINGEN
 
-Uitgevoerd 2026-12-21. 0 fout(en), 3 waarschuwing(en), 35 controles.
+Uitgevoerd 2026-12-24. 0 fout(en), 4 waarschuwing(en), 36 controles.
 
 ## Waarschuwingen
 
@@ -10,6 +10,8 @@ Uitgevoerd 2026-12-21. 0 fout(en), 3 waarschuwing(en), 35 controles.
   uitgesteld duel of een gemiste wedstrijd
 - **spelers_seizoen.csv** — 1 speler(s) met minder minuten dan op 2026-12-15  
   odysseus-velanas.minuten: 109 -> 108 — hooguit 15 minuten verschil en geen andere teller zakt mee, dus de bron heeft zijn speelminuten herrekend. Blokkeert niet; het model gebruikt minuten als speelfractie en een handvol op honderden verschuift die niet merkbaar
+- **versheid** — spelers_seizoen.csv loopt achter (2026-12-21 tegen 2026-12-24)  
+  normaal bij een lichte run, verdacht na een volledige
 
 ## Metingen
 
@@ -29,7 +31,7 @@ Uitgevoerd 2026-12-21. 0 fout(en), 3 waarschuwing(en), 35 controles.
 | clubs_volledige_ronden | 15 |
 | dagen_oud | 0 |
 | minuten_onzichtbaar_voor_model | 0 |
-| nieuwste_ophaaldatum | 2026-12-21 |
+| nieuwste_ophaaldatum | 2026-12-24 |
 | opstellingen_clubs | 18 |
 | opstellingen_kansen_gevuld | 198 |
 | opstellingen_kansen_verschillend | 47 |
@@ -37,9 +39,9 @@ Uitgevoerd 2026-12-21. 0 fout(en), 3 waarschuwing(en), 35 controles.
 | prijzen_goedkoopste15 | 15.0 |
 | prijzen_koppelgraad | 477 van 508 (94%) |
 | prijzen_spelers | 508 |
-| rijen_afwezigen.csv | 1351 |
+| rijen_afwezigen.csv | 1412 |
 | rijen_clubs.csv | 612 |
-| rijen_opstellingen.csv | 4356 |
+| rijen_opstellingen.csv | 4554 |
 | rijen_prijzen.csv | 508 |
 | rijen_spelers.csv | 6172 |
 | rijen_spelers_seizoen.csv | 7626 |
@@ -90,3 +92,4 @@ Uitgevoerd 2026-12-21. 0 fout(en), 3 waarschuwing(en), 35 controles.
 | OK | prijzen.csv | vijftien goedkoopste spelers kosten 15.00 |
 | OK | prijzen.csv | 477 van de 508 prijsrijen koppelt aan een gescrapete speler (94%) |
 | OK | versheid | nieuwste gegevens zijn 0 dag(en) oud |
+| WAARSCHUWING | versheid | spelers_seizoen.csv loopt achter (2026-12-21 tegen 2026-12-24) |
