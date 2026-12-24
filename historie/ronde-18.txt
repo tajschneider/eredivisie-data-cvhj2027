@@ -44,37 +44,37 @@ AFWEZIG IN JE SELECTIE (E=0, de zoeker wil ze er dus uit):
     Tyrone Owusu (blessure)
 
 WAT LEVERT ELKE TRANSFER OP (gedecayde som over de horizon)
-  0 transfer(s):  125.59
-  1 transfer(s):  133.84   +8.25 t.o.v. 0
-  2 transfer(s):  145.64   +11.81 t.o.v. 1
-  3 transfer(s):  150.47   +4.82 t.o.v. 2
+  0 transfer(s):  112.83
+  1 transfer(s):  121.42   +8.59 t.o.v. 0
+  2 transfer(s):  133.60   +12.18 t.o.v. 1
+  3 transfer(s):  138.56   +4.96 t.o.v. 2
 
 MULTI-RONDE ADVIES (horizon 4, decay 0.84, 3 transfer(s))
-  ronde 18: verwacht 47.0 punten  (3-4-3)  winst +7.9
-  gedecayde som over de horizon: 150.47  (huidig team: 125.59)
-    UIT  Kjetil Haug               Go Ahead Eagles  EUR 1.50  E  0.00
+  ronde 18: verwacht 46.9 punten  (3-4-3)  winst +7.7
+  gedecayde som over de horizon: 138.56  (huidig team: 112.83)
     UIT  Tyrone Owusu              Telstar          EUR 1.25  E  0.00
+    UIT  Thijs Oosting             PEC Zwolle       EUR 2.00  E  1.78
     UIT  Ruud Nijstad              FC Twente        EUR 2.00  E  0.00
     IN   Daouda Weidmann           FC Twente        EUR 1.80  E  6.02  E(horizon) 17.22
-    IN   Vasilis Barkas            FC Utrecht       EUR 2.50  E  3.02  E(horizon)  8.88
-    IN   Morgan Costarelli         SC Cambuur       EUR 1.20  E  2.13  E(horizon)  7.99
+    IN   Rafik El Arguioui         SC Cambuur       EUR 1.50  E  2.91  E(horizon) 10.54
+    IN   Marvin Peersman           Telstar          EUR 1.80  E  2.54  E(horizon)  7.14
 
-OPSTELLING NA DE GEADVISEERDE TRANSFERS (dit opstellen)  3-4-3   verwacht 47.0 punten   kosten EUR 31.10
-  Keeper       Vasilis Barkas            FC Utrecht       EUR 2.50  E  3.02
+OPSTELLING NA DE GEADVISEERDE TRANSFERS (dit opstellen)  3-4-3   verwacht 46.9 punten   kosten EUR 30.20
+  Keeper       Stijn van Gassel          Excelsior        EUR 1.80  E  2.75
   Verdediging  Deveron Fonville          NEC              EUR 2.00  E  3.05
+  Verdediging  Marvin Peersman           Telstar          EUR 1.80  E  2.54
   Verdediging  Marvin Young              Sparta Rotterdam EUR 1.80  E  2.52
-  Verdediging  Morgan Costarelli         SC Cambuur       EUR 1.20  E  2.13
   Middenveld   Julian Brandt             Ajax             EUR 2.80  E  6.66
   Middenveld   Daouda Weidmann           FC Twente        EUR 1.80  E  6.02
   Middenveld   Gjivai Zechiël            Feyenoord        EUR 2.00  E  4.52
-  Middenveld   Mohamed Ihattaren         Fortuna Sittard  EUR 2.00  E  1.83
+  Middenveld   Rafik El Arguioui         SC Cambuur       EUR 1.50  E  2.91
   Aanval       Brynjólfur Willumsson     FC Groningen     EUR 1.80  E  4.87
   Aanval       Mexx Meerdink             AZ               EUR 2.50  E  4.18
   Aanval       Ruben van Bommel          PSV              EUR 3.20  E  3.53
   ---- bank (50%) ----
-  K            Stijn van Gassel          Excelsior        EUR 1.80  E  2.75
   A            Jacob Trenskow            sc Heerenveen    EUR 2.20  E  2.72
   V            Sekou Sylla               ADO Den Haag     EUR 1.50  E  2.09
-  M            Thijs Oosting             PEC Zwolle       EUR 2.00  E  1.78
+  M            Mohamed Ihattaren         Fortuna Sittard  EUR 2.00  E  1.83
+  K            Kjetil Haug               Go Ahead Eagles  EUR 1.50  E  0.00
 
 besluit -> besluit.json

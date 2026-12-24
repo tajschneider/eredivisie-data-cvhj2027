@@ -32,30 +32,30 @@
     "soort": "spelerstats",
     "spelers": 393
   },
-  "gegenereerd": "2026-12-21T16:38:20",
+  "gegenereerd": "2026-12-24T16:04:48",
   "transfers_toegestaan": 3,
   "transfers_beschikbaar": 3,
   "transfer_drempel": 0.0,
   "transferladder": [
     {
       "transfers": 0,
-      "score": 125.586,
+      "score": 112.833,
       "marginale_winst": 0.0
     },
     {
       "transfers": 1,
-      "score": 133.835,
-      "marginale_winst": 8.249
+      "score": 121.423,
+      "marginale_winst": 8.59
     },
     {
       "transfers": 2,
-      "score": 145.643,
-      "marginale_winst": 11.808
+      "score": 133.599,
+      "marginale_winst": 12.176
     },
     {
       "transfers": 3,
-      "score": 150.467,
-      "marginale_winst": 4.824
+      "score": 138.558,
+      "marginale_winst": 4.959
     }
   ],
   "periode": 5,
@@ -221,23 +221,23 @@
     "eigen_spelers_verplaatst": []
   },
   "advies": {
-    "verwacht": 46.99,
-    "winst": 7.86,
+    "verwacht": 46.85,
+    "winst": 7.72,
     "formatie": "3-4-3",
     "uit": [
-      {
-        "speler": "Kjetil Haug",
-        "club": "Go Ahead Eagles",
-        "pos": "K",
-        "prijs": 1.5,
-        "E": 0.0
-      },
       {
         "speler": "Tyrone Owusu",
         "club": "Telstar",
         "pos": "M",
         "prijs": 1.25,
         "E": 0.0
+      },
+      {
+        "speler": "Thijs Oosting",
+        "club": "PEC Zwolle",
+        "pos": "M",
+        "prijs": 2.0,
+        "E": 1.781
       },
       {
         "speler": "Ruud Nijstad",
@@ -256,26 +256,26 @@
         "E": 6.018
       },
       {
-        "speler": "Vasilis Barkas",
-        "club": "FC Utrecht",
-        "pos": "K",
-        "prijs": 2.5,
-        "E": 3.023
+        "speler": "Rafik El Arguioui",
+        "club": "SC Cambuur",
+        "pos": "M",
+        "prijs": 1.5,
+        "E": 2.905
       },
       {
-        "speler": "Morgan Costarelli",
-        "club": "SC Cambuur",
+        "speler": "Marvin Peersman",
+        "club": "Telstar",
         "pos": "V",
-        "prijs": 1.2,
-        "E": 2.129
+        "prijs": 1.8,
+        "E": 2.542
       }
     ],
     "basis": [
       {
-        "speler": "Vasilis Barkas",
-        "club": "FC Utrecht",
+        "speler": "Stijn van Gassel",
+        "club": "Excelsior",
         "pos": "K",
-        "E": 3.023
+        "E": 2.748
       },
       {
         "speler": "Deveron Fonville",
@@ -284,16 +284,16 @@
         "E": 3.048
       },
       {
+        "speler": "Marvin Peersman",
+        "club": "Telstar",
+        "pos": "V",
+        "E": 2.542
+      },
+      {
         "speler": "Marvin Young",
         "club": "Sparta Rotterdam",
         "pos": "V",
         "E": 2.518
-      },
-      {
-        "speler": "Morgan Costarelli",
-        "club": "SC Cambuur",
-        "pos": "V",
-        "E": 2.129
       },
       {
         "speler": "Julian Brandt",
@@ -314,10 +314,10 @@
         "E": 4.515
       },
       {
-        "speler": "Mohamed Ihattaren",
-        "club": "Fortuna Sittard",
+        "speler": "Rafik El Arguioui",
+        "club": "SC Cambuur",
         "pos": "M",
-        "E": 1.83
+        "E": 2.905
       },
       {
         "speler": "Brynjólfur Willumsson",
@@ -340,10 +340,10 @@
     ],
     "bank": [
       {
-        "speler": "Stijn van Gassel",
-        "club": "Excelsior",
+        "speler": "Kjetil Haug",
+        "club": "Go Ahead Eagles",
         "pos": "K",
-        "E": 2.748
+        "E": 0.0
       },
       {
         "speler": "Sekou Sylla",
@@ -352,10 +352,10 @@
         "E": 2.095
       },
       {
-        "speler": "Thijs Oosting",
-        "club": "PEC Zwolle",
+        "speler": "Mohamed Ihattaren",
+        "club": "Fortuna Sittard",
         "pos": "M",
-        "E": 1.781
+        "E": 1.83
       },
       {
         "speler": "Jacob Trenskow",
@@ -374,5 +374,5 @@
     21
   ],
   "decay": 0.84,
-  "verwacht_horizon": 150.47
+  "verwacht_horizon": 138.56
 }
