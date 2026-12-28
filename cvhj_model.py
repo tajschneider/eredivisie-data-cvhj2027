@@ -151,7 +151,24 @@ DOELPUNTSCHAAL = 1.53
 # hoort op nul te blijven en niet uit het niets 0.8 punt te krijgen.
 IJKING_A = 0.8154
 IJKING_B = 0.6718
-KRIMP_CLUB = 1.0               # ridge-krimp clubratings naar de prior
+KRIMP_CLUB = 1.0               # ridge-krimp clubratings naar de prior (vaste voet)
+# Plus dit gewicht PER WEDSTRIJD in de fit, zodat de krimp meegroeit met de
+# data in plaats van er na een paar ronden onder te verdwijnen. Met een vaste
+# 1.0 woog de lopende markt na 16 ronden voor ~91% en de prior van vorig
+# seizoen nog voor ~9%; met 0.5 per wedstrijd blijft dat het hele seizoen
+# ongeveer 15/85 (zie test_clubkrimp_schaalt_mee_met_wedstrijden).
+#
+# Gemeten op 21-12-2026 met valideer.py's beslissingsmaat (top15_gevangen,
+# ronden 2 t/m 17, stats-venster 4/6/8, met en zonder de odds van de te
+# voorspellen ronde zelf in de fit -- dat laatste is wat productie doet):
+#
+#   vast 1.0 (oud) : 0.229 - 0.249
+#   0.5 per wedstr.: 0.258 - 0.260, in alle zes de opzetten hoger
+#
+# Het plateau loopt van ~n/3 tot ~n; 0.5 ligt in het midden en is niet de
+# piek van een enkele opzet. RMSE gaat er 0.003 op achteruit -- daarom vond de
+# RMSE-ijking in calibrate.py dit nooit. Op 0 zetten geeft exact het oude model.
+KRIMP_CLUB_PER_WEDSTRIJD = 0.5
 # 8 en niet meer. Op 27-11-2026 is geprobeerd de krimp op te voeren om de
 # overschatting van de hoogst gewaardeerde spelers weg te nemen. Gemeten op de
 # maat die telt -- de elf hoogste PER RONDE, want dat is wat de optimalisator
@@ -477,7 +494,9 @@ def schat_clubratings(clubrijen):
         [math.log(PRIOR_AANVAL.get(c, 1.2) / GEM_DOELPUNTEN) for c in clubs]
         + [math.log(GEM_DOELPUNTEN / PRIOR_TEGEN.get(c, 1.5)) for c in clubs]
         + [math.log(1.14)])
-    P = np.eye(2 * n + 1) * KRIMP_CLUB
+    # Krimp die meeschaalt met het aantal wedstrijden: zie KRIMP_CLUB_PER_WEDSTRIJD.
+    # Het thuisvoordeel (laatste parameter) houdt zijn vaste prior van 4.0.
+    P = np.eye(2 * n + 1) * (KRIMP_CLUB + KRIMP_CLUB_PER_WEDSTRIJD * len(waarnemingen))
     P[-1, -1] = 4.0
     sol = np.linalg.solve(A.T @ A + P, A.T @ y + P @ mu)
     aanval = {c: sol[ix[c]] for c in clubs}
