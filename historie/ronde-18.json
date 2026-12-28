@@ -5,12 +5,12 @@
   "bron_selectie": "bestand",
   "bron_afwezigen": {
     "status": "bestand",
-    "opgehaald": "2026-12-21",
-    "aantal": 54
+    "opgehaald": "2026-12-28",
+    "aantal": 57
   },
   "bron_opstellingen": {
     "status": "bestand",
-    "opgehaald": "2026-12-21",
+    "opgehaald": "2026-12-28",
     "clubs": 18
   },
   "buiten_vermoedelijke_elf": [],
@@ -32,56 +32,56 @@
     "soort": "spelerstats",
     "spelers": 393
   },
-  "gegenereerd": "2026-12-24T16:04:48",
+  "gegenereerd": "2026-12-28T17:33:40",
   "transfers_toegestaan": 3,
   "transfers_beschikbaar": 3,
   "transfer_drempel": 0.0,
   "transferladder": [
     {
       "transfers": 0,
-      "score": 112.833,
+      "score": 113.397,
       "marginale_winst": 0.0
     },
     {
       "transfers": 1,
-      "score": 121.423,
-      "marginale_winst": 8.59
+      "score": 122.138,
+      "marginale_winst": 8.741
     },
     {
       "transfers": 2,
-      "score": 133.599,
-      "marginale_winst": 12.176
+      "score": 134.473,
+      "marginale_winst": 12.335
     },
     {
       "transfers": 3,
-      "score": 138.558,
-      "marginale_winst": 4.959
+      "score": 139.446,
+      "marginale_winst": 4.973
     }
   ],
   "periode": 5,
   "periodestart": true,
   "ronden_tot_volgende_periode": 4,
   "huidig": {
-    "verwacht": 39.13,
+    "verwacht": 39.38,
     "kosten": 30.35,
     "basis": [
       {
         "speler": "Stijn van Gassel",
         "club": "Excelsior",
         "pos": "K",
-        "E": 2.748
+        "E": 2.729
       },
       {
         "speler": "Deveron Fonville",
         "club": "NEC",
         "pos": "V",
-        "E": 3.048
+        "E": 3.069
       },
       {
         "speler": "Marvin Young",
         "club": "Sparta Rotterdam",
         "pos": "V",
-        "E": 2.518
+        "E": 2.553
       },
       {
         "speler": "Sekou Sylla",
@@ -93,43 +93,43 @@
         "speler": "Julian Brandt",
         "club": "Ajax",
         "pos": "M",
-        "E": 6.661
+        "E": 6.845
       },
       {
         "speler": "Gjivai Zechiël",
         "club": "Feyenoord",
         "pos": "M",
-        "E": 4.515
-      },
-      {
-        "speler": "Mohamed Ihattaren",
-        "club": "Fortuna Sittard",
-        "pos": "M",
-        "E": 1.83
+        "E": 4.545
       },
       {
         "speler": "Thijs Oosting",
         "club": "PEC Zwolle",
         "pos": "M",
-        "E": 1.781
+        "E": 1.798
+      },
+      {
+        "speler": "Mohamed Ihattaren",
+        "club": "Fortuna Sittard",
+        "pos": "M",
+        "E": 1.791
       },
       {
         "speler": "Brynjólfur Willumsson",
         "club": "FC Groningen",
         "pos": "A",
-        "E": 4.867
+        "E": 4.89
       },
       {
         "speler": "Mexx Meerdink",
         "club": "AZ",
         "pos": "A",
-        "E": 4.177
+        "E": 4.194
       },
       {
         "speler": "Ruben van Bommel",
         "club": "PSV",
         "pos": "A",
-        "E": 3.532
+        "E": 3.51
       }
     ],
     "bank": [
@@ -155,7 +155,7 @@
         "speler": "Jacob Trenskow",
         "club": "sc Heerenveen",
         "pos": "A",
-        "E": 2.716
+        "E": 2.723
       }
     ]
   },
@@ -212,7 +212,7 @@
     }
   ],
   "inhaal": [],
-  "pool_grootte": 277,
+  "pool_grootte": 291,
   "ronde_gedekt": {
     "wedstrijden": 9,
     "verwacht": 9,
@@ -221,8 +221,8 @@
     "eigen_spelers_verplaatst": []
   },
   "advies": {
-    "verwacht": 46.85,
-    "winst": 7.72,
+    "verwacht": 47.15,
+    "winst": 7.77,
     "formatie": "3-4-3",
     "uit": [
       {
@@ -237,7 +237,7 @@
         "club": "PEC Zwolle",
         "pos": "M",
         "prijs": 2.0,
-        "E": 1.781
+        "E": 1.798
       },
       {
         "speler": "Ruud Nijstad",
@@ -253,21 +253,21 @@
         "club": "FC Twente",
         "pos": "M",
         "prijs": 1.8,
-        "E": 6.018
+        "E": 6.089
       },
       {
         "speler": "Rafik El Arguioui",
         "club": "SC Cambuur",
         "pos": "M",
         "prijs": 1.5,
-        "E": 2.905
+        "E": 2.895
       },
       {
         "speler": "Marvin Peersman",
         "club": "Telstar",
         "pos": "V",
         "prijs": 1.8,
-        "E": 2.542
+        "E": 2.526
       }
     ],
     "basis": [
@@ -275,67 +275,67 @@
         "speler": "Stijn van Gassel",
         "club": "Excelsior",
         "pos": "K",
-        "E": 2.748
+        "E": 2.729
       },
       {
         "speler": "Deveron Fonville",
         "club": "NEC",
         "pos": "V",
-        "E": 3.048
-      },
-      {
-        "speler": "Marvin Peersman",
-        "club": "Telstar",
-        "pos": "V",
-        "E": 2.542
+        "E": 3.069
       },
       {
         "speler": "Marvin Young",
         "club": "Sparta Rotterdam",
         "pos": "V",
-        "E": 2.518
+        "E": 2.553
+      },
+      {
+        "speler": "Marvin Peersman",
+        "club": "Telstar",
+        "pos": "V",
+        "E": 2.526
       },
       {
         "speler": "Julian Brandt",
         "club": "Ajax",
         "pos": "M",
-        "E": 6.661
+        "E": 6.845
       },
       {
         "speler": "Daouda Weidmann",
         "club": "FC Twente",
         "pos": "M",
-        "E": 6.018
+        "E": 6.089
       },
       {
         "speler": "Gjivai Zechiël",
         "club": "Feyenoord",
         "pos": "M",
-        "E": 4.515
+        "E": 4.545
       },
       {
         "speler": "Rafik El Arguioui",
         "club": "SC Cambuur",
         "pos": "M",
-        "E": 2.905
+        "E": 2.895
       },
       {
         "speler": "Brynjólfur Willumsson",
         "club": "FC Groningen",
         "pos": "A",
-        "E": 4.867
+        "E": 4.89
       },
       {
         "speler": "Mexx Meerdink",
         "club": "AZ",
         "pos": "A",
-        "E": 4.177
+        "E": 4.194
       },
       {
         "speler": "Ruben van Bommel",
         "club": "PSV",
         "pos": "A",
-        "E": 3.532
+        "E": 3.51
       }
     ],
     "bank": [
@@ -355,13 +355,13 @@
         "speler": "Mohamed Ihattaren",
         "club": "Fortuna Sittard",
         "pos": "M",
-        "E": 1.83
+        "E": 1.791
       },
       {
         "speler": "Jacob Trenskow",
         "club": "sc Heerenveen",
         "pos": "A",
-        "E": 2.716
+        "E": 2.723
       }
     ]
   },
@@ -374,5 +374,5 @@
     21
   ],
   "decay": 0.84,
-  "verwacht_horizon": 138.56
+  "verwacht_horizon": 139.45
 }
