@@ -1,6 +1,6 @@
 # Controle scrape — MET WAARSCHUWINGEN
 
-Uitgevoerd 2026-12-25. 0 fout(en), 4 waarschuwing(en), 36 controles.
+Uitgevoerd 2026-12-28. 0 fout(en), 3 waarschuwing(en), 35 controles.
 
 ## Waarschuwingen
 
@@ -8,17 +8,15 @@ Uitgevoerd 2026-12-25. 0 fout(en), 4 waarschuwing(en), 36 controles.
   uitgesteld duel of een gemiste wedstrijd
 - **clubs.csv** — ronde 16: 16/18 clubs met uitslag  
   uitgesteld duel of een gemiste wedstrijd
-- **spelers_seizoen.csv** — 1 speler(s) met minder minuten dan op 2026-12-15  
-  odysseus-velanas.minuten: 109 -> 108 — hooguit 15 minuten verschil en geen andere teller zakt mee, dus de bron heeft zijn speelminuten herrekend. Blokkeert niet; het model gebruikt minuten als speelfractie en een handvol op honderden verschuift die niet merkbaar
-- **versheid** — spelers_seizoen.csv loopt achter (2026-12-21 tegen 2026-12-25)  
-  normaal bij een lichte run, verdacht na een volledige
+- **spelers_seizoen.csv** — 1 speler(s) met minder minuten dan op 2026-12-21  
+  younes-taha.minuten: 1115 -> 1114 — hooguit 15 minuten verschil en geen andere teller zakt mee, dus de bron heeft zijn speelminuten herrekend. Blokkeert niet; het model gebruikt minuten als speelfractie en een handvol op honderden verschuift die niet merkbaar
 
 ## Metingen
 
 | Meting | Waarde |
 |---|---|
 | afwezigen_clubs | 18 |
-| afwezigen_laatste | 65 |
+| afwezigen_laatste | 61 |
 | clubs_eerstvolgende_met_xg | 2 van 2 |
 | clubs_eerstvolgende_ronde | 15 |
 | clubs_gespeeld_met_xg | 140 van 302 |
@@ -31,7 +29,7 @@ Uitgevoerd 2026-12-25. 0 fout(en), 4 waarschuwing(en), 36 controles.
 | clubs_volledige_ronden | 15 |
 | dagen_oud | 0 |
 | minuten_onzichtbaar_voor_model | 0 |
-| nieuwste_ophaaldatum | 2026-12-25 |
+| nieuwste_ophaaldatum | 2026-12-28 |
 | opstellingen_clubs | 18 |
 | opstellingen_kansen_gevuld | 198 |
 | opstellingen_kansen_verschillend | 48 |
@@ -39,17 +37,17 @@ Uitgevoerd 2026-12-25. 0 fout(en), 4 waarschuwing(en), 36 controles.
 | prijzen_goedkoopste15 | 15.0 |
 | prijzen_koppelgraad | 477 van 508 (94%) |
 | prijzen_spelers | 508 |
-| rijen_afwezigen.csv | 1477 |
+| rijen_afwezigen.csv | 1538 |
 | rijen_clubs.csv | 612 |
-| rijen_opstellingen.csv | 4752 |
+| rijen_opstellingen.csv | 4950 |
 | rijen_prijzen.csv | 508 |
 | rijen_spelers.csv | 6172 |
-| rijen_spelers_seizoen.csv | 7626 |
+| rijen_spelers_seizoen.csv | 8135 |
 | ronderijen_ronden | 17 |
 | seizoen_dalende_tellers | 0 |
 | seizoen_feitcorrecties | 0 |
 | seizoen_minuten_revisies | 1 |
-| seizoen_momentopnamen | 15 |
+| seizoen_momentopnamen | 16 |
 | seizoen_spelers_laatste | 509 |
 | spelers_met_twee_slugs | 18 |
 
@@ -68,11 +66,11 @@ Uitgevoerd 2026-12-25. 0 fout(en), 4 waarschuwing(en), 36 controles.
 | OK | clubs.csv | uitslag, resultaat, ploegpunten en clean sheet rijmen |
 | OK | clubs.csv | geen uitslag bij een wedstrijd in de toekomst |
 | OK | clubs.csv | verwachte goals bij 2 van de 2 rijen van ronde 15, de eerstvolgende |
-| OK | spelers_seizoen.csv | 509 spelers in de stand van 2026-12-21 |
+| OK | spelers_seizoen.csv | 509 spelers in de stand van 2026-12-28 |
 | OK | spelers_seizoen.csv | 18 clubs |
 | OK | spelers_seizoen.csv | tellers intern consistent |
-| OK | spelers_seizoen.csv | geen dalende seizoenstotalen tussen 2026-12-15 en 2026-12-21 |
-| WAARSCHUWING | spelers_seizoen.csv | 1 speler(s) met minder minuten dan op 2026-12-15 |
+| OK | spelers_seizoen.csv | geen dalende seizoenstotalen tussen 2026-12-21 en 2026-12-28 |
+| WAARSCHUWING | spelers_seizoen.csv | 1 speler(s) met minder minuten dan op 2026-12-21 |
 | OK | spelers.csv | geen dubbele ronde/speler/club |
 | OK | spelers.csv | geen speeltijd onder een onbekende slug |
 | OK | spelers.csv | elke rij heeft een ronde |
@@ -92,4 +90,3 @@ Uitgevoerd 2026-12-25. 0 fout(en), 4 waarschuwing(en), 36 controles.
 | OK | prijzen.csv | vijftien goedkoopste spelers kosten 15.00 |
 | OK | prijzen.csv | 477 van de 508 prijsrijen koppelt aan een gescrapete speler (94%) |
 | OK | versheid | nieuwste gegevens zijn 0 dag(en) oud |
-| WAARSCHUWING | versheid | spelers_seizoen.csv loopt achter (2026-12-21 tegen 2026-12-25) |
