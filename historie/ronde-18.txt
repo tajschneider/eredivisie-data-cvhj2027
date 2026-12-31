@@ -11,7 +11,8 @@ spelerstats geladen: 393 spelers uit spelerstats.csv
   Freek Entius (NEC): pouletips zegt schorsing, tweede bron zegt fit -> telt als beschikbaar
 afwezigen geladen: 57 spelers uit afwezigen.csv (opgehaald 2026-12-28)
 opstellingen geladen: vermoedelijke elf van 18 clubs voor ronde 18 (opgehaald 2026-12-28)
-  1 speler(s) met voldoende speeltijd uitgesloten op afwezigen.csv (waren anders koopbaar):
+  2 speler(s) met voldoende speeltijd uitgesloten op afwezigen.csv (waren anders koopbaar):
+    Joris van Overeem         FC Utrecht       blessure
     Yarek Gasiorowski         PSV              blessure
 Horizon: ronde [18, 19, 20, 21] (decay 0.84)
 
@@ -51,9 +52,9 @@ WAT LEVERT ELKE TRANSFER OP (gedecayde som over de horizon)
 MULTI-RONDE ADVIES (horizon 4, decay 0.84, 3 transfer(s))
   ronde 18: verwacht 47.1 punten  (3-4-3)  winst +7.8
   gedecayde som over de horizon: 139.45  (huidig team: 113.40)
-    UIT  Tyrone Owusu              Telstar          EUR 1.25  E  0.00
-    UIT  Thijs Oosting             PEC Zwolle       EUR 2.00  E  1.80
     UIT  Ruud Nijstad              FC Twente        EUR 2.00  E  0.00
+    UIT  Thijs Oosting             PEC Zwolle       EUR 2.00  E  1.80
+    UIT  Tyrone Owusu              Telstar          EUR 1.25  E  0.00
     IN   Daouda Weidmann           FC Twente        EUR 1.80  E  6.09  E(horizon) 17.44
     IN   Rafik El Arguioui         SC Cambuur       EUR 1.50  E  2.89  E(horizon) 10.65
     IN   Marvin Peersman           Telstar          EUR 1.80  E  2.53  E(horizon)  7.10

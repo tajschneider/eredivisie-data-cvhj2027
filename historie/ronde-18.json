@@ -32,7 +32,7 @@
     "soort": "spelerstats",
     "spelers": 393
   },
-  "gegenereerd": "2026-12-28T17:33:40",
+  "gegenereerd": "2026-12-31T16:58:38",
   "transfers_toegestaan": 3,
   "transfers_beschikbaar": 3,
   "transfer_drempel": 0.0,
@@ -212,7 +212,7 @@
     }
   ],
   "inhaal": [],
-  "pool_grootte": 291,
+  "pool_grootte": 289,
   "ronde_gedekt": {
     "wedstrijden": 9,
     "verwacht": 9,
@@ -226,10 +226,10 @@
     "formatie": "3-4-3",
     "uit": [
       {
-        "speler": "Tyrone Owusu",
-        "club": "Telstar",
-        "pos": "M",
-        "prijs": 1.25,
+        "speler": "Ruud Nijstad",
+        "club": "FC Twente",
+        "pos": "V",
+        "prijs": 2.0,
         "E": 0.0
       },
       {
@@ -240,10 +240,10 @@
         "E": 1.798
       },
       {
-        "speler": "Ruud Nijstad",
-        "club": "FC Twente",
-        "pos": "V",
-        "prijs": 2.0,
+        "speler": "Tyrone Owusu",
+        "club": "Telstar",
+        "pos": "M",
+        "prijs": 1.25,
         "E": 0.0
       }
     ],
