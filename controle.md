@@ -1,6 +1,6 @@
 # Controle scrape — MET WAARSCHUWINGEN
 
-Uitgevoerd 2026-12-31. 0 fout(en), 5 waarschuwing(en), 36 controles.
+Uitgevoerd 2027-01-01. 0 fout(en), 5 waarschuwing(en), 36 controles.
 
 ## Waarschuwingen
 
@@ -12,7 +12,7 @@ Uitgevoerd 2026-12-31. 0 fout(en), 5 waarschuwing(en), 36 controles.
   younes-taha.minuten: 1115 -> 1114 — hooguit 15 minuten verschil en geen andere teller zakt mee, dus de bron heeft zijn speelminuten herrekend. Blokkeert niet; het model gebruikt minuten als speelfractie en een handvol op honderden verschuift die niet merkbaar
 - **opstellingen.csv** — geen basiskansen (0 van 198 rijen gevuld)  
   de bron publiceert ze met tussenpozen, dus dit kan volgende run weer goed zijn. Blokkeert niet, maar het model rekent dan zonder speeltijdkans: draai scrape_eredivisie.py --debug op een opstellingspagina als het blijft staan
-- **versheid** — spelers_seizoen.csv loopt achter (2026-12-28 tegen 2026-12-31)  
+- **versheid** — spelers_seizoen.csv loopt achter (2026-12-28 tegen 2027-01-01)  
   normaal bij een lichte run, verdacht na een volledige
 
 ## Metingen
@@ -20,7 +20,7 @@ Uitgevoerd 2026-12-31. 0 fout(en), 5 waarschuwing(en), 36 controles.
 | Meting | Waarde |
 |---|---|
 | afwezigen_clubs | 18 |
-| afwezigen_laatste | 66 |
+| afwezigen_laatste | 64 |
 | clubs_eerstvolgende_met_xg | 2 van 2 |
 | clubs_eerstvolgende_ronde | 15 |
 | clubs_gespeeld_met_xg | 140 van 302 |
@@ -33,7 +33,7 @@ Uitgevoerd 2026-12-31. 0 fout(en), 5 waarschuwing(en), 36 controles.
 | clubs_volledige_ronden | 15 |
 | dagen_oud | 0 |
 | minuten_onzichtbaar_voor_model | 0 |
-| nieuwste_ophaaldatum | 2026-12-31 |
+| nieuwste_ophaaldatum | 2027-01-01 |
 | opstellingen_clubs | 18 |
 | opstellingen_kansen_gevuld | 0 |
 | opstellingen_kansen_verschillend | 0 |
@@ -41,9 +41,9 @@ Uitgevoerd 2026-12-31. 0 fout(en), 5 waarschuwing(en), 36 controles.
 | prijzen_goedkoopste15 | 15.0 |
 | prijzen_koppelgraad | 506 van 544 (93%) |
 | prijzen_spelers | 544 |
-| rijen_afwezigen.csv | 1604 |
+| rijen_afwezigen.csv | 1668 |
 | rijen_clubs.csv | 612 |
-| rijen_opstellingen.csv | 5148 |
+| rijen_opstellingen.csv | 5346 |
 | rijen_prijzen.csv | 544 |
 | rijen_spelers.csv | 6172 |
 | rijen_spelers_seizoen.csv | 8135 |
@@ -94,4 +94,4 @@ Uitgevoerd 2026-12-31. 0 fout(en), 5 waarschuwing(en), 36 controles.
 | OK | prijzen.csv | vijftien goedkoopste spelers kosten 15.00 |
 | OK | prijzen.csv | 506 van de 544 prijsrijen koppelt aan een gescrapete speler (93%) |
 | OK | versheid | nieuwste gegevens zijn 0 dag(en) oud |
-| WAARSCHUWING | versheid | spelers_seizoen.csv loopt achter (2026-12-28 tegen 2026-12-31) |
+| WAARSCHUWING | versheid | spelers_seizoen.csv loopt achter (2026-12-28 tegen 2027-01-01) |
